@@ -290,3 +290,9 @@
 @media (min-width: 1001px) and (min-height: 760px) { .pinned .pin > .container-fluid { justify-content: center; } .pinned .stage { flex: 0 1 auto; } }
 @media (max-height: 560px) { .anim .wa-fab span { animation: none; } }
 .mid .btn-main { white-space: nowrap; padding-inline: 18px; }
+
+/* الحصان يبدأ تحت الناف حتى تظهر الأذن والرأس كاملين. الجزء السفلي من الصورة فارغ فلا يُقص منه شيء */
+@media (min-width: 1151px) {
+  .hero-horse { bottom: -88px; -webkit-mask: linear-gradient(270deg, #0000, #000 16%), linear-gradient(#0000, #000 5%); mask: linear-gradient(270deg, #0000, #000 16%), linear-gradient(#0000, #000 5%); -webkit-mask-composite: source-in; mask-composite: intersect; }
+}
+@media (max-width: 760px) { .hero-horse { padding-top: 96px; aspect-ratio: .89; } }
