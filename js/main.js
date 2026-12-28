@@ -16,6 +16,19 @@ document.addEventListener("DOMContentLoaded", () => {
       bootstrap.Collapse.getOrCreateInstance(menu).hide();
   });
 
+  /* ---------- القسم الحالي يظهر في القائمة ---------- */
+  const links = new Map($$('.bar .nav-link[href^="#"]').map((l) => [document.getElementById(l.hash.slice(1))?.closest("section"), l]));
+  const spy = new IntersectionObserver(
+    (list) =>
+      list.forEach((e) => {
+        const link = links.get(e.target);
+        link?.classList.toggle("here", e.isIntersecting);
+        e.isIntersecting ? link?.setAttribute("aria-current", "true") : link?.removeAttribute("aria-current");
+      }),
+    { rootMargin: "-45% 0px -54% 0px" },
+  );
+  links.forEach((l, s) => s && spy.observe(s));
+
   /* ---------- رواق الخدمات: أسهم وسحب بالماوس ---------- */
   const arcade = document.getElementById("arcade");
   if (arcade) {
@@ -108,7 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!calm) $$("dd bdi", panels[i]).forEach(count);
     };
     // الشاشات القصيرة جدًا (موبايل بالعرض) تعرض المتاجر تحت بعضها
-    const fit = matchMedia("(min-height: 560px)");
+    const fit = matchMedia("(min-height: 500px), (min-width: 1001px) and (min-height: 470px)");
     const mode = () => {
       results.classList.toggle("pinned", fit.matches);
       update();

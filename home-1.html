@@ -12,22 +12,25 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/home-1.css" />
+    <link rel="stylesheet" href="css/home-1.css?v=2" />
   </head>
   <body class="home-1">
     <!-- الاتجاه الأول: الرواق -->
     <header>
-      <nav class="navbar navbar-expand-lg" id="mainNav" aria-label="القائمة الرئيسية">
-        <div class="container-fluid">
+      <nav class="navbar navbar-expand-xl" id="mainNav" aria-label="القائمة الرئيسية">
+        <div class="bar">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="القائمة"><span></span><span></span><span></span></button>
           <a class="navbar-brand" href="#top"><img src="images/logo-dark.svg" alt="صهيل" width="160" height="60" /></a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="فتح القائمة"><i class="bi bi-list" aria-hidden="true"></i></button>
+          <a class="nav-wa" href="https://wa.me/966565362089" aria-label="تواصل على واتساب"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
           <div class="collapse navbar-collapse" id="menu">
-            <ul class="navbar-nav mx-auto">
-            <li class="nav-item"><a class="nav-link" href="#about">من نحن</a></li>
-            <li class="nav-item"><a class="nav-link" href="#services">خدماتنا</a></li>
-            <li class="nav-item"><a class="nav-link" href="#results">نتائجنا</a></li>
-            <li class="nav-item"><a class="nav-link" href="#journey">رحلة الشراكة</a></li>
-            <li class="nav-item"><a class="nav-link" href="#faq">الأسئلة الشائعة</a></li>
+            <ul class="navbar-nav">
+              <li><a class="nav-link" href="#about">من نحن</a></li>
+              <li><a class="nav-link" href="#services">خدماتنا</a></li>
+              <li><a class="nav-link" href="#results">نتائجنا</a></li>
+            </ul>
+            <ul class="navbar-nav">
+              <li><a class="nav-link" href="#journey">رحلة الشراكة</a></li>
+              <li><a class="nav-link" href="#faq">الأسئلة الشائعة</a></li>
             </ul>
             <a class="btn-nav" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>اطلب استشارة</a>
           </div>
@@ -38,12 +41,12 @@
     <main id="top">
 
       <section class="hero">
-        <img class="hero-horse" src="images/horse.webp" alt="حصان عربي أصيل" width="600" height="762" fetchpriority="high" />
+        <img class="hero-horse" src="images/horse-hero.webp" alt="حصان عربي أصيل" width="600" height="762" fetchpriority="high" />
         <div class="container-fluid">
           <div class="hero-txt">
             <h1>حضورٌ أصيل يلتفت له السوق</h1>
             <p>صهيل وكالة تسويق وهوية رقمية سعودية. نجمع الهوية والمحتوى والإعلانات والمتاجر في خطة واحدة تقود علامتك إلى المقدمة.</p>
-            <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ معنا على واتساب</a><a class="btn-line" href="#results">شاهد نتائج عملائنا</a></div>
+            <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ معنا على واتساب</a><a class="btn-line" href="#results">شاهد نتائج عملائنا<i class="bi bi-arrow-down" aria-hidden="true"></i></a></div>
           </div>
         </div>
       </section>
@@ -66,6 +69,10 @@
           <li><div class="arch"><img src="images/services/apps.webp" alt="" width="490" height="508" loading="lazy" /></div><h3>تصميم التطبيقات حسب الطلب</h3><p>تطبيق مخصص لمتجرك، سهل الاستخدام ومتكامل مع نظامك الحالي.</p></li>
           <li><div class="arch"><img src="images/services/google.webp" alt="" width="490" height="508" loading="lazy" /></div><h3>خدمات جوجل للمتاجر</h3><p>Google Ads وAnalytics وSearch Console وMerchant في منظومة واحدة.</p></li>
         </ul>
+        <div class="container-fluid ask">
+          <p>لست متأكدًا أي خدمة تناسب مشروعك؟</p>
+          <a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>اسألنا ونرشّح لك</a>
+        </div>
       </section>
 
       <section class="about" id="about">
@@ -82,6 +89,7 @@
           <h2>رسالتنا أن نضع علامتك في المقدمة</h2>
           <p class="lead">نبتكر حلولًا تسويقية تجمع بين قوة البيانات والإبداع وأحدث التقنيات الرقمية. هدفنا ليس نتائج فورية فقط، بل نجاح مستدام يحوّل تحدياتك إلى فرص نمو.</p>
           <dl><div><dt>هوية سعودية معاصرة</dt><dd>نستلهم من أصالة الخيل العربية حضورًا قويًا فيه حيوية وسرعة.</dd></div><div><dt>خدمات مترابطة</dt><dd>المحتوى والهوية والإعلانات والبحث والتجارة الإلكترونية ضمن خطة واحدة واضحة.</dd></div><div><dt>تنفيذ مسؤول</dt><dd>نحدد الأهداف ونوضح المطلوب ونراجع الأداء، من دون وعود غير قابلة للإثبات.</dd></div></dl>
+          <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>احكِ لنا عن مشروعك</a></div>
         </div>
       </section>
 
@@ -91,7 +99,7 @@
         <div class="scroller">
           <div class="pin">
             <div class="container-fluid">
-              <h2>نتائج عملائنا في سلة</h2>
+              <div class="results-head"><h2>نتائج عملائنا في سلة</h2><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ مشروعك معنا</a></div>
               <div class="stage">
               <div class="names" role="group" aria-label="المتاجر">
                 <button type="button" class="on" aria-current="true"><b>كوفي تاك</b><span>قهوة وأدواتها</span></button>
@@ -113,7 +121,8 @@
             </div>
           </div>
         </div>
-        <div class="container-fluid"><p class="note">العائد الإعلاني = قيمة المبيعات مقابل كل ريال صُرف على الإعلان. الأرقام من لوحات إعلانات ومتاجر العملاء في 2025، وفترة الإعلان تختلف عن فترة مبيعات المتجر.</p></div>
+        <div class="container-fluid"><p class="note">العائد الإعلاني = قيمة المبيعات مقابل كل ريال صُرف على الإعلان. الأرقام من لوحات إعلانات ومتاجر العملاء في 2025، وفترة الإعلان تختلف عن فترة مبيعات المتجر.</p>
+          <div class="acts after-results"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ مشروعك معنا</a></div></div>
       </section>
 
       <section class="journey" id="journey">
@@ -121,18 +130,25 @@
           <h2>ست محطات من الانطلاق إلى التطوير</h2>
           <ol><li><h3>الاكتشاف</h3><p>نكتشف الوضع الحالي واحتياجات النمو.</p></li><li><h3>التخطيط</h3><p>نحدد نطاق العمل والمخرجات.</p></li><li><h3>الإبداع</h3><p>نطوّر المحتوى والهوية والأصول.</p></li><li><h3>التنفيذ</h3><p>نطلق الحملات بعد المواءمة والاعتماد.</p></li><li><h3>القياس</h3><p>نتابع الأداء ونقرأ المؤشرات.</p></li><li><h3>التطوير</h3><p>نحسّن باستمرار حسب الأولويات.</p></li></ol>
         </div>
+        <div class="acts mid"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ المحطة الأولى</a></div>
       </section>
 
       <section class="voices" id="voices">
         <div class="container-fluid">
           <h2>من جرّب، حكى</h2>
+          <p class="lead">وصلنا صوتهم على واتساب</p>
           <div class="quotes"><figure><blockquote>الشغل جدًا كان ممتاز والمتابعة كانت يومية. بصراحة جهد يُشكر عليه.</blockquote><figcaption>عميل صهيل</figcaption></figure><figure><blockquote>من لم يشكر المخلوق لم يشكر الخالق، شكرًا لكم على جهودكم.</blockquote><figcaption>عميل صهيل</figcaption></figure><figure><blockquote>كل شي ممتاز، ما في ولا ملاحظة.</blockquote><figcaption>أسامة</figcaption></figure></div>
+          <div class="acts"><a class="btn-main ink" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ قصتك معنا</a></div>
         </div>
       </section>
 
       <section class="faq" id="faq">
         <div class="container-fluid">
-          <h2>أسئلة قبل أن نبدأ</h2>
+          <div class="faq-head">
+            <h2>أسئلة قبل أن نبدأ</h2>
+            <p>لم تجد سؤالك؟ نجيبك مباشرة.</p>
+            <a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>اسألنا على واتساب</a>
+          </div>
           <div class="accordion" id="faqList">
             <div class="accordion-item">
               <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q0" aria-expanded="true" aria-controls="q0">كيف نبدأ العمل معكم؟</button></h3>
@@ -161,7 +177,7 @@
       <section class="cta" id="contact">
         <div class="container-fluid">
           <h2>البوابة مفتوحة، ومشروعك أول الداخلين</h2>
-          <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>تواصل على واتساب</a><a class="btn-line" href="tel:+966565362089"><bdi dir="ltr">+966 56 536 2089</bdi></a></div>
+          <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>تواصل على واتساب</a><a class="btn-line" href="tel:+966565362089"><i class="bi bi-telephone" aria-hidden="true"></i><bdi dir="ltr">+966 56 536 2089</bdi></a></div>
         </div>
       </section>
     </main>
@@ -223,9 +239,11 @@
       </div>
     </footer>
 
+    <a class="wa-fab" href="https://wa.me/966565362089" aria-label="كلّمنا على واتساب"><i class="bi bi-whatsapp" aria-hidden="true"></i><span aria-hidden="true">كلّمنا على واتساب</span></a>
+
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/lenis.min.js"></script>
     <script src="js/smooth.js"></script>
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=2"></script>
   </body>
 </html>
