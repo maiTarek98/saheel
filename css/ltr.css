@@ -14,7 +14,6 @@ h1, h2, h3 { letter-spacing: -.01em; }
 }
 /* السهم المكتوب في CSS بخط الأيقونات */
 .tiles-rows .tile::after { scale: -1 1; }
-.lang[lang="ar"] { font-size: 1.125rem; padding-top: 0; }
 .btn-line[href^="result-"] { white-space: nowrap; }
 .hero-season a:hover .bi, .tiles-rows .tile:hover::after, a.pg-side[rel="next"]:hover .bi { translate: 6px 0; }
 a.pg-side[rel="prev"]:hover .bi { translate: -6px 0; }

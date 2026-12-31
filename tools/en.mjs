@@ -10,7 +10,7 @@ const LANG = /<a class="lang"[^>]*>[^<]*<\/a>/g;
 
 /** زر اللغة. الصفحة العربية تشير إلى مقابلها في en/ والعكس */
 export const langLink = (file, short) => `<a class="lang" href="${EN}${file}" hreflang="en" lang="en" dir="ltr"${short ? ' aria-label="English"' : ""}>${short ? "EN" : "English"}</a>`;
-const arabicLink = (file, short) => `<a class="lang" href="../${file}" hreflang="ar" lang="ar" dir="rtl"${short ? ' aria-label="العربية"' : ""}>${short ? "ع" : "العربية"}</a>`;
+const arabicLink = (file, short) => `<a class="lang" href="../${file}" hreflang="ar" lang="ar" dir="rtl"${short ? ' aria-label="العربية"' : ""}>العربية</a>`;
 
 export function englishPage(html, file, root) {
   const url = site.url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
