@@ -17,7 +17,9 @@ const html = ["index.html", ...pages.map((p) => p.file)];
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist);
 
-const used = new Set(readdirSync(join(root, "images/og")).map((f) => "images/og/" + f));
+// صورة مشاركة المقال المسودة لا تدخل نسخة النشر
+const og = (dir) => (existsSync(join(root, dir)) ? readdirSync(join(root, dir)).filter((f) => /\.\w+$/.test(f)).map((f) => [dir + f, f]) : []);
+const used = new Set([...og("images/og/"), ...og("images/og/en/")].filter(([, f]) => !f.startsWith("article-") || html.includes(f.replace(/\.jpg$/, ".html"))).map(([p]) => p));
 const add = (from, ref) => {
   if (/^(https?:|tel:|mailto:|data:|#)/.test(ref)) return;
   const file = join(dirname(from), ref.split(/[?#]/)[0]).replace(/\\/g, "/");
@@ -55,32 +57,37 @@ const purge = (css) => {
   }
   return out;
 };
-const bundle = shared.map((f) => { const css = slim(readFileSync(join(root, "css", f), "utf8")); return f.startsWith("bootstrap") ? purge(css) : css; }).join("\n");
-const version = createHash("sha1").update(bundle).digest("hex").slice(0, 8);
-const oneCss = (t) => {
+const pack = (list) => list.map((f) => { const css = slim(readFileSync(join(root, "css", f), "utf8")); return f.startsWith("bootstrap") ? purge(css) : css; }).join("\n");
+// نسختان من الأنماط المشتركة: العربية من اليمين، والإنجليزية من الشمال
+const sets = { ar: { name: "site.css", list: shared }, en: { name: "site-en.css", list: ["bootstrap.min.css", ...shared.slice(1)] } };
+for (const s of Object.values(sets)) { s.css = pack(s.list); s.version = createHash("sha1").update(s.css).digest("hex").slice(0, 8); }
+const oneCss = (t, { name, list, version }) => {
   let k = 0;
-  const out = t.replace(/[ \t]*<link rel="stylesheet" href="css\/([\w.-]+)[^"]*" \/>\n/g, (l, f) => (!shared.includes(f) ? l : k++ ? "" : `    <link rel="stylesheet" href="css/site.css?v=${version}" />\n`));
-  if (k !== shared.length) throw new Error("ترتيب ملفات CSS تغيّر، راجع pack.mjs");
+  const out = t.replace(/[ \t]*<link rel="stylesheet" href="((?:\.\.\/)?)css\/([\w.-]+)[^"]*" \/>\n/g, (l, up, f) => (!list.includes(f) ? l : k++ ? "" : `    <link rel="stylesheet" href="${up}css/${name}?v=${version}" />\n`));
+  if (k !== list.length) throw new Error("ترتيب ملفات CSS تغيّر، راجع pack.mjs");
   return out;
 };
-for (const f of html) {
+mkdirSync(join(dist, "en"));
+for (const f of [...html, ...html.map((x) => "en/" + x)]) {
   let t = readFileSync(join(root, f), "utf8").replace(/\r\n/g, "\n");
-  for (const [, u] of t.matchAll(/(?:href|src)="([^"]+)"/g)) add(f, u);
+  for (const [, u] of t.matchAll(/(?:href|src|poster)="([^"]+)"/g)) add(f, u);
   // الرئيسية رابط واحد: / وليس /index.html
-  t = t.replace(/href="index\.html(#[^"]*)?"/g, (_, h) => `href="./${h ?? ""}"`);
+  t = t.replace(/href="(\.\.\/|en\/)?index\.html(#[^"]*)?"/g, (_, d, h) => `href="${d ?? "./"}${h ?? ""}"`);
   for (const [, set] of t.matchAll(/ srcset="([^"]+)"/g)) for (const one of set.split(",")) add(f, one.trim().split(" ")[0]);
-  t = oneCss(t);
+  t = oneCss(t, f.startsWith("en/") ? sets.en : sets.ar);
   // صورة الهيرو تُطلب قبل الأنماط
   const hero = t.match(/<img [^>]*fetchpriority="high"[^>]*>/)?.[0].match(/src="([^"]+)"/)[1];
   if (hero) t = t.replace('    <link rel="stylesheet"', `    <link rel="preload" href="${hero}" as="image" fetchpriority="high" />\n    <link rel="stylesheet"`);
   // سكربت Bootstrap للأكورديون فقط، فلا يُحمّل في صفحة بلا أكورديون
   if (!t.includes("data-bs-")) t = t.replace(/[ \t]*<script src="js\/bootstrap[^>]*><\/script>\n/, "");
   if (!live) t = t.replace(/<meta name="robots" content="[^"]*" \/>/, '<meta name="robots" content="noindex, nofollow" />');
+  // تعليقات العمل الداخلية لا تُنشر
+  t = t.replace(/^[ \t]*<!--[\s\S]*?-->[ \t]*\n/gm, "").replace(/<!--[\s\S]*?-->/g, "");
   writeFileSync(join(dist, f), t);
 }
-for (const f of shared) used.delete("css/" + f);
+for (const f of [...shared, "bootstrap.min.css"]) used.delete("css/" + f);
 mkdirSync(join(dist, "css"));
-writeFileSync(join(dist, "css/site.css"), bundle);
+for (const s of Object.values(sets)) writeFileSync(join(dist, "css", s.name), s.css);
 for (const f of used) {
   mkdirSync(dirname(join(dist, f)), { recursive: true });
   cpSync(join(root, f), join(dist, f));
@@ -114,4 +121,4 @@ ${live ? "" : '  Header set X-Robots-Tag "noindex, nofollow"\n'}  <FilesMatch "\
 </IfModule>
 `,
 );
-console.log(`dist/ جاهز: ${html.length} صفحة و${used.size + 1} ملف، ${live ? "نسخة نشر" : "نسخة معاينة بلا فهرسة"}`);
+console.log(`dist/ جاهز: ${html.length} صفحة و${used.size + 2} ملف، ${live ? "نسخة نشر" : "نسخة معاينة بلا فهرسة"}`);

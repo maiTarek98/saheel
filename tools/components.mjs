@@ -60,6 +60,24 @@ export const packageCard = ({ id, name, fit, services, from, per }) => `        
               ${bookButton("احجز لهذه الباقة", { service: `pack-${id}` })}
             </li>`;
 
+/* ---------- عمل من أعمالنا ---------- */
+const workSize = { wide: [1600, 900], square: [900, 900] };
+export const workCard = ({ id, type, typeName, shape, client, line, alt, video }) => {
+  const [width, height] = workSize[shape];
+  const src = `images/portfolio/${id}.webp`;
+  return `            <li class="wk-item ${shape}" data-kind="${type}">
+              <div class="wk-media">${video ? `<video src="${video}" poster="${src}" width="${width}" height="${height}" controls preload="none" playsinline aria-label="${alt}"></video>` : image({ src, alt, width, height })}</div>
+              <h3>${client}</h3>
+              <p><b>${typeName}</b>${line}</p>
+            </li>`;
+};
+// مكان عمل لم يصل بعد، في المعاينة فقط
+export const workSlot = ({ type, typeName, shape }) => `            <li class="wk-item slot ${shape}" data-kind="${type}">
+              <div class="wk-media"><span>مكان عمل: ${typeName}<bdi dir="ltr">${workSize[shape].join(" × ")}</bdi></span></div>
+              <h3>${todo("اسم العميل")}</h3>
+              <p><b>${typeName}</b>${todo("سطر عن العمل")}</p>
+            </li>`;
+
 /* ---------- ما ينتظر العميل: يظهر في المعاينة فقط ---------- */
 export const todo = (text) => `<mark class="todo">${text}</mark>`;
 export const draftNote = (text) => `<aside class="tip draft"><p>${text}</p></aside>`;
@@ -113,6 +131,8 @@ export const linkList = (items) => `<ul>${items.map(({ href, name }) => `<li><a 
 export const socialLink = ({ href, name, icon: i }) => `<a href="${href}" target="_blank" rel="noopener" aria-label="${name}">${icon(i)}</a>`;
 // مجموعات الخدمات: نفسها في قائمة الديسكتوب (بصورة) وقائمة الموبايل (بدونها)
 export const menuGroup = ({ href, name, image: img, links }) => `<div><a class="mega-path" href="${href}">${img ? image(img) : ""}${name}</a>${linkList(links)}</div>`;
+// متجر بصورته داخل قائمة «نتائجنا» على الديسكتوب
+export const menuShot = ({ href, name, category, image: img }) => `<a class="shot" href="${href}">${image(img)}<b>${name}</b><span>${category}</span></a>`;
 export const crumbs = (items) =>
   `<nav class="crumbs" aria-label="مسار الصفحة">${items.map(({ href, name }) => `<a href="${href}">${name}</a>`).join(icon("chevron-left"))}</nav>`;
 export const toc = (title, items) => `<nav class="toc" aria-labelledby="toc-h">

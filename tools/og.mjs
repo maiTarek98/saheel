@@ -1,5 +1,5 @@
 // يولّد صور المشاركة (1200×630) والأيقونات في images/og/. شغّله عند إضافة خدمة أو تغيير اسمها:
-//   node tools/og.mjs
+//   node tools/og.mjs        و node tools/og.mjs en للإنجليزية في images/og/en/
 // يحتاج الموقع شغّالًا محليًا وكروم مثبتًا. لتغيير المكان: SITE_LOCAL و CHROME
 import { spawn } from "node:child_process";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
@@ -7,12 +7,16 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { articles } from "./articles.mjs";
+import { missing, t } from "./i18n/translate.mjs";
 import { services } from "./services.mjs";
 
 const local = process.env.SITE_LOCAL ?? "http://localhost/saheel/";
 const chrome = process.env.CHROME ?? "C:/Program Files/Google/Chrome/Application/chrome.exe";
-const out = fileURLToPath(new URL("../images/og/", import.meta.url));
-const port = 9870;
+const out = fileURLToPath(new URL(`../images/og/${process.argv.includes("en") ? "en/" : ""}`, import.meta.url));
+const en = process.argv.includes("en"); // النسخة الإنجليزية من القاموس tools/i18n/en.json
+const tx = (s) => (en ? t(s) : s);
+const only = process.argv.slice(2).filter((a) => a !== "en"); // معرّفات مقالات محددة، والفارغ يعني الكل
+const port = en ? 9872 : 9870;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 mkdirSync(out, { recursive: true });
 
@@ -52,7 +56,7 @@ try {
     await run(`(async () => {
       document.body.innerHTML = ${JSON.stringify(html)};
       await Promise.all([...document.images].map((i) => i.decode()));
-      await Promise.all(["400 20px Alexandria", "700 20px Alexandria"].map((f) => document.fonts.load(f, "صهيل Saheel")));
+      await Promise.all(["400 20px Saheel", "700 20px Saheel"].map((f) => document.fonts.load(f, "صهيل Saheel")));
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r())));
       if (document.documentElement.scrollWidth > ${w}) throw new Error("النص أعرض من الصورة: ${name}");
       return 1;
@@ -62,16 +66,15 @@ try {
     writeFileSync(out + name, Buffer.from(data, "base64"));
   };
   const card = (title, line, img) =>
-    `<div class="card"><div class="say"><img src="../images/logo-dark.svg" alt=""><h1>${title}</h1><p>${line}</p></div><div class="arch"><img src="../images/services/${img}.webp" alt=""></div></div>`;
+    `<div class="card"${en ? ' dir="ltr"' : ""}><div class="say"><img src="../images/logo-dark.svg" alt=""><h1>${tx(title)}</h1><p>${tx(line)}</p></div><div class="arch"><img src="../images/services/${img}.webp" alt=""></div></div>`;
   const mark = '<div class="mark"><img src="../images/horse-gold.svg" alt=""></div>';
 
-  await shot("saheel.jpg", 1200, 630, card("حضورٌ أصيل يلتفت له السوق", "وكالة تسويق وهوية رقمية سعودية", "horse"));
-  for (const [id, s] of Object.entries(services)) await shot(`${id}.jpg`, 1200, 630, card(s.name, "وكالة تسويق وهوية رقمية سعودية", id));
-  for (const a of articles) await shot(`article-${a.slug}.jpg`, 1200, 630, card(a.title, "من مقالات صهيل", a.service).replace("<h1>", '<h1 class="long">'));
-  await shot("logo.png", 512, 512, mark);
-  await shot("icon-180.png", 180, 180, mark);
-  await shot("icon-96.png", 96, 96, mark);
-  console.log(`${Object.keys(services).length + articles.length + 1} صورة مشاركة + 3 أيقونات في images/og/`);
+  if (!only.length) await shot("saheel.jpg", 1200, 630, card("حضورٌ أصيل يلتفت له السوق", "وكالة تسويق وهوية رقمية سعودية", "horse"));
+  if (!only.length) for (const [id, s] of Object.entries(services)) await shot(`${id}.jpg`, 1200, 630, card(s.name, "وكالة تسويق وهوية رقمية سعودية", id));
+  for (const a of only.length ? articles.filter((x) => only.includes(x.slug)) : articles) await shot(`article-${a.slug}.jpg`, 1200, 630, card(a.title, "من مقالات صهيل", a.service).replace("<h1>", '<h1 class="long">'));
+  if (!only.length && !en) for (const [name, size] of [["logo.png", 512], ["icon-180.png", 180], ["icon-96.png", 96]]) await shot(name, size, size, mark);
+  console.log(only.length ? `${only.length} صورة مشاركة` : `${Object.keys(services).length + articles.length + 1} صورة مشاركة + 3 أيقونات في images/og/`);
+  if (missing.size) console.log("بلا ترجمة:", [...missing.keys()]);
   await end(0);
 } catch (e) {
   console.error(e.message);

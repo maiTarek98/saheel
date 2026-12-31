@@ -1,8 +1,9 @@
 // صفحة «جهّز متجرك لرمضان». التواريخ والخطة في tools/season.mjs، والعدّاد في js/pages.js
 import { checkLine } from "./check.mjs";
-import { accordion, bookButton, cards, cta, definitions, track } from "./components.mjs";
+import { accordion, bookButton, cards, cta, definitions, lineButton, track } from "./components.mjs";
 import { dayMonth, season, seasonPlan, seasonYear } from "./season.mjs";
 import { serviceCard } from "./sections.mjs";
+import { showCalendar } from "./trust.mjs";
 
 const book = (text, o = {}) => bookButton(text, { service: season.active ? "ramadan" : "", ...o });
 const moon = `<svg class="moon" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="moonG" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3dda6" /><stop offset=".5" stop-color="#d3ae6c" /><stop offset="1" stop-color="#8a6a30" /></linearGradient></defs><path fill="url(#moonG)" d="M128 22a82 82 0 1 0 50 112A66 66 0 1 1 128 22z" /><path fill="url(#moonG)" d="M146 62l5.6 13.4L165 81l-13.4 5.6L146 100l-5.6-13.4L127 81l13.4-5.6z" /></svg>`;
@@ -54,7 +55,8 @@ export const ramadanPage = `
             { term: "الأيام الأولى", text: "راقب المخزون ومدة التوصيل كل يوم، وأوقف الإعلان عن أي منتج نفد." },
             { term: "منتصف الشهر", text: "انقل الميزانية إلى ما أثبت نتيجته، وجدّد التصاميم التي تكرر ظهورها." },
             { term: "قبل العيد", text: `العيد المتوقع ${dayMonth(season.eid)}. اسأل شركة الشحن عن آخر موعد للتسليم قبله، واكتبه بوضوح في المتجر والإعلان.` },
-          ], "rows")}
+          ], "rows")}${showCalendar ? `
+          <div class="acts">${lineButton("شاهد بقية مواسم السنة", "seasons.html")}</div>` : ""}
         </div>
       </section>
 

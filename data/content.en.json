@@ -1,0 +1,1718 @@
+{
+  "site": {
+    "name": "Saheel",
+    "name_en": "Saheel",
+    "phone": "+966565362089",
+    "social": []
+  },
+  "per_page": {
+    "articles": 6,
+    "works": 2
+  },
+  "pages": [
+    {
+      "path": "/",
+      "static_file": "index.html",
+      "label": "Home",
+      "seo_title": "Saheel | Saudi marketing agency for branding, ads and stores",
+      "seo_description": "Saheel is a Saudi marketing and digital identity agency. Branding, content, ad campaigns, SEO and online stores in one plan. Get a consultation on WhatsApp.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/about",
+      "static_file": "about.html",
+      "label": "About",
+      "seo_title": "About us: a Saudi marketing and digital identity agency | Saheel",
+      "seo_description": "Meet Saheel, a Saudi marketing and digital identity agency that combines data, creativity and technology to put your brand in front, without promises it cannot prove.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "AboutPage"
+    },
+    {
+      "path": "/services",
+      "static_file": "services.html",
+      "label": "Services",
+      "seo_title": "Digital marketing and store design services | Saheel",
+      "seo_description": "Eleven services in four paths: SEO, ad campaigns, social media, branding and design, stores and apps. Choose what fits your goal.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "CollectionPage"
+    },
+    {
+      "path": "/results",
+      "static_file": "results.html",
+      "label": "Results",
+      "seo_title": "Client results: sales and ad returns for Salla stores | Saheel",
+      "seo_description": "Numbers from four stores we work with on Salla: return on ad spend, sales, visits and orders from client dashboards in 2025, with how to read each one.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/blog",
+      "static_file": "blog.html",
+      "label": "Articles",
+      "seo_title": "Digital marketing and online store articles | Saheel",
+      "seo_description": "Practical articles for store owners: showing up on Google, calculating ROAS, raising sales, building an identity and planning content, with clear examples.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "CollectionPage"
+    },
+    {
+      "path": "/journey",
+      "static_file": "journey.html",
+      "label": "How we work",
+      "seo_title": "How we work: six stations from start to growth | Saheel",
+      "seo_description": "How we work with you, from discovery and planning to creative, launch, measurement and improvement: what we need from you and what you get at each station.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/faq",
+      "static_file": "faq.html",
+      "label": "FAQ",
+      "seo_title": "Marketing services FAQ | Saheel",
+      "seo_description": "Short answers before we start: how to begin, which service fits your project, whether we work with Salla stores, and how we measure ad campaign results.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "FAQPage"
+    },
+    {
+      "path": "/contact",
+      "static_file": "contact.html",
+      "label": "Contact",
+      "seo_title": "Contact us for a marketing consultation | Saheel",
+      "seo_description": "Tell us about your project or store and choose the service you need. Your message reaches us on WhatsApp. Or call us directly on ‎+966565362089‎.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "ContactPage"
+    },
+    {
+      "path": "/portfolio",
+      "static_file": "portfolio.html",
+      "label": "Our work",
+      "seo_title": "Our work: visual identity, design and motion graphics | Saheel",
+      "seo_description": "Examples of Saheel's work in visual identity, graphic design and motion graphics for brands and stores, with the client's name and a line about each piece.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "CollectionPage"
+    },
+    {
+      "path": "/packages",
+      "static_file": "packages.html",
+      "label": "Packages",
+      "seo_title": "Marketing packages for online stores | Saheel",
+      "seo_description": "Three packages that start from your goal: Launch for a new project, Growth for a store that already sells, and Visibility for search. We adjust yours with you.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/book",
+      "static_file": "book.html",
+      "label": "Book a meeting",
+      "seo_title": "Book a meeting with a Saudi marketing agency | Saheel",
+      "seo_description": "Choose a day and time (Riyadh time). We talk about your store and your goal by phone or Google Meet, then agree the right next step for your project.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/ramadan",
+      "static_file": "ramadan.html",
+      "label": "Ramadan store preparation",
+      "seo_title": "Get your store ready for Ramadan 2027: a 5-week plan | Saheel",
+      "seo_description": "A weekly plan to prepare your online store before Ramadan: offer and stock, then the store and designs, then ad testing and launch, and what to review until Eid.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/seasons",
+      "static_file": "seasons.html",
+      "label": "Store seasons",
+      "seo_title": "Saudi online store seasons and dates for 2027 | Saheel",
+      "seo_description": "A 2027 calendar of shopping seasons in Saudi Arabia: Ramadan, both Eids, Founding Day, back to school, National Day and November sales, and when to start preparing.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/store-check",
+      "static_file": "store-check.html",
+      "label": "Store check",
+      "seo_title": "Free online store check with three notes | Saheel",
+      "seo_description": "Send your online store link. Someone from Saheel's team browses it on mobile, right through to checkout, then we send you three specific notes on WhatsApp for free.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/salla-marketing",
+      "static_file": "salla-marketing.html",
+      "label": "Salla store marketing",
+      "seo_title": "Salla store marketing: ads, SEO and tracking | Saheel",
+      "seo_description": "Marketing for your Salla store, from links and titles to ads and order tracking, with an agency that works with four Salla stores and shows their numbers.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/zid-marketing",
+      "static_file": "zid-marketing.html",
+      "label": "Zid store marketing",
+      "seo_title": "Marketing services for Zid stores: visibility and ads | Saheel",
+      "seo_description": "Six points to review in your Zid store settings, then a plan for showing up on Google, ad campaigns and measuring orders with numbers you can trust.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/tools/roas-calculator",
+      "static_file": "roas-calculator.html",
+      "label": "ROAS calculator",
+      "seo_title": "Free ROAS calculator: is your campaign profitable? | Saheel",
+      "seo_description": "Calculate ROAS, break-even point and campaign profit in riyals from three numbers: ad spend, sales and profit margin. Free, no sign-up.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/book/done",
+      "static_file": "booked.html",
+      "label": "Your meeting details",
+      "seo_title": "Your meeting details | Saheel",
+      "seo_description": "The details of your meeting with Saheel and what to prepare before it.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/privacy",
+      "static_file": "privacy.html",
+      "label": "Privacy policy",
+      "seo_title": "Privacy policy and data protection | Saheel",
+      "seo_description": "What data reaches Saheel when you visit the site or contact us, how we use it and how long we keep it, and your rights under the Saudi Personal Data Protection Law.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/seo",
+      "static_file": "service-seo.html",
+      "label": "Search engine optimization",
+      "seo_title": "SEO for online stores and websites | Saheel",
+      "seo_description": "We pick the right keywords and improve your site so it climbs the search results. We work on: keywords, page improvement, technical SEO, content that answers searches.",
+      "og_image": "/images/og/seo.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/ad-campaigns",
+      "static_file": "service-ads.html",
+      "label": "Ad campaign management",
+      "seo_title": "Ad campaign management for online stores | Saheel",
+      "seo_description": "We choose the product, platform and budget, then run the campaign around your goal. We work on: winning product, audience, budget, monitoring and improvement.",
+      "og_image": "/images/og/ads.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/social-media",
+      "static_file": "service-social.html",
+      "label": "Social media management",
+      "seo_title": "Social media management and content creation | Saheel",
+      "seo_description": "Content strategy and channel management that grow followers and engagement. We work on: strategy, publishing plan, writing and designing posts, reading engagement.",
+      "og_image": "/images/og/social.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/branding",
+      "static_file": "service-branding.html",
+      "label": "Branding and identity",
+      "seo_title": "Visual identity and branding design | Saheel",
+      "seo_description": "A logo, colors and type that reflect your vision and set your brand apart. We work on: understanding the brand, logo, colors and type, usage guide.",
+      "og_image": "/images/og/branding.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/graphic-design",
+      "static_file": "service-design.html",
+      "label": "Graphic design",
+      "seo_title": "Graphic design for social media and ads | Saheel",
+      "seo_description": "Creative logos and designs in colors made for each brand. We work on: social media designs, ad designs, store banners, print and packaging.",
+      "og_image": "/images/og/design.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/motion-graphics",
+      "static_file": "service-motion.html",
+      "label": "Motion graphics",
+      "seo_title": "Motion graphics video design for ads | Saheel",
+      "seo_description": "Videos that present your services and products and turn ideas into motion. We work on: idea and script, storyboards, animation and sound, versions for every platform.",
+      "og_image": "/images/og/motion.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/conversion-rate",
+      "static_file": "service-cro.html",
+      "label": "Conversion rate optimization",
+      "seo_title": "Conversion rate optimization (CRO) for online stores | Saheel",
+      "seo_description": "We map your customer's journey and pain points, and make your site easier to buy from. We work on: customer journey, pain points, clearer pages, shorter checkout.",
+      "og_image": "/images/og/cro.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/analytics",
+      "static_file": "service-analytics.html",
+      "label": "Analytics and tracking",
+      "seo_title": "Analytics and performance tracking for online stores | Saheel",
+      "seo_description": "We follow your store's profit and monthly goals, and check its pages continuously. We work on: tracking setup, monthly goals, profit monitoring, page checks.",
+      "og_image": "/images/og/analytics.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/online-stores",
+      "static_file": "service-stores.html",
+      "label": "Online store design",
+      "seo_title": "Online store design in your brand identity | Saheel",
+      "seo_description": "A store that reflects your identity and connects to payment and inventory systems. We work on: storefront, product organization, payment, inventory, mobile.",
+      "og_image": "/images/og/stores.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/custom-apps",
+      "static_file": "service-apps.html",
+      "label": "Custom app design",
+      "seo_title": "Custom mobile app design for stores | Saheel",
+      "seo_description": "An app built for your store, easy to use and connected to your current system. We work on: defining features, screen design, system integration, launch and development.",
+      "og_image": "/images/og/apps.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/services/google-services",
+      "static_file": "service-google.html",
+      "label": "Google services for stores",
+      "seo_title": "Google services for stores: Ads, Analytics and Merchant | Saheel",
+      "seo_description": "Google Ads, Analytics, Search Console and Merchant working as one system. We work on: Google Ads, Google Analytics, Search Console, Merchant Center.",
+      "og_image": "/images/og/google.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/results/coffeetak",
+      "static_file": "result-coffeetak.html",
+      "label": "Coffeetak story",
+      "seo_title": "Coffeetak store story: coffee and coffee gear | Saheel",
+      "seo_description": "How we work with Coffeetak on Salla, and what its 2025 numbers mean: a 28.27× return on ad spend, and 374 orders from 25,941 visits.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/results/lataif",
+      "static_file": "result-lataif.html",
+      "label": "Lataif story",
+      "seo_title": "Lataif store story: oriental perfumes | Saheel",
+      "seo_description": "How we work with Lataif on Salla, and what its 2025 numbers mean: a 13.24× return on ad spend, and 421 orders from 7,733 visits.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/results/maria",
+      "static_file": "result-maria.html",
+      "label": "Maria Beauty story",
+      "seo_title": "Maria Beauty store story: makeup and perfumes | Saheel",
+      "seo_description": "How we work with Maria Beauty on Salla, and what its 2025 numbers mean: a 4.11× return on ad spend, and 2,685 orders from 231,655 visits.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    },
+    {
+      "path": "/results/allure",
+      "static_file": "result-allure.html",
+      "label": "Allure story",
+      "seo_title": "Allure store story: abayas | Saheel",
+      "seo_description": "How we work with Allure on Salla, and what its 2025 numbers mean: a 3.07× return on ad spend, and 2,120 orders from 40,314 visits.",
+      "og_image": "/images/og/saheel.jpg",
+      "schema_type": "WebPage"
+    }
+  ],
+  "service_groups": [
+    {
+      "key": "visibility",
+      "name": "Visibility",
+      "goal": "So people searching for you find you",
+      "sort": 1
+    },
+    {
+      "key": "ads",
+      "name": "Advertising",
+      "goal": "So you reach people who haven't heard of you",
+      "sort": 2
+    },
+    {
+      "key": "identity",
+      "name": "Identity",
+      "goal": "So people who saw you remember you",
+      "sort": 3
+    },
+    {
+      "key": "store",
+      "name": "Store",
+      "goal": "So people who visit you buy",
+      "sort": 4
+    }
+  ],
+  "services": [
+    {
+      "slug": "seo",
+      "group": "visibility",
+      "sort": 1,
+      "name": "Search engine optimization",
+      "summary": "We pick the right keywords and improve your site so it climbs the search results.",
+      "image": "images/services/seo.webp",
+      "work": [
+        {
+          "title": "Keyword selection",
+          "text": "We look for the words your customers actually type, and rank them by how close they are to a purchase."
+        },
+        {
+          "title": "Page improvement",
+          "text": "Titles, descriptions and content order on product and category pages."
+        },
+        {
+          "title": "Technical SEO",
+          "text": "Speed, indexing and links, so search engines read your site without obstacles."
+        },
+        {
+          "title": "Content that answers searches",
+          "text": "Pages and articles built on your customers' questions, not keyword stuffing."
+        }
+      ],
+      "signs": [
+        "Your products are good, but they don't appear when people search for them.",
+        "All your visits come from ads, and stop when the ads stop.",
+        "A competitor ranks above you for your own product's name."
+      ],
+      "seo_title": "SEO for online stores and websites | Saheel",
+      "seo_description": "We pick the right keywords and improve your site so it climbs the search results. We work on: keywords, page improvement, technical SEO, content that answers searches.",
+      "og_image": "/images/og/seo.jpg"
+    },
+    {
+      "slug": "google-services",
+      "group": "visibility",
+      "sort": 2,
+      "name": "Google services for stores",
+      "summary": "Google Ads, Analytics, Search Console and Merchant working as one system.",
+      "image": "images/services/google.webp",
+      "work": [
+        {
+          "title": "Google Ads",
+          "text": "Ads that appear to people searching right now for what you sell."
+        },
+        {
+          "title": "Google Analytics",
+          "text": "Where visitors came from, what they did and where they stopped."
+        },
+        {
+          "title": "Search Console",
+          "text": "Following how your pages appear in search and fixing their issues."
+        },
+        {
+          "title": "Merchant Center",
+          "text": "Your products, with photos and prices, inside Google results."
+        }
+      ],
+      "signs": [
+        "Your Google accounts are scattered and not connected.",
+        "You want your products to appear in Shopping results.",
+        "You haven't set up Google's tools for your store yet."
+      ],
+      "seo_title": "Google services for stores: Ads, Analytics and Merchant | Saheel",
+      "seo_description": "Google Ads, Analytics, Search Console and Merchant working as one system. We work on: Google Ads, Google Analytics, Search Console, Merchant Center.",
+      "og_image": "/images/og/google.jpg"
+    },
+    {
+      "slug": "analytics",
+      "group": "visibility",
+      "sort": 3,
+      "name": "Analytics and tracking",
+      "summary": "We follow your store's profit and monthly goals, and check its pages continuously.",
+      "image": "images/services/analytics.webp",
+      "work": [
+        {
+          "title": "Tracking setup",
+          "text": "We connect your store to measurement tools and make sure the numbers are recorded correctly."
+        },
+        {
+          "title": "Monthly goals",
+          "text": "Agreed numbers that we measure against every month."
+        },
+        {
+          "title": "Profit monitoring",
+          "text": "We read sales together with ad cost, not sales alone."
+        },
+        {
+          "title": "Page checks",
+          "text": "We review store pages continuously to find what gets in the way of a sale."
+        }
+      ],
+      "signs": [
+        "You have lots of numbers and don't know which matter.",
+        "Your ad numbers don't match your store numbers.",
+        "You decide by guesswork, not data."
+      ],
+      "seo_title": "Analytics and performance tracking for online stores | Saheel",
+      "seo_description": "We follow your store's profit and monthly goals, and check its pages continuously. We work on: tracking setup, monthly goals, profit monitoring, page checks.",
+      "og_image": "/images/og/analytics.jpg"
+    },
+    {
+      "slug": "ad-campaigns",
+      "group": "ads",
+      "sort": 4,
+      "name": "Ad campaign management",
+      "summary": "We define the winning product, platform and budget, then run the campaign around the brand's goal.",
+      "image": "images/services/ads.webp",
+      "work": [
+        {
+          "title": "The winning product",
+          "text": "We start with the product best able to carry the ad cost and return on it."
+        },
+        {
+          "title": "Platform and audience",
+          "text": "We choose the platform where your customers are, and build the audience around the campaign goal."
+        },
+        {
+          "title": "Budget allocation",
+          "text": "A clear budget for each campaign, moved to whatever proves its results."
+        },
+        {
+          "title": "Monitoring and improvement",
+          "text": "We review the ads, stop the weak ones and develop what works."
+        }
+      ],
+      "signs": [
+        "You spend on ads and don't know what you got back.",
+        "You have a new product and want it to reach a wider audience.",
+        "Your campaigns bring visits, but sales don't move."
+      ],
+      "seo_title": "Ad campaign management for online stores | Saheel",
+      "seo_description": "We choose the product, platform and budget, then run the campaign around your goal. We work on: winning product, audience, budget, monitoring and improvement.",
+      "og_image": "/images/og/ads.jpg"
+    },
+    {
+      "slug": "social-media",
+      "group": "ads",
+      "sort": 5,
+      "name": "Social media management",
+      "summary": "Content strategy and channel management that grow followers and engagement.",
+      "image": "images/services/social.webp",
+      "work": [
+        {
+          "title": "Content strategy",
+          "text": "What we say, to whom and in what tone, on every platform."
+        },
+        {
+          "title": "Publishing plan",
+          "text": "A content calendar you see and approve before anything is published."
+        },
+        {
+          "title": "Writing and designing posts",
+          "text": "Copy and designs that come from your own brand identity."
+        },
+        {
+          "title": "Reading engagement",
+          "text": "We follow what works with your audience, and build the next content on it."
+        }
+      ],
+      "signs": [
+        "Your accounts go quiet for weeks, then come back without a plan.",
+        "You post a lot and get little engagement.",
+        "Your accounts don't look like your store."
+      ],
+      "seo_title": "Social media management and content creation | Saheel",
+      "seo_description": "Content strategy and channel management that grow followers and engagement. We work on: strategy, publishing plan, writing and designing posts, reading engagement.",
+      "og_image": "/images/og/social.jpg"
+    },
+    {
+      "slug": "motion-graphics",
+      "group": "ads",
+      "sort": 6,
+      "name": "Motion graphics",
+      "summary": "Videos that present your services and products and turn ideas into motion.",
+      "image": "images/services/motion.webp",
+      "work": [
+        {
+          "title": "Idea and script",
+          "text": "We condense your message into a short script made for watching."
+        },
+        {
+          "title": "Storyboards",
+          "text": "You see the video's sequence and approve it before animation."
+        },
+        {
+          "title": "Animation and sound",
+          "text": "Movement and rhythm that serve the message and the brand's character."
+        },
+        {
+          "title": "Versions for every platform",
+          "text": "Vertical, square and landscape sizes from the same work."
+        }
+      ],
+      "signs": [
+        "Your service needs explaining, and text alone isn't enough.",
+        "You're preparing to launch a product or campaign.",
+        "You want moving material for your ads, not just images."
+      ],
+      "seo_title": "Motion graphics video design for ads | Saheel",
+      "seo_description": "Videos that present your services and products and turn ideas into motion. We work on: idea and script, storyboards, animation and sound, versions for every platform.",
+      "og_image": "/images/og/motion.jpg"
+    },
+    {
+      "slug": "branding",
+      "group": "identity",
+      "sort": 7,
+      "name": "Branding and identity",
+      "summary": "A logo, colors and type that reflect your vision and set your brand apart.",
+      "image": "images/services/branding.webp",
+      "work": [
+        {
+          "title": "Understanding the brand",
+          "text": "Your vision, your audience and what sets you apart, before a single line is drawn."
+        },
+        {
+          "title": "Logo",
+          "text": "A logo that stays clear on the smallest icon and the largest billboard."
+        },
+        {
+          "title": "Colors and type",
+          "text": "A consistent visual system people recognize before they read your name."
+        },
+        {
+          "title": "Usage guide",
+          "text": "Written rules that protect the identity, whoever applies it."
+        }
+      ],
+      "signs": [
+        "You're starting a new project and want the right foundation.",
+        "Your brand looks different from one platform to the next.",
+        "Your project has grown and its identity no longer represents it."
+      ],
+      "seo_title": "Visual identity and branding design | Saheel",
+      "seo_description": "A logo, colors and type that reflect your vision and set your brand apart. We work on: understanding the brand, logo, colors and type, usage guide.",
+      "og_image": "/images/og/branding.jpg"
+    },
+    {
+      "slug": "graphic-design",
+      "group": "identity",
+      "sort": 8,
+      "name": "Graphic design",
+      "summary": "Creative logos and designs in colors made for each brand.",
+      "image": "images/services/design.webp",
+      "work": [
+        {
+          "title": "Social media designs",
+          "text": "Templates and posts with one identity across every platform."
+        },
+        {
+          "title": "Ad designs",
+          "text": "One clear message in each ad, in every platform's sizes."
+        },
+        {
+          "title": "Store banners",
+          "text": "Storefronts for offers and seasons that lead visitors to the product."
+        },
+        {
+          "title": "Print and packaging",
+          "text": "Print-ready files in your brand colors."
+        }
+      ],
+      "signs": [
+        "You have an identity and need someone to apply it every day.",
+        "You have a season or offer coming up that needs designs.",
+        "Your ads pass people by without stopping them."
+      ],
+      "seo_title": "Graphic design for social media and ads | Saheel",
+      "seo_description": "Creative logos and designs in colors made for each brand. We work on: social media designs, ad designs, store banners, print and packaging.",
+      "og_image": "/images/og/design.jpg"
+    },
+    {
+      "slug": "online-stores",
+      "group": "store",
+      "sort": 9,
+      "name": "Online store design",
+      "summary": "A store that reflects your identity and connects to payment and inventory systems.",
+      "image": "images/services/stores.webp",
+      "work": [
+        {
+          "title": "A storefront in your identity",
+          "text": "Your brand's colors, type and images on every page."
+        },
+        {
+          "title": "Product organization",
+          "text": "Sections and categories that get visitors to what they want quickly."
+        },
+        {
+          "title": "Payment and inventory",
+          "text": "Connecting the store to payment and inventory systems."
+        },
+        {
+          "title": "Mobile-first experience",
+          "text": "Comfortable browsing and buying on a small screen."
+        }
+      ],
+      "signs": [
+        "You sell through your accounts and want a store of your own.",
+        "Your current store doesn't look like your brand.",
+        "You've added many products and they've become hard to reach."
+      ],
+      "seo_title": "Online store design in your brand identity | Saheel",
+      "seo_description": "A store that reflects your identity and connects to payment and inventory systems. We work on: storefront, product organization, payment, inventory, mobile.",
+      "og_image": "/images/og/stores.jpg"
+    },
+    {
+      "slug": "custom-apps",
+      "group": "store",
+      "sort": 10,
+      "name": "Custom app design",
+      "summary": "An app built for your store, easy to use and connected to your current system.",
+      "image": "images/services/apps.webp",
+      "work": [
+        {
+          "title": "Defining features",
+          "text": "We agree on what your customer needs in the app, and leave out what they don't."
+        },
+        {
+          "title": "Screen design",
+          "text": "You see the app screen by screen before it's built."
+        },
+        {
+          "title": "System integration",
+          "text": "Products, orders and customers from the same system you use now."
+        },
+        {
+          "title": "Launch and development",
+          "text": "We follow usage after launch, and improve in order of priority."
+        }
+      ],
+      "signs": [
+        "Your customers buy from you regularly, and you want to stay closer to them.",
+        "You need a feature your current store doesn't offer.",
+        "Most of your visitors are on mobile."
+      ],
+      "seo_title": "Custom mobile app design for stores | Saheel",
+      "seo_description": "An app built for your store, easy to use and connected to your current system. We work on: defining features, screen design, system integration, launch and development.",
+      "og_image": "/images/og/apps.jpg"
+    },
+    {
+      "slug": "conversion-rate",
+      "group": "store",
+      "sort": 11,
+      "name": "Conversion rate optimization",
+      "summary": "We map your customer's journey and pain points, and make your site easier to buy from.",
+      "image": "images/services/cro.webp",
+      "work": [
+        {
+          "title": "Customer journey",
+          "text": "We trace the visitor's steps from the first page to payment."
+        },
+        {
+          "title": "Pain points",
+          "text": "We find where people hesitate and where they leave."
+        },
+        {
+          "title": "Clearer pages",
+          "text": "Photos, descriptions and buttons that answer buyers' questions before they ask."
+        },
+        {
+          "title": "Shorter checkout",
+          "text": "Fewer steps between the cart and order confirmation."
+        }
+      ],
+      "signs": [
+        "You get many visits and few orders.",
+        "Customers add to cart, then don't finish.",
+        "You want more sales without raising the ad budget."
+      ],
+      "seo_title": "Conversion rate optimization (CRO) for online stores | Saheel",
+      "seo_description": "We map your customer's journey and pain points, and make your site easier to buy from. We work on: customer journey, pain points, clearer pages, shorter checkout.",
+      "og_image": "/images/og/cro.jpg"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "store-not-showing-on-google",
+      "approved": true,
+      "group": "visibility",
+      "service": "seo",
+      "sort": 1,
+      "title": "Why doesn't your store show up on Google? Seven causes and their fixes",
+      "excerpt": "The store works and the products are ready, but search doesn't show your name. Start at the top of the list: the causes run from the easiest to check.",
+      "takeaways": [
+        "First make sure Google knows your pages, then think about their ranking.",
+        "Descriptions copied from the supplier are among the top reasons product pages are weak.",
+        "Results take time, and you measure them in Search Console, not by guessing."
+      ],
+      "body_html": "<h2 id=\"part-1\">How do you know if Google sees your store?</h2>\n<p>In Google search, type site: followed directly by your domain name with no space. If your pages appear, the store is indexed and your problem is ranking. If nothing appears, the problem is usually access or indexing.</p>\n<p>More accurate than that is Google Search Console, a free tool that shows your indexed and non-indexed pages and the reason for each.</p>\n<h2 id=\"part-2\">Causes that block you from appearing at all</h2>\n<h3>1. The store is new and search engines haven't reached it</h3>\n<p>Discovering a new site can take from days to weeks. Connect your store to Search Console, submit the sitemap, and put its link in your official accounts.</p>\n<h3>2. Indexing is blocked</h3>\n<p>A noindex tag or a store password left from the setup stage is enough to hide it. Review the visibility settings in your store dashboard, then check the page with the URL inspection tool in Search Console.</p>\n<h3>3. Pages no link leads to</h3>\n<p>A product that isn't in any category and has no link pointing to it is hard to discover. Put every product in a category, and every category in the menu.</p>\n<h2 id=\"part-3\">Causes that weaken your ranking</h2>\n<h3>4. Copied descriptions</h3>\n<p>When dozens of stores use the same supplier description, Google finds no reason to put your page forward. Write a description that answers the customer: who the product is for, what size it is and how it's used.</p>\n<h3>5. Words nobody searches for</h3>\n<p>An internal product name or number doesn't help someone searching. In the title, use the name your customer says, with the attribute they care about, such as size, material or occasion.</p>\n<h3>6. Slow pages on mobile</h3>\n<p>Large images are the most common cause. Reduce image dimensions before uploading, and remove add-ons you don't use.</p>\n<h3>7. Nothing but product pages</h3>\n<p>Many people search with a question before they search for a product. An article that answers the question and links to the right product opens a door the product page alone can't.</p>\n<h2 id=\"part-4\">Which cause do you start with?</h2>\n<table><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">Start with</th></tr></thead><tbody><tr><th scope=\"row\">No page appears</th><td>Causes 1, 2 and 3</td></tr><tr><th scope=\"row\">Appears only for your store name</th><td>Causes 4 and 5</td></tr><tr><th scope=\"row\">Appears on later pages</th><td>Causes 4, 6 and 7</td></tr></tbody></table>\n<aside class=\"tip\"><p>Nobody can guarantee first place on Google. What you can control is the quality of your pages, how easy they are to reach, and measuring improvement month after month.</p></aside>",
+      "image": "images/articles/store-not-showing-on-google.webp",
+      "reading_minutes": 2,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Why isn't your store showing on Google? 7 causes | Saheel",
+      "seo_description": "Your store works but doesn't appear in Google search? Seven common causes, from blocked indexing to copied descriptions, and how to check and fix each one yourself.",
+      "og_image": "/images/og/article-store-not-showing-on-google.jpg"
+    },
+    {
+      "slug": "how-to-calculate-roas",
+      "approved": true,
+      "group": "ads",
+      "service": "ad-campaigns",
+      "sort": 2,
+      "title": "How do you calculate ROAS, and when is a campaign profitable?",
+      "excerpt": "A ROAS of 4 can be profit for one store and a loss for another. The difference is the profit margin, and this article shows you how to find your own number.",
+      "takeaways": [
+        "ROAS = sales from ads ÷ ad spend.",
+        "Break-even = 1 ÷ profit margin.",
+        "Compare your campaign with your own break-even, not with other stores' numbers."
+      ],
+      "body_html": "<h2 id=\"part-1\">The basic formula</h2>\n<p>Return on ad spend is the value of the sales that came from an ad, divided by what you spent on it.</p>\n<p><strong>An example:</strong> you spent SAR 1,000 on a campaign, and it brought SAR 4,000 in sales. The return is 4, meaning every ad riyal was matched by four riyals in sales.</p>\n<p>But those are sales, not profit. Out of them you pay for the product, shipping, packaging and payment fees.</p>\n<h2 id=\"part-2\">Work out your break-even point</h2>\n<p>Break-even is the return at which you neither make nor lose money. To work it out you need your profit margin before ads.</p>\n<ol><li>Take the selling price without VAT.</li><li>Subtract the cost of the product, shipping, packaging and payment fees.</li><li>Divide what's left by the selling price, and you have your profit margin.</li><li>Divide 1 by the margin, and you have your break-even point.</li></ol>\n<table><thead><tr><th scope=\"col\">Profit margin</th><th scope=\"col\">Break-even point</th></tr></thead><tbody><tr><th scope=\"row\">20%</th><td>5.00</td></tr><tr><th scope=\"row\">25%</th><td>4.00</td></tr><tr><th scope=\"row\">40%</th><td>2.50</td></tr><tr><th scope=\"row\">50%</th><td>2.00</td></tr></tbody></table>\n<p>So a return of 4 means breaking even for a store with a 25% margin, and a clear profit for a store with a 50% margin.</p>\n<aside class=\"tip\"><p>Don't want to do it by hand? Enter your numbers in the <a href=\"/tools/roas-calculator\">free ROAS calculator</a>, and it shows your break-even point and campaign profit in riyals.</p></aside>\n<h2 id=\"part-3\">Mistakes that make the number misleading</h2>\n<ul><li><strong>Adding up all sales:</strong> store sales include people who came from search or bought before. Use sales from ads only.</li><li><strong>Ignoring returns:</strong> a cancelled order sometimes stays counted in the ad dashboard.</li><li><strong>Judging early:</strong> a few days and a few orders aren't enough for a decision.</li><li><strong>Adding platform numbers together:</strong> two platforms may each claim the same order, so the total looks bigger than reality.</li></ul>\n<h2 id=\"part-4\">Is a higher return always better?</h2>\n<p>Not always. A small campaign with a return of 10 may earn less than a bigger one with a return of 5. Look at profit after ads alongside the return.</p>\n<p>You may also accept a lower return on the first order if your customers come back to buy. Work that out from your store data, not from an assumption.</p>\n<aside class=\"tip\"><p>Before raising the budget, make sure the product is in stock and its page sells. The ad brings the visitor, and the page convinces them. The answer may be <a href=\"/services/conversion-rate\">conversion rate optimization</a> before spending more.</p></aside>",
+      "image": "images/articles/how-to-calculate-roas.webp",
+      "reading_minutes": 2,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "How to calculate ROAS for your store, with examples | Saheel",
+      "seo_description": "How to calculate return on ad spend (ROAS) with a clear example, find break-even from your profit margin, and see why a high return can still lose money.",
+      "og_image": "/images/og/article-how-to-calculate-roas.jpg"
+    },
+    {
+      "slug": "visits-without-sales",
+      "approved": true,
+      "group": "store",
+      "service": "conversion-rate",
+      "sort": 3,
+      "title": "Plenty of visits, few sales: where do you lose your customer?",
+      "excerpt": "Before you raise your ad budget, find the step where visitors leave. Each step has a different cause and a different fix.",
+      "takeaways": [
+        "Work out the rate of moving from each step to the next.",
+        "Fix the step that loses the most first.",
+        "Change one thing at a time so you know what helped."
+      ],
+      "body_html": "<h2 id=\"part-1\">Draw the journey in numbers</h2>\n<p>Take the last thirty days' numbers from your store dashboard or Google Analytics, and write how many people reached each step:</p>\n<ol><li>Visited the store</li><li>Opened a product page</li><li>Added to cart</li><li>Started checkout</li><li>Completed the order</li></ol>\n<p>Divide each number by the one before it. The biggest drop is where you start.</p>\n<h2 id=\"part-2\">What does a drop at each step mean?</h2>\n<table><thead><tr><th scope=\"col\">Where they leave</th><th scope=\"col\">Likely cause</th><th scope=\"col\">Start with</th></tr></thead><tbody><tr><th scope=\"row\">Before the product page</th><td>The ad promises one thing and the page shows another</td><td>Match the message and image</td></tr><tr><th scope=\"row\">On the product page</th><td>Missing information or weak photos</td><td>Description, photos and sizes</td></tr><tr><th scope=\"row\">In the cart</th><td>A surprise shipping cost</td><td>Show shipping early</td></tr><tr><th scope=\"row\">At payment</th><td>Too many steps or a missing payment method</td><td>Fewer fields and more ways to pay</td></tr></tbody></table>\n<h2 id=\"part-3\">Look at the product page through the customer's eyes</h2>\n<p>Open the store on your phone, on mobile data rather than Wi-Fi, and try to buy. Ask yourself:</p>\n<ul><li>Do I understand what the product is and who it's for on the first screen?</li><li>Do I know the final price and delivery date before the cart?</li><li>Is the exchange policy clear?</li><li>Is the buy button visible and easy to press?</li><li>Is there a real customer review that reassures me?</li></ul>\n<h2 id=\"part-4\">Try one change</h2>\n<p>If you change the photos, price and description together, you won't know which one made the difference. Choose one change in the weakest step, give it enough time, then compare with the previous period. Watch out for seasons: comparing Ramadan with an ordinary month won't give you a correct answer.</p>\n<aside class=\"tip\"><p>If you have very few visits, the rates swing without meaning. Ask five people to buy in front of you, and you'll learn more than the numbers say.</p></aside>",
+      "image": "images/articles/visits-without-sales.webp",
+      "reading_minutes": 2,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Visits without sales? Where you lose store customers | Saheel",
+      "seo_description": "Your store gets visits but doesn't sell? Follow the customer journey from product page to payment, find the step where they leave, and what to fix first.",
+      "og_image": "/images/og/article-visits-without-sales.jpg"
+    },
+    {
+      "slug": "how-to-choose-marketing-agency",
+      "approved": false,
+      "group": "ads",
+      "service": "ad-campaigns",
+      "sort": 4,
+      "title": "How do you choose a marketing agency for your store? Ten questions before you sign",
+      "excerpt": "Every agency shows its best work. The difference appears when you ask what happens after signing, who owns your accounts, and what if the campaign doesn't work.",
+      "takeaways": [
+        "Set your goal and numbers before you ask for the first quote.",
+        "Your ad accounts and data are in your name, from day one.",
+        "Anyone who guarantees you a sales figure before seeing your store has nothing to base it on."
+      ],
+      "body_html": "<aside class=\"tip\"><p>We're a marketing agency, so we have an interest in this topic. That's why we wrote questions that work for any agency, including us.</p></aside>\n<h2 id=\"part-1\">Before you contact any agency</h2>\n<p>Prepare short answers on three things. Without them you'll be comparing quotes that aren't alike:</p>\n<ul><li><strong>Goal:</strong> more sales, new customers or a product launch. Choose the one that comes first.</li><li><strong>Current situation:</strong> the last three months' sales, what you spent on ads and your profit margin.</li><li><strong>Limits:</strong> a budget you can keep up for several months, not just one.</li></ul>\n<h2 id=\"part-2\">Questions about experience</h2>\n<h3>1. Have you worked with a store like mine?</h3>\n<p>Similar product price and buying pattern matter more than the same line of business. Selling something people rebuy every month is different from selling a piece bought once a year.</p>\n<h3>2. What did you do yourselves to get this result?</h3>\n<p>A sales figure alone doesn't explain the agency's part. Ask about the period, the situation before it and the service provided.</p>\n<h3>3. Can I talk to a current client?</h3>\n<p>A short call with a store owner tells you more about commitment and communication than any presentation.</p>\n<h2 id=\"part-3\">Questions about daily work</h2>\n<h3>4. Who will work on my account?</h3>\n<p>Ask for the name of the person you'll be in touch with, and who does the ads and design. Not everyone has to attend, but you should know who is responsible.</p>\n<h3>5. What does the work include, and what doesn't it?</h3>\n<p>Number of designs, platforms, copywriting and store changes. Whatever isn't written in the quote becomes a dispute later.</p>\n<h3>6. What do you need from me?</h3>\n<p>An agency that asks nothing of you hasn't thought about delivery yet. It will need photos, information and quick approvals.</p>\n<h2 id=\"part-4\">Questions about numbers</h2>\n<h3>7. How will we measure success?</h3>\n<p>Agree on two or three numbers before you start, such as cost per order and return on ad spend. And find your break-even first with the <a href=\"/tools/roas-calculator\">ROAS calculator</a>.</p>\n<h3>8. What will I receive, and when?</h3>\n<p>Ask for a real sample report with the client's details hidden. A good report says what happened, why, and what the next step is.</p>\n<h2 id=\"part-5\">Questions about ownership and leaving</h2>\n<h3>9. Whose name are the accounts in?</h3>\n<p>The ad account, analytics account, pixel and audiences are created in your business's name, and the agency gets access to them. That way your campaign history stays with you if you stop working together. Don't send your password to anyone. Platforms let you add a user with specific access.</p>\n<h3>10. How does the contract end?</h3>\n<p>Ask about the contract term, the notice period, what happens to unfinished work, and who owns the design source files.</p>\n<h2 id=\"part-6\">Signs that you should stop</h2>\n<table><thead><tr><th scope=\"col\">What you hear</th><th scope=\"col\">Why it's a concern</th></tr></thead><tbody><tr><th scope=\"row\">We guarantee you specific sales</th><td>The result also depends on your product, your price and the market</td></tr><tr><th scope=\"row\">It's easier for you if the accounts are with us</th><td>You may lose your data when you stop working together</td></tr><tr><th scope=\"row\">Our plan works for every store</th><td>Nobody has asked about your store yet</td></tr><tr><th scope=\"row\">Sign today only</th><td>A decision that lasts months isn't made in one call</td></tr></tbody></table>\n<h2 id=\"part-7\">How do you compare two quotes?</h2>\n<ol><li>Put both quotes in one table: scope, platforms, number of items, duration and what's not included.</li><li>Remove what you don't need now from both.</li><li>Ask each agency: if you had only one month, what would you start with?</li><li>Choose whoever explained the reason, not whoever promised the biggest number.</li></ol>\n<aside class=\"tip\"><p>Start with a small, defined scope if you're hesitant, such as one campaign or a store review. You'll learn how they work before a longer commitment.</p></aside>",
+      "image": "images/articles/how-to-choose-marketing-agency.webp",
+      "reading_minutes": 3,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "How to choose a marketing agency: 10 questions to ask | Saheel",
+      "seo_description": "Ten questions to ask any marketing agency before you sign: account ownership, past results, scope of work, reports, exit terms, and signs that you should stop.",
+      "og_image": "/images/og/article-how-to-choose-marketing-agency.jpg"
+    },
+    {
+      "slug": "ad-management-cost",
+      "approved": false,
+      "group": "ads",
+      "service": "ad-campaigns",
+      "sort": 5,
+      "title": "Ad management cost for your store: what raises it and how to compare quotes",
+      "excerpt": "You ask for three ad management quotes and get three numbers far apart. Most likely they aren't describing the same work.",
+      "takeaways": [
+        "The ad budget goes to the platform. The fees go to whoever manages it.",
+        "Scope of work explains most of the difference between quotes.",
+        "Weigh the whole cost against your profit, not your sales."
+      ],
+      "body_html": "<h2 id=\"part-1\">Four items, not one</h2>\n<p>When you ask about the cost of ads, you're asking about several things:</p>\n<ul><li><strong>Ad budget:</strong> what you pay Google, Snapchat, TikTok or Meta for exposure.</li><li><strong>Management fees:</strong> payment for planning, setup, follow-up and reports.</li><li><strong>Content:</strong> designs, video, photography and copy.</li><li><strong>Preparation:</strong> connecting tracking and fixing product pages before the first campaign.</li></ul>\n<p>Ask everyone who sends you a quote which of these the number includes. One quote may look lower only because it leaves out the designs.</p>\n<h2 id=\"part-2\">How fees are charged</h2>\n<table><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Suits you if</th><th scope=\"col\">Watch out for</th></tr></thead><tbody><tr><th scope=\"row\">Fixed monthly amount</th><td>The scope of work is clear and stable</td><td>What happens when the work grows or shrinks</td></tr><tr><th scope=\"row\">A percentage of ad budget</th><td>Your budget changes a lot</td><td>Higher spend raises the fee, whether or not the campaign works</td></tr><tr><th scope=\"row\">A percentage of sales</th><td>Tracking is accurate and agreed on</td><td>Which sales count, and whether returns are deducted</td></tr><tr><th scope=\"row\">Amount for a set project</th><td>You only want to launch a campaign or season</td><td>Who follows up once the project ends</td></tr></tbody></table>\n<p>No method is always best. What matters is knowing what raises the amount and what lowers it.</p>\n<h2 id=\"part-3\">What raises the cost?</h2>\n<ul><li><strong>Number of platforms:</strong> each platform needs setup, sizes and follow-up.</li><li><strong>Amount of content:</strong> video takes more work than an image, and refreshing weekly takes more than monthly.</li><li><strong>Number of products:</strong> a store with ten products is different from a store with a thousand.</li><li><strong>State of the store:</strong> broken tracking or weak pages mean preparation before ads.</li><li><strong>Response speed required:</strong> seasons and daily follow-up take more time.</li></ul>\n<h2 id=\"part-4\">How do you lower it without hurting results?</h2>\n<ol><li>Start with one platform where your customers are, and add the second once you understand the first.</li><li>Choose one or two products, not the whole store.</li><li>Prepare good photos and product information yourself.</li><li>Fix the <a href=\"/blog/visits-without-sales\">product page</a> before raising the budget. An ad can't rescue a page that doesn't convince.</li></ol>\n<h2 id=\"part-5\">Can your profits carry the cost?</h2>\n<p>Add ad budget, fees and content into one number. Then ask: how much do I need in sales for the profit to cover it?</p>\n<p><strong>Sales needed to break even = total cost ÷ profit margin.</strong></p>\n<p>If your margin is 25%, you need sales worth four times the total cost to break even. At 50% you need only twice. If that number looks far from your current sales, start with a smaller scope.</p>\n<aside class=\"tip\"><p>The <a href=\"/tools/roas-calculator\">ROAS calculator</a> works out break-even for ads alone. For the full picture, enter the total of ads, fees and content in the ad spend field.</p></aside>\n<h2 id=\"part-6\">Questions to send with your quote request</h2>\n<ul><li>Is the ad budget inside the amount or outside it?</li><li>How many designs or videos are included, and how many revisions?</li><li>Does it cover connecting tracking and checking that orders are recorded?</li><li>Does the amount include VAT?</li><li>What happens to the amount if I raise the budget or pause it for a month?</li></ul>\n<aside class=\"tip\"><p>The cheapest quote isn't always a mistake, and the most expensive isn't always best. Ask each party to write down what they'll do in the first thirty days, then compare that.</p></aside>",
+      "image": "images/articles/ad-management-cost.webp",
+      "reading_minutes": 3,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "What does ad management cost for a store? | Saheel",
+      "seo_description": "Why do ad management quotes differ? See the difference between ad budget and management fees, the four ways to charge, what raises the cost, and how to compare quotes.",
+      "og_image": "/images/og/article-ad-management-cost.jpg"
+    },
+    {
+      "slug": "agency-employee-or-freelancer",
+      "approved": false,
+      "group": "ads",
+      "service": "social-media",
+      "sort": 6,
+      "title": "Marketing agency, employee or freelancer?",
+      "excerpt": "The answer isn't about who is better. It's about how much work you have, how many skills you need, and how much time you have to follow up.",
+      "takeaways": [
+        "Steady daily work of one kind: an employee.",
+        "One clear task with an end: a freelancer.",
+        "Several skills working toward one goal: an agency."
+      ],
+      "body_html": "<aside class=\"tip\"><p>We're an agency, and in this article there are cases where we recommend another option.</p></aside>\n<h2 id=\"part-1\">Quick comparison</h2>\n<table><thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Employee</th><th scope=\"col\">Freelancer</th><th scope=\"col\">Agency</th></tr></thead><tbody><tr><th scope=\"row\">Skills</th><td>One or two areas in depth</td><td>Usually one skill</td><td>A team with several specialties</td></tr><tr><th scope=\"row\">Knowing your product</th><td>Highest over time</td><td>Limited to the task</td><td>Needs time at the start</td></tr><tr><th scope=\"row\">Availability</th><td>Daily</td><td>Depends on their commitments</td><td>As agreed</td></tr><tr><th scope=\"row\">Follow-up from you</th><td>Daily</td><td>Per task</td><td>Approval and regular review</td></tr><tr><th scope=\"row\">During absence</th><td>Work stops or is delayed</td><td>Work usually stops</td><td>Someone else should step in</td></tr><tr><th scope=\"row\">Starting and stopping</th><td>Slowest</td><td>Fastest</td><td>Depends on the contract term</td></tr></tbody></table>\n<h2 id=\"part-2\">When does an employee suit you?</h2>\n<ul><li>You have daily work that fills their time, such as answering customers, photographing products and publishing.</li><li>Your product needs deep knowledge that can't be passed on in a meeting.</li><li>You have someone to guide them and review their work.</li></ul>\n<p>Don't look for one person who designs, shoots, writes, runs ads and analyzes numbers. You may find them, but you'll be building all your marketing on one person.</p>\n<h2 id=\"part-3\">When does a freelancer suit you?</h2>\n<ul><li>The task is clear and has an end: an identity, a video, or descriptions for fifty products.</li><li>You know what you want and can judge its quality.</li><li>Your store isn't affected much if delivery slips by a few days.</li></ul>\n<p>Write down exactly what you'll receive: number of files and formats, number of revisions, and the date of each stage.</p>\n<h2 id=\"part-4\">When does an agency suit you?</h2>\n<ul><li>You need ads, design, tracking and store improvement at the same time.</li><li>You don't want to coordinate four people yourself.</li><li>You have a budget for several months, and a product people have proven they buy.</li></ul>\n<p>It may not suit you now if you haven't sold yet and are testing the idea. Start by yourself with a small budget, then ask for help once you know what's holding you back. The <a href=\"/blog/store-launch-checklist\">pre-launch checklist</a> will help.</p>\n<h2 id=\"part-5\">Costs the comparison doesn't show</h2>\n<ul><li><strong>Employee:</strong> what's added to the salary, such as insurance, leave and equipment, plus hiring and training time.</li><li><strong>Freelancer:</strong> your time explaining and reviewing, and finding a replacement if they're busy.</li><li><strong>Agency:</strong> whatever is outside the scope, and the ad budget paid to the platforms.</li></ul>\n<p>Compare the whole cost, including your own hours.</p>\n<h2 id=\"part-6\">Combining two options</h2>\n<p>Many stores don't need just one option. An employee who knows the product, shoots and replies, plus an agency that runs ads and analytics, is a practical setup. The condition is one named person responsible for each task.</p>\n<h2 id=\"part-7\">How do you decide in ten minutes?</h2>\n<ol><li>List every marketing task you need this month.</li><li>Next to each task, write the hours and the skill required.</li><li>If the hours gather in one skill every day, look for an employee.</li><li>If it's one task with an end, look for a freelancer.</li><li>If they spread over three skills or more, ask an agency for a quote. Use our <a href=\"/blog/how-to-choose-marketing-agency\">questions for choosing an agency</a> with it.</li></ol>\n<aside class=\"tip\"><p>Whatever you choose, keep the accounts and files in your business's name, and review <a href=\"/blog/weekly-store-metrics\">six numbers every week</a> yourself. Whoever owns the numbers can change the person without starting from zero.</p></aside>",
+      "image": "images/articles/agency-employee-or-freelancer.webp",
+      "reading_minutes": 2,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Marketing agency, employee or freelancer? Which fits | Saheel",
+      "seo_description": "A practical comparison of an agency, an employee and a freelancer: when each one suits you, the costs that don't show, how to combine two, and signs it's time to change.",
+      "og_image": "/images/og/article-agency-employee-or-freelancer.jpg"
+    },
+    {
+      "slug": "brand-identity-before-launch",
+      "approved": true,
+      "group": "identity",
+      "service": "branding",
+      "sort": 7,
+      "title": "A visual identity is more than a logo: what to prepare before launch",
+      "excerpt": "People see your posts, packaging and store before they remember your logo. Identity is what makes all of it look like it comes from one place.",
+      "takeaways": [
+        "Start with who you're speaking to and what you promise them, then the look.",
+        "An identity is a system: logo, colors, type, images and tone.",
+        "Ask for the source files and usage guide on delivery."
+      ],
+      "body_html": "<h2 id=\"part-1\">Before colors: three questions</h2>\n<p>Good design answers questions. It doesn't start from a favorite color. Prepare written answers to:</p>\n<ul><li>Who is your customer, and what matters to them when buying?</li><li>What do you offer that nobody else offers in the same way?</li><li>If your brand were a person, how would it speak?</li></ul>\n<h2 id=\"part-2\">What makes up an identity?</h2>\n<h3>Logo</h3>\n<p>You need it in more than one form: full, shortened for small spaces, and a one-color version. Test it at profile picture size, because that's where most people will see it first.</p>\n<h3>Colors</h3>\n<p>A main color, one or two supporting colors, and neutrals for text and backgrounds. Make sure text is easy to read on every color.</p>\n<h3>Type</h3>\n<p>A clear Arabic typeface in several weights, with a Latin typeface close to it in character. Check the commercial license before you commit.</p>\n<h3>Photos and illustrations</h3>\n<p>One way of shooting: light, background and angle. When it changes from post to post, the identity weakens even if the logo is excellent.</p>\n<h3>Tone</h3>\n<p>How you greet your customer, how you apologize, and which words you don't use. Tone is part of the identity just as much as color.</p>\n<h2 id=\"part-3\">What do you receive at the end?</h2>\n<table><thead><tr><th scope=\"col\">File</th><th scope=\"col\">Why you need it</th></tr></thead><tbody><tr><th scope=\"row\">SVG or AI</th><td>Scales up and down without loss, for print and signs</td></tr><tr><th scope=\"row\">PNG with a transparent background</th><td>For the store, offers and posts</td></tr><tr><th scope=\"row\">Color codes</th><td>So everyone uses the same shade</td></tr><tr><th scope=\"row\">Usage guide</th><td>Shows right and wrong to whoever works after you</td></tr></tbody></table>\n<h2 id=\"part-4\">Do you need a new identity or a refresh?</h2>\n<p>If your customers know you by your current look, a quiet refresh is safer than starting from zero. But if your business or audience has changed, or you get confused with a competitor, it's time for a new identity.</p>\n<aside class=\"tip\"><p>Before you settle on a name and logo, search for them in the trademark database of the Saudi Authority for Intellectual Property. Changing a name after launch is expensive.</p></aside>",
+      "image": "images/articles/brand-identity-before-launch.webp",
+      "reading_minutes": 2,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Visual identity: what to prepare before you launch | Saheel",
+      "seo_description": "A logo is one part of a visual identity. See what your brand needs before launch: colors, type, images and tone, and the files you should receive.",
+      "og_image": "/images/og/article-brand-identity-before-launch.jpg"
+    },
+    {
+      "slug": "google-merchant-center-guide",
+      "approved": true,
+      "group": "visibility",
+      "service": "google-services",
+      "sort": 8,
+      "title": "Google Merchant Center for your store: what it is and how to prepare",
+      "excerpt": "When someone searches for a product and sees a photo, a price and a store name, the data usually came from here.",
+      "takeaways": [
+        "Merchant Center is where you send your product data.",
+        "Price and availability must always match the product page.",
+        "Make shipping, returns and contact details clear before you apply."
+      ],
+      "body_html": "<h2 id=\"part-1\">What does it do?</h2>\n<p>Merchant Center is a free Google tool that receives your product data: name, photo, price, availability and link. Google uses it to show your products in its shopping surfaces, and in Shopping ads when it's linked to a Google Ads account.</p>\n<p>Free and paid listings both depend on the same data, so data quality is the foundation either way.</p>\n<h2 id=\"part-2\">What to prepare before signing up</h2>\n<ul><li>Your store's own domain, with ownership you can verify.</li><li>A clear page for your return policy, and another for shipping and its cost.</li><li>Real contact details visible in the store.</li><li>A secure checkout that works from start to finish.</li></ul>\n<h2 id=\"part-3\">The product data that matters</h2>\n<table><thead><tr><th scope=\"col\">Field</th><th scope=\"col\">Watch out for</th></tr></thead><tbody><tr><th scope=\"row\">Title</th><td>The product name and its key attribute, without promotional phrases</td></tr><tr><th scope=\"row\">Image</th><td>Clear, with no text or watermark</td></tr><tr><th scope=\"row\">Price</th><td>Matches the product page and includes VAT</td></tr><tr><th scope=\"row\">Availability</th><td>Updates automatically with stock</td></tr><tr><th scope=\"row\">GTIN (global trade number)</th><td>Add it if the product has a manufacturer barcode</td></tr></tbody></table>\n<h2 id=\"part-4\">The most common rejection reasons</h2>\n<ol><li>The feed price differs from the page price after an offer or discount.</li><li>The product sold out in the store but still shows as available in the data.</li><li>An image with a large logo or the word \"sale\" on it.</li><li>Missing policies or unclear contact details.</li><li>A product in a category restricted by Google's policies, such as some health products.</li></ol>\n<h2 id=\"part-5\">Connect it instead of typing it in</h2>\n<p>If your store is on a platform that connects to Google, use that connection, because it updates price and stock automatically. Manual updates work for ten products and wear you out at a hundred.</p>\n<aside class=\"tip\"><p>Once accepted, check the issues page in Merchant Center every week. A product rejected today means lost exposure that nobody tells you about.</p></aside>",
+      "image": "images/articles/google-merchant-center-guide.webp",
+      "reading_minutes": 2,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Google Merchant Center explained for online stores | Saheel",
+      "seo_description": "What Google Merchant Center is, how your products appear in Shopping results, what data to prepare, and how to avoid the common reasons for rejection.",
+      "og_image": "/images/og/article-google-merchant-center-guide.jpg"
+    },
+    {
+      "slug": "monthly-content-plan",
+      "approved": true,
+      "group": "ads",
+      "service": "social-media",
+      "sort": 9,
+      "title": "A monthly content plan for your store in five steps",
+      "excerpt": "If you keep asking \"what do we post today?\", you're missing a plan. Two hours at the start of the month answer it for thirty days.",
+      "takeaways": [
+        "One goal for the month is enough.",
+        "Your best ideas are in your customers' conversations.",
+        "Publish as much as you can manage while keeping the quality."
+      ],
+      "body_html": "<h2 id=\"part-1\">1. Choose one goal</h2>\n<p>A product launch, brand awareness or winning back past customers. The goal decides the type of content and the number you review. If you pick three goals at once, you won't know which one you reached.</p>\n<h2 id=\"part-2\">2. Collect your customers' questions</h2>\n<p>Open your WhatsApp chats and comments, and write down the last twenty questions exactly as people asked them. Every question can be a post, and a repeated one deserves a video.</p>\n<h2 id=\"part-3\">3. Mix the types</h2>\n<p>Don't make every post a sales offer. A simple mix to start with:</p>\n<ul><li><strong>Helps:</strong> how to use something, a comparison or an answer to a question.</li><li><strong>Proves:</strong> a customer's opinion, with their permission, or a look behind the scenes.</li><li><strong>Sells:</strong> a product, a price and a clear invitation.</li><li><strong>Connects:</strong> a question for the audience, or the brand's story.</li></ul>\n<h2 id=\"part-4\">4. Write the schedule</h2>\n<p>An example week with four posts:</p>\n<table><thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Type</th><th scope=\"col\">Idea</th></tr></thead><tbody><tr><th scope=\"row\">Sunday</th><td>Helps</td><td>How to choose the right size</td></tr><tr><th scope=\"row\">Tuesday</th><td>Proves</td><td>Preparing an order from start to packaging</td></tr><tr><th scope=\"row\">Thursday</th><td>Sells</td><td>Weekend product</td></tr><tr><th scope=\"row\">Saturday</th><td>Connects</td><td>Question: which color would you choose?</td></tr></tbody></table>\n<p>Add the seasons that matter to your audience, such as Ramadan, the two Eids, National Day and Founding Day, and start preparing weeks ahead.</p>\n<h2 id=\"part-5\">5. Review and repeat what worked</h2>\n<p>At the end of the month, rank your posts by the number tied to your goal. For awareness look at reach, saves and shares. For selling look at visits and orders. Then redo your two best ideas in a new form, and drop the weakest.</p>\n<aside class=\"tip\"><p>Three good posts a week for a year beat a post every day for a month.</p></aside>",
+      "image": "images/articles/monthly-content-plan.webp",
+      "reading_minutes": 1,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "A monthly content plan for your store in 5 steps | Saheel",
+      "seo_description": "Five steps to a monthly content plan for your store: the goal, customer questions, content types, the schedule and the review. With a ready example for a full week.",
+      "og_image": "/images/og/article-monthly-content-plan.jpg"
+    },
+    {
+      "slug": "store-launch-checklist",
+      "approved": true,
+      "group": "store",
+      "service": "online-stores",
+      "sort": 10,
+      "title": "A checklist before you launch your online store",
+      "excerpt": "The day visitors first arrive is not the time to discover that checkout doesn't work. Go through this list a week before your ads start.",
+      "takeaways": [
+        "Place a complete, real order from your own store.",
+        "Verification and policies come before design.",
+        "Install tracking tools before the first ad riyal."
+      ],
+      "body_html": "<h2 id=\"part-1\">Verification and policies</h2>\n<ul><li>A commercial registration or freelance certificate that fits your activity.</li><li>Store verification through the Saudi Business Center, with the verification details visible to visitors.</li><li>A return and exchange policy written in clear language.</li><li>A privacy policy that explains what data you collect and why.</li><li>Your VAT number shown, if you're registered for VAT.</li></ul>\n<aside class=\"tip\"><p>Requirements differ by activity and may change. Check with the official authorities before launch. Some products need extra licenses.</p></aside>\n<h2 id=\"part-2\">Products</h2>\n<ul><li>Photos from more than one angle, plus one that shows the real size.</li><li>A description with the material, size and how to use it.</li><li>Correct stock quantities.</li><li>Categories customers understand at first glance, not your warehouse layout.</li></ul>\n<h2 id=\"part-3\">Payment and shipping</h2>\n<ol><li>Order a product from your phone and pay with a real method.</li><li>Check that the customer gets the confirmation message and you get the alert.</li><li>Try an address outside your city, and check the cost and delivery time.</li><li>Cancel the order and refund it, and see how long it takes.</li></ol>\n<h2 id=\"part-4\">Mobile and speed</h2>\n<p>Open the store on at least two different phones. Check the menu, search and cart, and make sure the buttons are easy to press and the text is readable without zooming.</p>\n<h2 id=\"part-5\">Tracking and visibility</h2>\n<ul><li>Install Google Analytics and the tracking tools of the platforms you'll advertise on.</li><li>Make sure the purchase event is recorded once, with the right value.</li><li>Connect the store to Search Console and submit the sitemap.</li><li>Remove the password and any setting that blocks search engines.</li></ul>\n<h2 id=\"part-6\">Launch day</h2>\n<p>Start with a small circle of people you know and close customers, collect their notes for two or three days, then announce it to everyone. Fixing a mistake in front of twenty people is much easier than in front of two thousand.</p>",
+      "image": "images/articles/store-launch-checklist.webp",
+      "reading_minutes": 1,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Pre-launch checklist for a Saudi online store | Saheel",
+      "seo_description": "Review your store before launch: verification and policies, products, payment and shipping, mobile and tracking. A practical list to go through item by item.",
+      "og_image": "/images/og/article-store-launch-checklist.jpg"
+    },
+    {
+      "slug": "weekly-store-metrics",
+      "approved": true,
+      "group": "visibility",
+      "service": "analytics",
+      "sort": 11,
+      "title": "Six numbers to review in your store every week",
+      "excerpt": "Your store dashboard is full of numbers, and most of them don't change a decision. These six are enough to show what needs your attention.",
+      "takeaways": [
+        "Review the numbers on the same day every week.",
+        "Compare with the previous week and the same period last year.",
+        "Every number that changes needs a question, then one decision."
+      ],
+      "body_html": "<h2 id=\"part-1\">The six numbers</h2>\n<table><thead><tr><th scope=\"col\">Metric</th><th scope=\"col\">How it's calculated</th></tr></thead><tbody><tr><th scope=\"row\">Net sales</th><td>Sales after discounts and returns</td></tr><tr><th scope=\"row\">Conversion rate</th><td>Orders ÷ visits × 100</td></tr><tr><th scope=\"row\">Average order value</th><td>Sales ÷ number of orders</td></tr><tr><th scope=\"row\">Customer acquisition cost</th><td>Marketing cost ÷ number of new customers</td></tr><tr><th scope=\"row\">Abandoned carts</th><td>Unfinished carts ÷ all carts × 100</td></tr><tr><th scope=\"row\">Returning customers</th><td>People who bought more than once ÷ all customers × 100</td></tr></tbody></table>\n<h2 id=\"part-2\">Read them together</h2>\n<p>A number alone explains nothing. The story appears when you put two side by side:</p>\n<ul><li><strong>Visits up, sales flat:</strong> review visit quality and the product page.</li><li><strong>Orders flat, sales down:</strong> average order value fell, so review discounts and suggested products.</li><li><strong>Sales up, customer cost up more:</strong> you're growing at the expense of your profit.</li><li><strong>Abandoned carts jumped suddenly:</strong> test payment and shipping right away, because something may be broken.</li></ul>\n<h2 id=\"part-3\">Make it a twenty-minute habit</h2>\n<ol><li>Open one file with the six numbers and a line for each week.</li><li>Next to the line, write what happened: an offer, a holiday or a product selling out.</li><li>Choose one number to work on improving the following week.</li><li>Record what you changed, so you know the reason for the result later.</li></ol>\n<h2 id=\"part-4\">Numbers not to decide on alone</h2>\n<p>Followers, likes and total visits are useful for context, but they can rise while your sales fall. Don't delete them, and don't make them the goal.</p>\n<aside class=\"tip\"><p>One weak week isn't a trend. Wait until you see the same movement for two or three weeks before changing the plan, unless the cause is an obvious fault.</p></aside>",
+      "image": "images/articles/weekly-store-metrics.webp",
+      "reading_minutes": 1,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "6 key store metrics to review every week | Saheel",
+      "seo_description": "Six metrics to follow your store weekly: sales, conversion, average order, customer cost, abandoned carts and returning customers, and how to read them together.",
+      "og_image": "/images/og/article-weekly-store-metrics.jpg"
+    },
+    {
+      "slug": "motion-graphics-or-image",
+      "approved": true,
+      "group": "ads",
+      "service": "motion-graphics",
+      "sort": 12,
+      "title": "Motion graphics or a still image? How to choose for your ad",
+      "excerpt": "Video isn't always better. The right question: does your idea need motion to be understood?",
+      "takeaways": [
+        "Motion suits what needs explaining or has steps.",
+        "An image suits a clear product and a quick offer.",
+        "The script comes first, and motion serves it."
+      ],
+      "body_html": "<h2 id=\"part-1\">A quick test</h2>\n<p>Say your idea in one sentence. If someone who doesn't know your product understands it, an image is enough. If they ask \"how?\", you probably need motion.</p>\n<table><thead><tr><th scope=\"col\">Case</th><th scope=\"col\">Best fit</th></tr></thead><tbody><tr><th scope=\"row\">A discount or limited offer</th><td>Image</td></tr><tr><th scope=\"row\">A product whose look explains itself</th><td>Image</td></tr><tr><th scope=\"row\">A service you can't see, such as software or insurance</th><td>Motion graphics</td></tr><tr><th scope=\"row\">Steps to use or order something</th><td>Motion graphics</td></tr><tr><th scope=\"row\">The product's texture or real movement</th><td>Filmed video</td></tr></tbody></table>\n<h2 id=\"part-2\">What to prepare before ordering a video</h2>\n<ul><li>One goal: what should the viewer do when it ends?</li><li>Where it will be shown: vertical stories are different from a display screen.</li><li>Identity files: logo, colors and type.</li><li>Examples you like, saying exactly what you like about them.</li></ul>\n<h2 id=\"part-3\">How do you write a thirty-second script?</h2>\n<p>Thirty seconds of calm voice-over fits about sixty to seventy words. Split them like this:</p>\n<ol><li><strong>First three seconds:</strong> the problem or question the viewer recognizes.</li><li><strong>Up to second twenty:</strong> the solution in two or three steps.</li><li><strong>To the end:</strong> the result, then one clear request.</li></ol>\n<h2 id=\"part-4\">Details that make the difference</h2>\n<p>Many people watch without sound, so put the important sentences on screen. Leave each one long enough to be read twice. Put your brand name at the start too, because some viewers won't reach the end.</p>\n<h2 id=\"part-5\">Try both</h2>\n<p>If the budget allows, run an image and a video with the same message to the same audience, then compare cost per order, not views. The result with your audience is truer than any general rule.</p>\n<aside class=\"tip\"><p>From one thirty-second video you can get a short clip and still images for posts. Ask for that from the start. It's easier than redoing the work later.</p></aside>",
+      "image": "images/articles/motion-graphics-or-image.webp",
+      "reading_minutes": 1,
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "seo_title": "Motion graphics or an image? Which suits your ad | Saheel",
+      "seo_description": "When does your ad need a motion graphics video, and when is an image enough? A comparison, what to prepare, and how to write a thirty-second script.",
+      "og_image": "/images/og/article-motion-graphics-or-image.jpg"
+    }
+  ],
+  "results": [
+    {
+      "slug": "coffeetak",
+      "name": "Coffeetak",
+      "category": "Coffee and coffee gear",
+      "roas": 28.27,
+      "sales_sar": 129114,
+      "visits": 25941,
+      "orders": 374,
+      "year": 2025,
+      "image": "images/work/coffeetak.webp",
+      "story": {
+        "approved": false,
+        "problem": "",
+        "work": []
+      }
+    },
+    {
+      "slug": "lataif",
+      "name": "Lataif",
+      "category": "Oriental perfumes",
+      "roas": 13.24,
+      "sales_sar": 49025,
+      "visits": 7733,
+      "orders": 421,
+      "year": 2025,
+      "image": "images/work/lataif.webp",
+      "story": {
+        "approved": false,
+        "problem": "",
+        "work": []
+      }
+    },
+    {
+      "slug": "maria",
+      "name": "Maria Beauty",
+      "category": "Makeup and perfumes",
+      "roas": 4.11,
+      "sales_sar": 459233,
+      "visits": 231655,
+      "orders": 2685,
+      "year": 2025,
+      "image": "images/work/maria.webp",
+      "story": {
+        "approved": false,
+        "problem": "",
+        "work": []
+      }
+    },
+    {
+      "slug": "allure",
+      "name": "Allure",
+      "category": "Abayas",
+      "roas": 3.07,
+      "sales_sar": 460286,
+      "visits": 40314,
+      "orders": 2120,
+      "year": 2025,
+      "image": "images/work/allure.webp",
+      "story": {
+        "approved": false,
+        "problem": "",
+        "work": []
+      }
+    }
+  ],
+  "packages": [
+    {
+      "key": "launch",
+      "sort": 1,
+      "name": "Launch package",
+      "fit": "A new project that needs an identity and a store before its first ad.",
+      "services": [
+        "branding",
+        "graphic-design",
+        "online-stores",
+        "analytics"
+      ],
+      "price_from_sar": null,
+      "price_per": "per project",
+      "approved": false
+    },
+    {
+      "key": "growth",
+      "sort": 2,
+      "name": "Growth package",
+      "fit": "A store that already sells and wants more from its ads and visits.",
+      "services": [
+        "ad-campaigns",
+        "social-media",
+        "conversion-rate",
+        "analytics"
+      ],
+      "price_from_sar": null,
+      "price_per": "per month",
+      "approved": false
+    },
+    {
+      "key": "search",
+      "sort": 3,
+      "name": "Visibility package",
+      "fit": "A store that relies on ads alone and wants people to find it in search.",
+      "services": [
+        "seo",
+        "google-services",
+        "analytics"
+      ],
+      "price_from_sar": null,
+      "price_per": "per month",
+      "approved": false
+    }
+  ],
+  "portfolio": [],
+  "company": {
+    "hours": "Saturday to Thursday, 10 am to 6 pm Riyadh time",
+    "legal_name": "",
+    "cr": "",
+    "vat": "",
+    "city": "",
+    "email": ""
+  },
+  "journey": [
+    {
+      "sort": 1,
+      "name": "Discovery",
+      "text": "We learn where you stand and what growth needs.",
+      "need": "Your store link or project idea, and what you've tried before.",
+      "outcome": "A clear picture of where you stand today and your growth priorities."
+    },
+    {
+      "sort": 2,
+      "name": "Planning",
+      "text": "We define the scope of work and the deliverables.",
+      "need": "Your goal, your budget and the date that matters to you.",
+      "outcome": "A plan with an agreed scope and deliverables before any work starts."
+    },
+    {
+      "sort": 3,
+      "name": "Creative",
+      "text": "We develop the content, identity and assets.",
+      "need": "Your current brand files, and your comments on what we present.",
+      "outcome": "Copy, designs and assets ready for approval."
+    },
+    {
+      "sort": 4,
+      "name": "Launch",
+      "text": "We launch campaigns once everything is aligned and approved.",
+      "need": "Your final approval and the account access we need.",
+      "outcome": "Published work, live in front of your customers."
+    },
+    {
+      "sort": 5,
+      "name": "Measurement",
+      "text": "We follow performance and read the indicators.",
+      "need": "What you notice on your side about orders and customers.",
+      "outcome": "A reading of return on ad spend, sales and visits."
+    },
+    {
+      "sort": 6,
+      "name": "Improvement",
+      "text": "We keep improving, in order of priority.",
+      "need": "Your decision on the next priority.",
+      "outcome": "Improvements based on indicators, not guesswork."
+    }
+  ],
+  "booking": {
+    "days": [
+      6,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "times": [
+      "10:00",
+      "11:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00"
+    ],
+    "minutes": 30,
+    "show_days": 12,
+    "notice_hours": 3,
+    "closed": [],
+    "endpoint": ""
+  },
+  "store_check": {
+    "reply": "Within 24 hours",
+    "problems": [
+      {
+        "id": "visits",
+        "name": "Too few visits"
+      },
+      {
+        "id": "sales",
+        "name": "Visits without sales"
+      },
+      {
+        "id": "ads",
+        "name": "Ads are expensive"
+      },
+      {
+        "id": "unsure",
+        "name": "I don't know the cause"
+      }
+    ],
+    "endpoint": ""
+  },
+  "season": {
+    "active": true,
+    "file": "ramadan.html",
+    "start": "2027-02-08",
+    "eid": "2027-03-09",
+    "plan": [
+      {
+        "name": "Offer and stock",
+        "text": "Decide what you'll sell and at what price, before you design any ad.",
+        "need": "Your most requested products, available quantities and the margin on each product.",
+        "work": "We suggest the products to start advertising with, and shape the offer with you.",
+        "from": "2027-01-04",
+        "to": "2027-01-10"
+      },
+      {
+        "name": "Store",
+        "text": "Review the path from product to checkout on mobile.",
+        "need": "Shipping cost, delivery time and delivery areas in Ramadan.",
+        "work": "We review product pages and checkout steps, and set up the Ramadan section in your store.",
+        "from": "2027-01-11",
+        "to": "2027-01-17"
+      },
+      {
+        "name": "Designs and content",
+        "text": "Prepare material for the whole month, not just the first day.",
+        "need": "Product photos, your identity files and design approval.",
+        "work": "We design the storefront, posts and ads in your brand identity.",
+        "from": "2027-01-18",
+        "to": "2027-01-24"
+      },
+      {
+        "name": "Ad testing",
+        "text": "Test with a small budget before the season gets crowded.",
+        "need": "Access to ad accounts, and a testing budget.",
+        "work": "We review tracking, test more than one ad and stop the weak ones.",
+        "from": "2027-01-25",
+        "to": "2027-01-31"
+      },
+      {
+        "name": "Launch",
+        "text": "Check every step, then go.",
+        "need": "Stock confirmation, and who answers your customers in the evening.",
+        "work": "We launch the campaigns once you approve, then follow and improve them.",
+        "from": "2027-02-01",
+        "to": "2027-02-07"
+      }
+    ]
+  },
+  "seasons": {
+    "year": 2027,
+    "approved": false,
+    "items": [
+      {
+        "id": "ramadan",
+        "name": "Ramadan",
+        "date": "2027-02-08",
+        "to": "2027-03-08",
+        "weeks": 5,
+        "moon": true,
+        "href": "ramadan.html",
+        "want": "Home and hosting essentials and clothing, then gifts as Eid gets closer.",
+        "first": "Decide on the products and offer, then prepare the whole month's material in one go.",
+        "mind": "Browsing and buying times shift after iftar, so review when you post and reply.",
+        "prep": "2027-01-04"
+      },
+      {
+        "id": "founding",
+        "name": "Founding Day",
+        "date": "2027-02-22",
+        "weeks": 4,
+        "want": "Clothing, food and gifts with a heritage feel.",
+        "first": "Choose a product with a real link to the occasion, and don't put ornament on everything.",
+        "mind": "In 2027 it falls within Ramadan, so plan both occasions in one schedule.",
+        "to": "2027-02-22",
+        "prep": "2027-01-25"
+      },
+      {
+        "id": "eid-fitr",
+        "name": "Eid al-Fitr",
+        "date": "2027-03-09",
+        "weeks": 4,
+        "moon": true,
+        "want": "Clothing, perfumes, sweets and gifts ready to give.",
+        "first": "Prepare gift sets at more than one price, with wrapping and a card.",
+        "mind": "Show the last order date before Eid in the store and the ad, once you've confirmed it with the shipping company.",
+        "to": "2027-03-09",
+        "prep": "2027-02-09"
+      },
+      {
+        "id": "eid-adha",
+        "name": "Eid al-Adha",
+        "date": "2027-05-16",
+        "weeks": 4,
+        "moon": true,
+        "want": "Eid clothing, kitchen and hosting items, and travel essentials.",
+        "first": "Ask last Eid's customers what they need, and start with them before new audiences.",
+        "mind": "Some delivery services stop during the holiday, so find out their dates early.",
+        "to": "2027-05-16",
+        "prep": "2027-04-18"
+      },
+      {
+        "id": "school",
+        "name": "Back to school",
+        "date": "2027-08-22",
+        "weeks": 5,
+        "soon": "Expected date for students' return, so check the Ministry of Education calendar",
+        "want": "Supplies, bags, clothing and anything that organizes the family's day.",
+        "first": "Group products by school stage, so parents can buy everything at once.",
+        "mind": "Many people buy before the first week, so don't let your campaign start with it.",
+        "to": "2027-08-22",
+        "prep": "2027-07-18"
+      },
+      {
+        "id": "national",
+        "name": "National Day",
+        "date": "2027-09-23",
+        "weeks": 5,
+        "want": "Offers, clothing and gifts in green, and supplies for gatherings.",
+        "first": "Prepare an idea that belongs to your brand, because everyone will post a green design that day.",
+        "mind": "The Ministry of Commerce prohibits using the national flag, the state emblem and images of the leadership on products and in commercial advertising.",
+        "to": "2027-09-23",
+        "prep": "2027-08-19"
+      },
+      {
+        "id": "november",
+        "name": "November sales",
+        "date": "2027-11-26",
+        "weeks": 8,
+        "soon": "The last Friday of November, with many offers starting before it",
+        "want": "Products customers saved all year while waiting for the price.",
+        "first": "Work out the lowest price you can still profit from before you choose a discount.",
+        "mind": "Ads get crowded in these days, so build your audience and customer list beforehand.",
+        "to": "2027-11-26",
+        "prep": "2027-10-01"
+      }
+    ]
+  },
+  "values": [
+    {
+      "term": "A contemporary Saudi identity",
+      "text": "We draw on the nobility of Arabian horses for a strong presence, full of energy and speed."
+    },
+    {
+      "term": "Connected services",
+      "text": "Content, branding, ads, search and e-commerce in one clear plan."
+    },
+    {
+      "term": "Responsible delivery",
+      "text": "We set goals, make clear what is needed and review performance, without promises we cannot prove."
+    }
+  ],
+  "testimonials": [
+    {
+      "sort": 1,
+      "text": "The work was really excellent and the follow-up was daily. Honestly, an effort that deserves thanks.",
+      "name": "Saheel client"
+    },
+    {
+      "sort": 2,
+      "text": "Whoever does not thank people does not thank God. Thank you for your efforts.",
+      "name": "Saheel client"
+    },
+    {
+      "sort": 3,
+      "text": "Everything is excellent, not a single remark.",
+      "name": "Osama"
+    }
+  ],
+  "faqs": [
+    {
+      "group": "Getting started",
+      "sort": 1,
+      "question": "How do we start working with you?",
+      "answer": "With a single WhatsApp message. We begin with discovery to understand where you stand and what growth needs, then agree the scope and deliverables with you before any work starts."
+    },
+    {
+      "group": "Getting started",
+      "sort": 2,
+      "question": "What should I prepare before getting in touch?",
+      "answer": "Your store link or project idea is enough. If you have a specific goal or past campaigns, mention them so we understand your situation faster."
+    },
+    {
+      "group": "Getting started",
+      "sort": 3,
+      "question": "Do I approve the work before it's published?",
+      "answer": "Yes. We launch campaigns once everything is aligned and approved, so nothing goes out under your brand before you agree."
+    },
+    {
+      "group": "Services",
+      "sort": 1,
+      "question": "Do I need all the services together?",
+      "answer": "No. You can start with one service, and the planning stage decides what your project needs."
+    },
+    {
+      "group": "Services",
+      "sort": 2,
+      "question": "Do you work with Salla stores?",
+      "answer": "Yes. The figures on our <a href=\"results.html\">results page</a> come from client stores on Salla."
+    },
+    {
+      "group": "Services",
+      "sort": 3,
+      "question": "I don't know which service suits me. What should I do?",
+      "answer": "Start from your goal on the <a href=\"services.html\">services page</a>, or message us and we'll recommend what fits your project."
+    },
+    {
+      "group": "Results",
+      "sort": 1,
+      "question": "Do you guarantee specific numbers?",
+      "answer": "We don't make promises we cannot prove. We set the goals with you from the start, and review performance in numbers throughout the work."
+    },
+    {
+      "group": "Results",
+      "sort": 2,
+      "question": "How do I know a campaign is working?",
+      "answer": "We measure return on ad spend, sales and visits, and build the next improvements on those indicators."
+    },
+    {
+      "group": "Results",
+      "sort": 3,
+      "question": "What does return on ad spend mean?",
+      "answer": "The value of sales for every riyal spent on ads. A return of <bdi dir='ltr'>4×</bdi> means every ad riyal was matched by four riyals in sales."
+    }
+  ],
+  "faq_drafts": [
+    {
+      "group": "Contract",
+      "question": "Is there a written contract, and how long does it run?",
+      "answer": "Yes. We write down the scope, deliverables, duration and amount before we start. The minimum term for monthly services is <mark class=\"todo\">duration</mark>, while a fixed project ends on delivery."
+    },
+    {
+      "group": "Contract",
+      "question": "How do I end the contract?",
+      "answer": "You tell us in writing <mark class=\"todo\">notice period</mark> ahead. We finish what we agreed during the notice, hand over your files and reports, and remove our access from your accounts. Amounts paid in advance <mark class=\"todo\">refundable or not, and when</mark>."
+    },
+    {
+      "group": "Contract",
+      "question": "How do I pay, and do I get an invoice?",
+      "answer": "Monthly services: <mark class=\"todo\">in advance or at month end</mark>. Projects: <mark class=\"todo\">share of each payment</mark>. Payment method: <mark class=\"todo\">bank transfer or other</mark>. You receive a <mark class=\"todo\">tax or standard</mark> invoice with every payment."
+    },
+    {
+      "group": "Contract",
+      "question": "Is the ad budget included in your fees?",
+      "answer": "No. You pay the ad budget directly to the platform. Our fees cover planning, management and follow-up. The quote shows each amount separately."
+    },
+    {
+      "group": "Contract",
+      "question": "How many revisions are included?",
+      "answer": "<mark class=\"todo\">Number of rounds</mark> for each design or video before approval. Changing the idea after approval is new work that we agree on first."
+    },
+    {
+      "group": "Contract",
+      "question": "What if I need work outside the agreement?",
+      "answer": "We send you its description, cost and date. We don't start or charge for it before you approve in writing."
+    },
+    {
+      "group": "Your accounts and files",
+      "question": "Whose name are the ad accounts in?",
+      "answer": "In your business's name. That covers the ad account, the pixel and the analytics account. We work on them with access you grant us, so your campaign history stays with you if we stop working together."
+    },
+    {
+      "group": "Your accounts and files",
+      "question": "Do you need passwords?",
+      "answer": "No. You add us as users with the access required, and we guide you through the steps. You can remove us at any time."
+    },
+    {
+      "group": "Your accounts and files",
+      "question": "Who owns the designs and the source files?",
+      "answer": "The approved final work is yours once it's paid for. Source files are <mark class=\"todo\">included, at extra cost, or not handed over</mark>. Licensed fonts and images follow their owners' licenses."
+    },
+    {
+      "group": "Your accounts and files",
+      "question": "Which reports do I get, and when?",
+      "answer": "A <mark class=\"todo\">weekly or monthly</mark> report with what was spent, the sales and orders it brought, what changed and the next step. We discuss it with you in a <mark class=\"todo\">meeting or message</mark>."
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/index.html",
+      "to": "/",
+      "status": 301
+    },
+    {
+      "from": "/about.html",
+      "to": "/about",
+      "status": 301
+    },
+    {
+      "from": "/services.html",
+      "to": "/services",
+      "status": 301
+    },
+    {
+      "from": "/results.html",
+      "to": "/results",
+      "status": 301
+    },
+    {
+      "from": "/blog.html",
+      "to": "/blog",
+      "status": 301
+    },
+    {
+      "from": "/journey.html",
+      "to": "/journey",
+      "status": 301
+    },
+    {
+      "from": "/faq.html",
+      "to": "/faq",
+      "status": 301
+    },
+    {
+      "from": "/contact.html",
+      "to": "/contact",
+      "status": 301
+    },
+    {
+      "from": "/portfolio.html",
+      "to": "/portfolio",
+      "status": 301
+    },
+    {
+      "from": "/packages.html",
+      "to": "/packages",
+      "status": 301
+    },
+    {
+      "from": "/book.html",
+      "to": "/book",
+      "status": 301
+    },
+    {
+      "from": "/ramadan.html",
+      "to": "/ramadan",
+      "status": 301
+    },
+    {
+      "from": "/seasons.html",
+      "to": "/seasons",
+      "status": 301
+    },
+    {
+      "from": "/store-check.html",
+      "to": "/store-check",
+      "status": 301
+    },
+    {
+      "from": "/salla-marketing.html",
+      "to": "/salla-marketing",
+      "status": 301
+    },
+    {
+      "from": "/zid-marketing.html",
+      "to": "/zid-marketing",
+      "status": 301
+    },
+    {
+      "from": "/roas-calculator.html",
+      "to": "/tools/roas-calculator",
+      "status": 301
+    },
+    {
+      "from": "/booked.html",
+      "to": "/book/done",
+      "status": 301
+    },
+    {
+      "from": "/privacy.html",
+      "to": "/privacy",
+      "status": 301
+    },
+    {
+      "from": "/service-seo.html",
+      "to": "/services/seo",
+      "status": 301
+    },
+    {
+      "from": "/service-ads.html",
+      "to": "/services/ad-campaigns",
+      "status": 301
+    },
+    {
+      "from": "/service-social.html",
+      "to": "/services/social-media",
+      "status": 301
+    },
+    {
+      "from": "/service-branding.html",
+      "to": "/services/branding",
+      "status": 301
+    },
+    {
+      "from": "/service-design.html",
+      "to": "/services/graphic-design",
+      "status": 301
+    },
+    {
+      "from": "/service-motion.html",
+      "to": "/services/motion-graphics",
+      "status": 301
+    },
+    {
+      "from": "/service-cro.html",
+      "to": "/services/conversion-rate",
+      "status": 301
+    },
+    {
+      "from": "/service-analytics.html",
+      "to": "/services/analytics",
+      "status": 301
+    },
+    {
+      "from": "/service-stores.html",
+      "to": "/services/online-stores",
+      "status": 301
+    },
+    {
+      "from": "/service-apps.html",
+      "to": "/services/custom-apps",
+      "status": 301
+    },
+    {
+      "from": "/service-google.html",
+      "to": "/services/google-services",
+      "status": 301
+    },
+    {
+      "from": "/result-coffeetak.html",
+      "to": "/results/coffeetak",
+      "status": 301
+    },
+    {
+      "from": "/result-lataif.html",
+      "to": "/results/lataif",
+      "status": 301
+    },
+    {
+      "from": "/result-maria.html",
+      "to": "/results/maria",
+      "status": 301
+    },
+    {
+      "from": "/result-allure.html",
+      "to": "/results/allure",
+      "status": 301
+    },
+    {
+      "from": "/article-store-not-showing-on-google.html",
+      "to": "/blog/store-not-showing-on-google",
+      "status": 301
+    },
+    {
+      "from": "/article-how-to-calculate-roas.html",
+      "to": "/blog/how-to-calculate-roas",
+      "status": 301
+    },
+    {
+      "from": "/article-visits-without-sales.html",
+      "to": "/blog/visits-without-sales",
+      "status": 301
+    },
+    {
+      "from": "/article-how-to-choose-marketing-agency.html",
+      "to": "/blog/how-to-choose-marketing-agency",
+      "status": 301
+    },
+    {
+      "from": "/article-ad-management-cost.html",
+      "to": "/blog/ad-management-cost",
+      "status": 301
+    },
+    {
+      "from": "/article-agency-employee-or-freelancer.html",
+      "to": "/blog/agency-employee-or-freelancer",
+      "status": 301
+    },
+    {
+      "from": "/article-brand-identity-before-launch.html",
+      "to": "/blog/brand-identity-before-launch",
+      "status": 301
+    },
+    {
+      "from": "/article-google-merchant-center-guide.html",
+      "to": "/blog/google-merchant-center-guide",
+      "status": 301
+    },
+    {
+      "from": "/article-monthly-content-plan.html",
+      "to": "/blog/monthly-content-plan",
+      "status": 301
+    },
+    {
+      "from": "/article-store-launch-checklist.html",
+      "to": "/blog/store-launch-checklist",
+      "status": 301
+    },
+    {
+      "from": "/article-weekly-store-metrics.html",
+      "to": "/blog/weekly-store-metrics",
+      "status": 301
+    },
+    {
+      "from": "/article-motion-graphics-or-image.html",
+      "to": "/blog/motion-graphics-or-image",
+      "status": 301
+    },
+    {
+      "from": "/blog-2.html",
+      "to": "/blog?page=2",
+      "status": 301
+    },
+    {
+      "from": "/results-2.html",
+      "to": "/results?page=2",
+      "status": 301
+    }
+  ]
+}

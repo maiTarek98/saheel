@@ -43,7 +43,14 @@ async function visit(u) {
   const page = { at, title, desc, ids: new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])), anchors: [] };
   seen.set(key(u), page);
 
-  if (!/<html[^>]*lang="ar/.test(html) || !/<html[^>]*dir="rtl"/.test(html)) bad("lang أو dir ناقص في <html>");
+  // الصفحات تحت en/ إنجليزية، والباقي عربي
+  const en = u.href.startsWith(base + "en/");
+  if (!new RegExp(`<html[^>]*lang="${en ? "en" : "ar"}`).test(html) || !new RegExp(`<html[^>]*dir="${en ? "ltr" : "rtl"}"`).test(html)) bad("lang أو dir ناقص في <html>");
+  if (en) {
+    const left = plain(html.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<(\w+)[^>]*\slang="ar"[^>]*>[\s\S]*?<\/\1>/g, " ")).match(/[\u0600-\u06FF][\u0600-\u06FF\s]*/);
+    if (left) bad(`نص عربي في الصفحة الإنجليزية: ${left[0].trim().slice(0, 50)}`);
+  }
+  if (!html.includes(`hreflang="${en ? "ar" : "en"}"`)) bad("لا يوجد رابط للغة الأخرى");
   if (title.length < 20 || title.length > 65) bad(`طول العنوان ${title.length} (المطلوب 20 إلى 65)`);
   if (desc.length < 70 || desc.length > 170) bad(`طول الوصف ${desc.length} (المطلوب 70 إلى 170)`);
   const h1 = html.match(/<h1[\s>]/g)?.length ?? 0;
@@ -58,13 +65,18 @@ async function visit(u) {
   else if (canonical && !/^https:\/\//.test(canonical)) bad("canonical ليس رابط https كاملًا");
   else if (canonical && !local && canonical !== u.href) bad(`canonical يشير إلى رابط آخر: ${canonical}`);
   if (canonical && !meta("og:image")) bad("og:image ناقص");
+  if (canonical && !hidden) {
+    const alt = Object.fromEntries([...head.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]));
+    if (!alt.ar || !alt.en || !alt["x-default"]) bad("hreflang ناقص (المطلوب ar وen وx-default)");
+    else if (alt[en ? "en" : "ar"] !== canonical) bad("hreflang لا يطابق canonical");
+  }
   // صور المشاركة والأيقونات والملفات تُفحص على نفس السيرفر حتى لو كان الدومين مختلفًا
   if (meta("og:image")) assets.add(new URL(new URL(meta("og:image")).pathname.slice(1), base).href);
   for (const [, h] of head.matchAll(/<link rel="(?:icon|apple-touch-icon|preload|stylesheet)"[^>]*?href="([^"]+)"/g)) assets.add(new URL(h, u).href);
   for (const [, h] of html.matchAll(/<script [^>]*?src="([^"]+)"/g)) assets.add(new URL(h, u).href);
   for (const n of ["og:title", "og:description"]) if (!meta(n)) bad(`${n} ناقص`);
   const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
-  if (!ld.length && !hidden) bad("لا توجد بيانات منظمة");
+  if (!ld.length && !hidden) (preview ? warn : bad)("لا توجد بيانات منظمة"); // في المعاينة: الصفحات التي تنتظر العميل لا تُفهرس
   for (const [, j] of ld) try { JSON.parse(j); } catch { bad("JSON-LD غير صالح"); }
   let last = 1;
   for (const [, n] of (html.match(/<main[\s\S]*<\/main>/)?.[0] ?? "").matchAll(/<h([1-6])[\s>]/g)) {

@@ -21,6 +21,8 @@
 | `pick` | `name`، `value`، `text`، `on` | اختيارات الحجز وفحص المتجر | |
 | `track` | `items[{name, text, when, from, to, details[]}]` | رحلة الشراكة، وخطة رمضان | `journey`، `season.plan` |
 | `packageCard` | `id`، `name`، `fit`، `services[]`، `from`، `per` | الباقات | `packages` |
+| `workCard` | `id`، `type`، `typeName`، `shape` (wide أو square)، `client`، `line`، `alt`، `video` | أعمالنا | `portfolio` |
+| `workSlot` | `type`، `typeName`، `shape` | مكان عمل لم يصل، في المعاينة فقط | |
 | `todo`، `draftNote` | `text` | بيانات تنتظر العميل، في المعاينة فقط | |
 | `steps` | `items[{name, text}]` | محطات الرئيسية، التواصل، تفاصيل الموعد | `journey` |
 | `bookButton` | `text`، `service`، `ink`، `cls` | الزر الرئيسي في الموقع، يفتح `/book` | |
@@ -35,6 +37,7 @@
 | `toc` | `title`، `items[{id, name}]` | المقال، الخصوصية | عناوين `h2` |
 | `pager` (في `paginate.mjs`) | `file`، `now`، `last`، `label` | المدونة، النتائج | |
 | `menuGroup`، `linkList`، `socialLink` | `href`، `name`، `links[]` / `icon` | الهيدر، قائمة الموبايل، الفوتر | `service_groups`، `services` |
+| `menuShot` | `href`، `name`، `category`، `image` | قائمة «نتائجنا» في الهيدر | `stores` |
 
 الهيدر والفوتر وزر واتساب ورابط «تخطَّ إلى المحتوى»: layout واحد لكل الصفحات، ومصدرها `index.html`. الرابط أول عنصر في `body`، وهدفه `#main-start` أول عنصر في `main`.
 
@@ -91,6 +94,7 @@
 
 ## قواعد
 
+- الإنجليزية تُولّد من المكوّنات نفسها، فلا تكتب قالبًا ثانيًا لها. استخدم `inline-start` و`inline-end` بدل `right` و`left` في CSS، وما لا يصلح له ذلك فمكانه `css/ltr.css`. راجع `docs/ENGLISH.md`.
 - شكل جديد متكرر: دالة في `components.mjs`، ثم صف هنا، ثم عنصر في `tools/kit.mjs`.
 - لا تعدّل ما بين `<!-- part:... -->` و`<!-- /part -->` في `index.html`، لأن البناء يكتب فوقه.
 - النص المتكرر يُكتب مرة واحدة: `content.mjs` أو `services.mjs` أو `articles.mjs` أو `works.mjs`.

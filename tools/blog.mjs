@@ -1,6 +1,6 @@
 // قوالب المقالات: القائمة، والمقال، وتحويل النص إلى HTML
 import { articles } from "./articles.mjs";
-import { bookButton as book, cards, crumbs, cta, image, listSection, metaLine, plainHero, toc as tocList, waLine } from "./components.mjs";
+import { bookButton as book, cards, crumbs, cta, draftNote, image, listSection, metaLine, plainHero, toc as tocList, waLine } from "./components.mjs";
 import { pageCount, pageFile, pageItems, pager, perPage } from "./paginate.mjs";
 import { paths, services } from "./services.mjs";
 
@@ -115,10 +115,10 @@ export const articlePage = (a) => {
           <div class="container-fluid">
             ${tocList("في هذا المقال", toc.map(([id, t]) => ({ id, name: t.replace(/^\d+\. /, "") })))}
             <div class="prose" id="prose">
-              <div class="short"><h2>باختصار</h2><ul>${a.short.map((x) => `<li>${x}</li>`).join("")}</ul></div>
+${a.draft ? `              ${draftNote("مسودة للمراجعة. لا تظهر في نسخة النشر قبل اعتمادكم.")}\n` : ""}              <div class="short"><h2>باختصار</h2><ul>${a.short.map((x) => `<li>${x}</li>`).join("")}</ul></div>
 ${html}
               <footer class="post-end">
-                <p>هل تريد من يتولى هذا عنك؟ اطّلع على خدمة <a href="service-${a.service}.html">${s.name}</a>.</p>
+                <p>${a.end ?? `هل تريد من يتولى هذا عنك؟ اطّلع على خدمة <a href="service-${a.service}.html">${s.name}</a>.`}</p>
                 <div class="share" id="share" hidden>
                   <span>شارك المقال</span>
                   <button type="button" data-to="wa" aria-label="مشاركة على واتساب"><i class="bi bi-whatsapp" aria-hidden="true"></i></button>

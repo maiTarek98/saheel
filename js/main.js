@@ -16,16 +16,19 @@ document.addEventListener("DOMContentLoaded", () => {
       bootstrap.Collapse.getOrCreateInstance(menu).hide();
   });
 
-  /* ---------- قائمة الخدمات: بالماوس عند المرور، وبالزر للكيبورد واللمس ---------- */
-  const megaLi = document.querySelector(".has-mega");
-  if (megaLi) {
+  /* ---------- قوائم الشريط: بالماوس عند المرور، وبالزر للكيبورد واللمس ---------- */
+  const megas = new Map();
+  for (const megaLi of document.querySelectorAll(".has-mega")) {
     const btn = megaLi.querySelector(".mega-btn");
     let late;
     const mega = (on) => {
       clearTimeout(late);
-      nav.classList.toggle("mega-open", on);
+      if (on) megas.forEach((set, li) => li !== megaLi && set(false));
+      megaLi.classList.toggle("open", on);
+      nav.classList.toggle("mega-open", !!nav.querySelector(".has-mega.open"));
       btn.setAttribute("aria-expanded", on);
     };
+    megas.set(megaLi, mega);
     megaLi.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && mega(true));
     megaLi.addEventListener("pointerleave", (e) => {
       if (e.pointerType === "mouse") late = setTimeout(() => mega(false), 180);
@@ -35,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
     megaLi.addEventListener("click", (e) => e.target.closest("a") && mega(false));
     document.addEventListener("pointerdown", (e) => !megaLi.contains(e.target) && mega(false));
     addEventListener("keydown", (e) => {
-      if (e.key !== "Escape" || !nav.classList.contains("mega-open")) return;
+      if (e.key !== "Escape" || !megaLi.classList.contains("open")) return;
       if (megaLi.querySelector(".mega").contains(document.activeElement)) btn.focus();
       mega(false);
     });
@@ -97,7 +100,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       runs = [
         animate(door, { p: 1, duration: 850, ease: "inOutQuart", onUpdate: paint, onComplete: paint }),
-        animate(".gate-link, .gate-more > button", { opacity: [0, 1], translateX: [70, 0], duration: 800, delay: stagger(60, { start: 330 }), ease: "outExpo" }),
+        animate(".gate-link, .gate-more > button", { opacity: [0, 1], translateX: [document.documentElement.dir === "rtl" ? 70 : -70, 0], duration: 800, delay: stagger(60, { start: 330 }), ease: "outExpo" }),
         animate(".gate-art", { opacity: [0, 1], translateY: ["18%", "0%"], duration: 900, delay: 330, ease: "outExpo" }),
         animate(".gate-art img", { opacity: [0, 1], scale: [1.25, 1], translateY: [60, 0], duration: 1300, delay: 380, ease: "outExpo" }),
         animate(svg.createDrawable(".gate-art path"), { draw: ["0 0", "0 1"], duration: 1300, delay: stagger(160, { start: 450 }), ease: "inOutCubic" }),
@@ -105,12 +108,17 @@ document.addEventListener("DOMContentLoaded", () => {
       ];
     };
     btn.addEventListener("click", () => set(!open));
-    const more = gate.querySelector(".gate-more > button");
-    more?.addEventListener("click", () => {
-      const on = more.getAttribute("aria-expanded") !== "true";
-      more.setAttribute("aria-expanded", on);
-      document.getElementById("gateServices").classList.toggle("open", on);
-    });
+    const mores = [...gate.querySelectorAll(".gate-more > button")];
+    const unfold = (b, on) => {
+      b.setAttribute("aria-expanded", on);
+      document.getElementById(b.getAttribute("aria-controls")).classList.toggle("open", on);
+    };
+    mores.forEach((b) =>
+      b.addEventListener("click", () => {
+        const on = b.getAttribute("aria-expanded") !== "true";
+        mores.forEach((x) => unfold(x, x === b && on));
+      })
+    );
     addEventListener("keydown", (e) => {
       if (e.key !== "Escape" || !open) return;
       set(false);
@@ -136,13 +144,14 @@ document.addEventListener("DOMContentLoaded", () => {
   links.forEach((l, s) => s && spy.observe(s));
 
   /* ---------- رواق الخدمات: أسهم وسحب بالماوس ---------- */
+  const rtl = document.documentElement.dir === "rtl";
   const arcade = document.getElementById("arcade");
   if (arcade) {
     $$("[data-scroll]").forEach((b) =>
       b.addEventListener("click", () => {
         const step = arcade.firstElementChild.offsetWidth * (innerWidth < 760 ? 1 : 2);
         arcade.scrollBy({
-          left: b.dataset.scroll === "next" ? -step : step, // الصفحة RTL
+          left: (b.dataset.scroll === "next") === rtl ? -step : step,
           behavior: calm ? "auto" : "smooth",
         });
       }),

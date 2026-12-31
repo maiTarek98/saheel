@@ -4,7 +4,8 @@ import { articleFile, groupOf, words } from "./blog.mjs";
 import { pageCount, pageFile, pageItems, perPage } from "./paginate.mjs";
 import { season, seasonYear } from "./season.mjs";
 import { paths, services } from "./services.mjs";
-import { company, packagesApproved, storyFile, storyReady } from "./trust.mjs";
+import { calendarYear } from "./seasons.mjs";
+import { calendarApproved, company, packagesApproved, platformsApproved, portfolioReady, storyFile, storyReady } from "./trust.mjs";
 import { shops } from "./works.mjs";
 
 export const site = {
@@ -30,10 +31,15 @@ const main = {
   "journey.html": { path: "/journey", type: "WebPage", label: "رحلة الشراكة", title: "رحلة الشراكة: ست محطات للعمل معنا | صهيل", desc: "كيف نعمل معك من الاكتشاف والتخطيط إلى الإبداع والتنفيذ والقياس والتطوير، وما نحتاجه منك وما تخرج به في كل محطة." },
   "faq.html": { path: "/faq", type: "FAQPage", label: "الأسئلة الشائعة", title: "الأسئلة الشائعة عن خدمات التسويق | صهيل", desc: "إجابات مختصرة قبل أن نبدأ: كيف نبدأ العمل، وما الخدمة المناسبة لمشروعك، وهل نعمل مع متاجر سلة، وكيف نقيس نتيجة الحملات الإعلانية." },
   "contact.html": { path: "/contact", type: "ContactPage", label: "تواصل معنا", title: "تواصل معنا واطلب استشارة تسويقية | صهيل", desc: "احكِ لنا عن مشروعك أو متجرك واختر الخدمة التي تحتاجها، وتصلنا رسالتك على واتساب. أو اتصل بنا مباشرة على الرقم ‎+966565362089‎." },
+  "portfolio.html": { path: "/portfolio", type: "CollectionPage", label: "أعمالنا", noindex: !portfolioReady, title: "أعمالنا: هوية بصرية وتصميم وموشن جرافيك | صهيل", desc: "نماذج من أعمال صهيل في الهوية البصرية وتصميم الجرافيك والموشن جرافيك لعلامات ومتاجر، مع اسم كل عميل وسطر عن العمل. اختر النوع الذي يهمك." },
   "packages.html": { path: "/packages", type: "WebPage", label: "الباقات", noindex: !packagesApproved, title: "باقات التسويق للمتاجر الإلكترونية | صهيل", desc: "ثلاث باقات تبدأ من هدفك: الانطلاقة لمشروع جديد، والنمو لمتجر يبيع الآن، والظهور في نتائج البحث. اختر الأقرب إلى وضعك ونعدّلها معك." },
   "book.html": { path: "/book", type: "WebPage", label: "احجز اجتماعك", title: "احجز اجتماعًا مع وكالة تسويق سعودية | صهيل", desc: "اختر اليوم والساعة بتوقيت الرياض، ونتحدث عن متجرك وهدفك في مكالمة هاتفية أو عبر Google Meet، ثم نحدد معك الخطوة المناسبة لمشروعك." },
   [season.file]: { path: "/ramadan", type: "WebPage", label: "تجهيز المتجر لرمضان", title: `تجهيز المتجر الإلكتروني لرمضان ${seasonYear}: خطة 5 أسابيع | صهيل`, desc: "خطة أسبوعية لتجهيز متجرك الإلكتروني قبل رمضان: العرض والمخزون، ثم المتجر والتصاميم، ثم تجربة الإعلانات والإطلاق، وما تراجعه حتى العيد." },
+  "seasons.html": { path: "/seasons", type: "WebPage", label: "مواسم المتاجر", noindex: !calendarApproved, title: `مواسم المتاجر الإلكترونية في السعودية ${calendarYear} | صهيل`, desc: `تقويم مواسم التسوق في السعودية ${calendarYear}: رمضان والعيدان ويوم التأسيس والعودة إلى المدارس واليوم الوطني وتخفيضات نوفمبر، ومتى تبدأ تجهيز متجرك لكل موسم.` },
   "store-check.html": { path: "/store-check", type: "WebPage", label: "فحص المتجر", title: "فحص متجر إلكتروني مجاني بثلاث ملاحظات | صهيل", desc: "أرسل رابط متجرك الإلكتروني، ويتصفحه شخص من فريق صهيل على الجوال وحتى خطوات الدفع، ثم نرسل لك ثلاث ملاحظات محددة على واتساب مجانًا." },
+  "salla-marketing.html": { path: "/salla-marketing", type: "WebPage", platform: "سلة", noindex: !platformsApproved.salla, label: "تسويق متاجر سلة", title: "تسويق متجر سلة: إعلانات وسيو وتتبع | صهيل", desc: "تسويق متجرك على سلة من الروابط والعناوين إلى الإعلان وتتبع الطلبات، مع وكالة تعمل مع أربعة متاجر على سلة وتعرض أرقامها." },
+  "zid-marketing.html": { path: "/zid-marketing", type: "WebPage", platform: "زد", noindex: !platformsApproved.zid, label: "تسويق متاجر زد", title: "خدمات تسويق متاجر زد: ظهور وإعلانات | صهيل", desc: "ست نقاط تراجعها في إعدادات متجرك على زد، ثم خطة للظهور في جوجل والحملات الإعلانية وقياس الطلبات بأرقام تثق بها." },
+  "roas-calculator.html": { path: "/tools/roas-calculator", type: "WebPage", tool: true, label: "حاسبة ROAS", title: "حاسبة ROAS مجانية: هل حملتك رابحة؟ | صهيل", desc: "احسب العائد على الإعلان ROAS ونقطة التعادل وربح حملتك بالريال من ثلاثة أرقام: تكلفة الإعلان والمبيعات وهامش الربح. مجانية وبلا تسجيل." },
   "booked.html": { path: "/book/done", type: "WebPage", label: "تفاصيل موعدك", noindex: true, title: "تفاصيل موعدك | صهيل", desc: "تفاصيل موعد اجتماعك مع صهيل وما تجهّزه قبله." },
   "privacy.html": { path: "/privacy", type: "WebPage", label: "سياسة الخصوصية", title: "سياسة الخصوصية وحماية البيانات | صهيل", desc: "ما البيانات التي تصل إلى صهيل حين تزور الموقع أو تتواصل معنا، وكيف نستخدمها ومدة حفظها، وحقوقك وفق نظام حماية البيانات الشخصية السعودي." },
   "404.html": { path: null, type: "WebPage", label: "الصفحة غير موجودة", noindex: true, title: "الصفحة غير موجودة | صهيل", desc: "هذه الصفحة غير موجودة. عُد إلى الرئيسية أو تصفّح خدمات صهيل." },
@@ -71,7 +77,7 @@ for (const [slug, name, category, roas, , visits, orders] of shops)
   };
 
 for (const a of articles)
-  seo[articleFile(a)] = { path: `/blog/${a.slug}`, article: a, type: "WebPage", label: a.title, title: `${a.seoTitle ?? a.title} | صهيل`, desc: a.desc };
+  seo[articleFile(a)] = { path: `/blog/${a.slug}`, article: a, type: "WebPage", label: a.title, noindex: a.draft, title: `${a.seoTitle ?? a.title} | صهيل`, desc: a.desc };
 
 // صفحات الترقيم: لكل صفحة عنوان ووصف وcanonical خاص بها، ولا تشير إلى الصفحة الأولى
 const paged = (file, list, size, title, desc) => {
@@ -123,6 +129,14 @@ function graph(file, faqs) {
       mainEntityOfPage: { "@id": page["@id"] }, articleSection: groupOf(a).name, wordCount: words(a), inLanguage: "ar",
     });
   }
+  if (m.platform) {
+    page.mainEntity = { "@id": page["@id"].replace("#page", "#service") };
+    g.push({ "@type": "Service", "@id": page["@id"].replace("#page", "#service"), name: m.label, serviceType: `تسويق المتاجر على منصة ${m.platform}`, description: m.desc, url: page.url, provider: { "@id": id("org") }, areaServed: { "@type": "Country", name: "المملكة العربية السعودية" } });
+  }
+  if (m.tool) {
+    page.mainEntity = { "@id": page["@id"].replace("#page", "#tool") };
+    g.push({ "@type": "WebApplication", "@id": page["@id"].replace("#page", "#tool"), name: m.label, description: m.desc, url: page.url, applicationCategory: "BusinessApplication", operatingSystem: "Any", browserRequirements: "JavaScript", isAccessibleForFree: true, inLanguage: "ar", provider: { "@id": id("org") } });
+  }
   if (m.service) {
     const s = services[m.service];
     page.mainEntity = { "@id": page["@id"].replace("#page", "#service") };
@@ -156,7 +170,9 @@ export function head(file, faqs) {
     m.article && `<meta property="article:published_time" content="${m.article.date}" />`,
     m.article && `<meta property="article:modified_time" content="${m.article.updated ?? m.article.date}" />`,
     m.article && `<meta property="article:section" content="${groupOf(m.article).name}" />`,
+    ...(og ? [["ar", ""], ["en", "/en"], ["x-default", ""]].map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${site.url + p + address(file)}" />`) : []),
     `<meta property="og:locale" content="ar_SA" />`,
+    `<meta property="og:locale:alternate" content="en_US" />`,
     `<meta property="og:site_name" content="${site.name}" />`,
     `<meta property="og:title" content="${t}" />`,
     `<meta property="og:description" content="${d}" />`,

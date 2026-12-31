@@ -33,6 +33,16 @@ document.addEventListener("DOMContentLoaded", () => {
     li.querySelector(".st-when").append(Object.assign(document.createElement("b"), { textContent: "هذا الأسبوع" }));
   });
 
+  // تقويم المواسم: ما انتهى، وأول موسم قادم، وما حان تجهيزه
+  const year = [...document.querySelectorAll("#seasonsList > li")];
+  const nextUp = year.find((li) => today <= li.dataset.end);
+  year.forEach((li) => {
+    const { prep, start, end } = li.dataset;
+    const text = today > end ? "انتهى" : today >= start ? "بدأ الموسم" : today >= prep ? "حان وقت التجهيز" : li === nextUp ? "الموسم القادم" : "";
+    li.classList.toggle("over", today > end);
+    if (text) li.querySelector(".se-prep").append(" ", Object.assign(document.createElement("b"), { textContent: text }));
+  });
+
   /* ---------- إطار القوس الذهبي: خطان يصعدان من القاعدتين ويلتقيان عند القمة (anime.js) ----------
      بدون anime.js أو مع تقليل الحركة يبقى الإطار المرسوم في CSS كما هو */
   const arches = document.querySelectorAll(".big-arch, .one-arch, .tiles-4 .arch, .tiles-3 .arch");
@@ -97,7 +107,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const share = document.getElementById("share");
     if (!share) return;
-    const link = document.querySelector('link[rel="canonical"]')?.href ?? location.href.split("#")[0];
+    const link = document.querySelector('link[rel="canonical"]')?.href ?? location.origin + location.pathname;
     const title = document.querySelector("h1").textContent.trim();
     const u = encodeURIComponent(link);
     const to = {
@@ -150,11 +160,14 @@ document.addEventListener("DOMContentLoaded", () => {
       link && `الرابط: ${link}`,
       `الهدف: ${f("msg").value.trim()}`,
     ].filter(Boolean).join("\n");
-    const href = `${form.action}?text=${encodeURIComponent(text)}`;
+    const plain = `${form.action}?text=${encodeURIComponent(text)}`;
+    const href = window.saheelTrack?.tag(plain) ?? plain;
+    window.saheelTrack?.send("contact_request", { service: service.value });
     window.open(href, "_blank", "noopener");
     const done = document.getElementById("f-done");
     done.textContent = "رسالتك جاهزة في واتساب، بقي أن تضغط إرسال. ";
     const again = Object.assign(document.createElement("a"), { href, target: "_blank", rel: "noopener", textContent: "لم يفتح؟ افتحه من هنا" });
+    again.dataset.sent = "";
     done.append(again);
   });
 });

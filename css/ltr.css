@@ -1,0 +1,48 @@
+/* النسخة الإنجليزية فقط. الأنماط الأساسية تعمل للاتجاهين، وهنا ما كُتب بيمين وشمال صريحين */
+/* الأسهم تتبع اتجاه القراءة */
+.bi-arrow-left::before, .bi-arrow-right::before, .bi-chevron-left::before, .bi-chevron-right::before { scale: -1 1; }
+h1, h2, h3 { letter-spacing: -.01em; }
+
+/* الهيرو: الحصان يمين الصفحة وينظر إلى النص */
+.hero-horse { left: auto; right: 0; scale: -1 1; }
+@media (min-width: 761px) { .big-arch { left: auto; right: max(3vw, 50vw - 640px); } }
+@media (min-width: 471px) and (max-width: 760px) { .hero-horse { margin-left: auto; margin-right: 0; } }
+
+/* البوابة على اليمين بصورة معكوسة، والنص على خلفية هادئة */
+@media (min-width: 761px) {
+  .cta, .inner .lost { background: linear-gradient(270deg, #04150f00 26%, #04150f 50%), url(../images/gate-ltr.webp) right 92% / 50% auto no-repeat #04150f; }
+}
+/* السهم المكتوب في CSS بخط الأيقونات */
+.tiles-rows .tile::after { scale: -1 1; }
+.lang[lang="ar"] { font-size: 1.125rem; padding-top: 0; }
+.btn-line[href^="result-"] { white-space: nowrap; }
+.hero-season a:hover .bi, .tiles-rows .tile:hover::after, a.pg-side[rel="next"]:hover .bi { translate: 6px 0; }
+a.pg-side[rel="prev"]:hover .bi { translate: -6px 0; }
+.arrows button:hover .bi-arrow-left { transform: translateX(4px); }
+.arrows button:hover .bi-arrow-right { transform: translateX(-4px); }
+
+.names button::after { transform-origin: left; }
+@media (min-width: 1001px) { .names .on b, .names .on span { translate: 12px 0; } }
+@media (hover: hover) and (pointer: fine) { .names button:hover b, .names button:hover span { translate: 12px 0; } }
+
+.quotes blockquote { border-radius: 4px 26px 26px 26px; }
+.quotes figure:nth-child(2) blockquote { border-radius: 26px 4px 26px 26px; }
+.anim .quotes [data-rise] { transform-origin: 0 0; }
+.anim .quotes figure:nth-child(2) { transform-origin: 100% 0; }
+
+.gate-art { left: auto; right: 0; }
+.rows dt[dir="ltr"] { text-align: left; }
+.track-line::before { right: auto; left: 14px; }
+.track-line::after { right: auto; left: 18px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .quotes figure:hover blockquote { translate: 8px 0; }
+  .quotes figure:nth-child(2):hover blockquote { translate: -8px 0; }
+}
+.ro-bar span { translate: -50%; }
+
+@media (max-width: 760px) {
+  .prose :is(th, td) { padding-inline: 4px; font-size: .875rem; }
+  .track-line::before { right: auto; left: 3px; }
+  .track-line::after { right: auto; left: 5px; }
+}

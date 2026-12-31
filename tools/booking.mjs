@@ -2,7 +2,7 @@
 import { bookButton, definitions, field, pick, serviceSelect, steps, waLine } from "./components.mjs";
 import { season } from "./season.mjs";
 import { paths, services } from "./services.mjs";
-import { packages, showPackages } from "./trust.mjs";
+import { packages, showCalendar, showPackages, shownPlatforms } from "./trust.mjs";
 
 // مواعيد صهيل: السبت إلى الخميس، 10 صباحًا إلى 6 مساءً بتوقيت الرياض. آخر اجتماع يبدأ 5 وينتهي قبل 6
 export const booking = {
@@ -17,7 +17,8 @@ export const booking = {
 };
 export const groupedServices = paths.map((p) => ({ name: p.name, items: p.list.map((id) => ({ id, name: services[id].name })) }));
 
-const bookGroups = [...(season.active ? [{ name: "المواسم", items: [{ id: "ramadan", name: "تجهيز المتجر لرمضان" }] }] : []), ...groupedServices, ...(showPackages ? [{ name: "الباقات", items: packages.map((p) => ({ id: `pack-${p.id}`, name: p.name })) }] : [])];
+const seasonItems = [...(season.active ? [{ id: "ramadan", name: "تجهيز المتجر لرمضان" }] : []), ...(showCalendar ? [{ id: "season", name: "تجهيز المتجر لموسم" }] : [])];
+const bookGroups = [...(seasonItems.length ? [{ name: "المواسم", items: seasonItems }] : []), ...groupedServices, ...(showPackages ? [{ name: "الباقات", items: packages.map((p) => ({ id: `pack-${p.id}`, name: p.name })) }] : []), ...(shownPlatforms.length ? [{ name: "حسب المنصة", items: shownPlatforms.map((p) => ({ id: p.id, name: p.name })) }] : [])];
 
 export const bookPage = `
       <section class="hero ct-hero bk-hero">

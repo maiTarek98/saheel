@@ -1,17 +1,23 @@
 import { bookedPage, bookPage, groupedServices } from "./booking.mjs";
 import { articles } from "./articles.mjs";
 import { articlePage, blogPages, day, readMore, related, toHtml } from "./blog.mjs";
-import { accordion, bookButton as book, cards, crumbs, cta, definitions, field, image, lineButton as line, listSection, number, phone, plainHero, proof, serviceSelect, stats, steps, storeCard, toc, todo, track, voices, WA, waButton as wa, waLine } from "./components.mjs";
-import { faqs, stations, testimonials, values } from "./content.mjs";
+import { accordion, bookButton as book, cards, crumbs, cta, definitions, draftNote, field, image, lineButton as line, listSection, number, phone, plainHero, proof, serviceSelect, stats, steps, storeCard, toc, todo, track, voices, WA, waButton as wa, waLine } from "./components.mjs";
+import { baseFaqs, stations, testimonials, values } from "./content.mjs";
+import { shownTerms } from "./terms.mjs";
 import { pageCount, pageFile, pageItems, pager, perPage } from "./paginate.mjs";
 import * as policy from "./privacy.mjs";
 import { pathCard, serviceCard, serviceImage, serviceUrl as url, store } from "./sections.mjs";
 import { checkLine, checkPage } from "./check.mjs";
+import { roasFile, roasPage } from "./roas.mjs";
+import { measuring } from "./track.mjs";
+import { platformPages, platformSection } from "./platforms.mjs";
+import { portfolioPage } from "./portfolio.mjs";
 import { ramadanPage } from "./ramadan.mjs";
 import { season } from "./season.mjs";
+import { calendarPage } from "./seasons.mjs";
 import { paths, services } from "./services.mjs";
 import { packagesPage, storyPage } from "./stories.mjs";
-import { company, companyLabels, hasStory, live, showPackages, shownStories, storyFile } from "./trust.mjs";
+import { company, companyLabels, hasStory, live, portfolioTypes, showCalendar, showPackages, showPortfolio, shownStories, storyFile } from "./trust.mjs";
 import { shops } from "./works.mjs";
 
 // مجموع عمود من أرقام المتاجر
@@ -80,6 +86,7 @@ const servicesPage = `
         </div>
       </section>
 ${paths.map((p) => listSection({ id: p.id, title: p.name, text: p.goal, items: p.list.map(serviceCard) })).join("\n")}
+${platformSection}
 
       <section class="ask-band">
         <div class="container-fluid">
@@ -122,7 +129,7 @@ const servicePage = (id) => {
           <ul>
 ${s.when.map((w) => `            <li><i class="bi bi-check2" aria-hidden="true"></i>${w}</li>`).join("\n")}
           </ul>
-          <div class="acts">${book("هذا وضعي، أريد اجتماعًا", { service: id, ink: true })}</div>
+          <div class="acts">${book("هذا وضعي، أريد اجتماعًا", { service: id, ink: true })}${id === "ads" ? line("احسب عائد حملتك", roasFile) : showPortfolio && portfolioTypes[id] ? line("شاهد أعمالنا", "portfolio.html") : ""}</div>
         </div>
       </section>
 ${
@@ -206,18 +213,20 @@ const faq = `
         <div class="container-fluid">
           <div class="hero-txt">
             <h1>أسئلة قبل أن نبدأ</h1>
-            <p>إجابات مختصرة عن البداية والخدمات والنتائج. لم تجد سؤالك؟ نجيبك مباشرة.</p>
+            <p>إجابات مختصرة عن البداية والخدمات والنتائج${shownTerms.length ? " والتعاقد" : ""}. لم تجد سؤالك؟ نجيبك مباشرة.</p>
             <div class="acts">${wa("اسألنا على واتساب")}</div>
           </div>
         </div>
       </section>
-${faqs
+${[...baseFaqs.map(([g, list]) => [g, list.map(([q, a]) => ({ q, a, ok: true }))]), ...shownTerms]
   .map(
     ([g, list], i) => `
-      <section class="faq fq">
+      <section class="faq fq"${i === baseFaqs.length ? ' id="terms"' : ""}>
         <div class="container-fluid">
           <h2>${g}</h2>
-          ${accordion({ id: `faq${i}`, open: !i, items: list.map(([question, answer]) => ({ question, answer })) })}
+          ${list.every((x) => x.ok) ? "" : `<div>${draftNote("مسودة. الإجابات مقترحة منا، فأكّدوها أو صححوها وأكملوا المظلل. لا يظهر أي سؤال في نسخة النشر قبل اعتماده.")}`}
+          ${accordion({ id: `faq${i}`, open: !i, items: list.map(({ q, a }) => ({ question: q, answer: a })) })}
+          ${list.every((x) => x.ok) ? "" : "</div>"}
         </div>
       </section>`,
   )
@@ -271,6 +280,7 @@ const privacy = `${plainHero("سياسة الخصوصية", `آخر تحديث: 
           <div class="prose" id="prose">
 ${policy.draft ? '            <aside class="tip draft"><p>مسودة للمراجعة. تحتاج اعتمادًا قانونيًا، وإكمال البيانات المظللة قبل النشر.</p></aside>' : ""}
 ${policyDoc.html}
+${measuring ? '            <p><button class="btn-line" type="button" id="consentAgain">غيّر اختيارك للقياس</button></p>' : ""}
           </div>
         </div>
       </div>`;
@@ -295,16 +305,20 @@ export const pages = [
   { file: "results.html", nav: "results.html", cls: "p-results", body: results },
   ...Array.from({ length: worksLast - 1 }, (_, i) => ({ file: pageFile("results.html", i + 2), nav: "results.html", cls: "p-results", body: worksPage(i + 2) })),
   ...shownStories.map((s) => ({ file: storyFile(s[0]), nav: "results.html", cls: "p-story", body: storyPage(s) })),
+  ...(showPortfolio ? [{ file: "portfolio.html", nav: "results.html", cls: "p-work", body: portfolioPage }] : []),
   ...(showPackages ? [{ file: "packages.html", nav: "services.html", cls: "p-packs", body: packagesPage }] : []),
+  ...platformPages,
   ...blogPages,
   ...articles.map((a) => articlePage(a)),
   { file: "journey.html", nav: "journey.html", cls: "p-journey", body: journey },
   { file: "faq.html", nav: "faq.html", cls: "p-faq", body: faq },
   { file: "contact.html", nav: "contact.html", cls: "p-contact", body: contact },
   { file: season.file, nav: "services.html", cls: "p-one p-ramadan", body: ramadanPage },
-  { file: "book.html", nav: "", cls: "p-book", body: bookPage, js: "js/booking.js?v=2" },
-  { file: "store-check.html", nav: "", cls: "p-check", body: checkPage, js: "js/booking.js?v=2" },
-  { file: "booked.html", nav: "", cls: "p-booked", body: bookedPage, js: "js/booking.js?v=2" },
+  ...(showCalendar ? [{ file: "seasons.html", nav: "services.html", cls: "p-seasons", body: calendarPage }] : []),
+  { file: "book.html", nav: "", cls: "p-book", body: bookPage, js: "js/booking.js?v=5" },
+  { file: "store-check.html", nav: "", cls: "p-check", body: checkPage, js: "js/booking.js?v=5" },
+  { file: roasFile, nav: "", cls: "p-roas", body: roasPage, js: "js/roas.js?v=2" },
+  { file: "booked.html", nav: "", cls: "p-booked", body: bookedPage, js: "js/booking.js?v=5" },
   { file: "privacy.html", nav: "", cls: "p-privacy", body: privacy },
   { file: "404.html", nav: "", cls: "p-lost", body: lost },
 ];

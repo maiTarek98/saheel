@@ -9,6 +9,7 @@
     <meta name="robots" content="noindex, nofollow" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ar_SA" />
+    <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:site_name" content="صهيل" />
     <meta property="og:title" content="الأسئلة الشائعة عن خدمات التسويق | صهيل" />
     <meta property="og:description" content="إجابات مختصرة قبل أن نبدأ: كيف نبدأ العمل، وما الخدمة المناسبة لمشروعك، وهل نعمل مع متاجر سلة، وكيف نقيس نتيجة الحملات الإعلانية." />
@@ -18,12 +19,12 @@
     <link rel="icon" href="images/horse-green.svg" type="image/svg+xml" />
     <link rel="icon" href="images/og/icon-96.png" sizes="96x96" type="image/png" />
     <link rel="apple-touch-icon" href="images/og/icon-180.png" />
-    <link rel="preload" href="fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/alyamama-arabic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="css/bootstrap.rtl.min.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/fonts.css?v=3" />
     <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/home-1.css?v=17" />
-    <link rel="stylesheet" href="css/pages.css?v=15" />
+    <link rel="stylesheet" href="css/home-1.css?v=23" />
+    <link rel="stylesheet" href="css/pages.css?v=23" />
   </head>
   <body class="home-1 inner p-faq">
     <a class="skip" href="#main-start">تخطَّ إلى المحتوى</a>
@@ -45,8 +46,17 @@
 <div><a class="mega-path" href="services.html#store"><img src="images/services/stores.webp" alt="" width="490" height="508" loading="lazy" />المتجر</a><ul><li><a href="service-stores.html">تصميم المتاجر الإلكترونية</a></li><li><a href="service-apps.html">تصميم التطبيقات حسب الطلب</a></li><li><a href="service-cro.html">تحسين معدل التحويل</a></li></ul></div>
                 </div>
               </li>
-              <li><a class="nav-link" href="results.html">نتائجنا</a></li>
+              <li class="has-mega"><a class="nav-link" href="results.html">نتائجنا</a><button class="mega-btn" type="button" aria-expanded="false" aria-controls="megaResults" aria-label="عرض المتاجر والأعمال"><i class="bi bi-chevron-down" aria-hidden="true"></i></button>
+                <div class="mega mega-shots" id="megaResults">
+<a class="shot" href="result-coffeetak.html"><img src="images/work/coffeetak.webp" alt="واجهة متجر كوفي تاك" width="1184" height="694" loading="lazy" /><b>كوفي تاك</b><span>قهوة وأدواتها</span></a>
+<a class="shot" href="result-lataif.html"><img src="images/work/lataif.webp" alt="واجهة متجر لطائف" width="1184" height="694" loading="lazy" /><b>لطائف</b><span>عطور شرقية</span></a>
+<a class="shot" href="result-maria.html"><img src="images/work/maria.webp" alt="واجهة متجر ماريا بيوتي" width="1184" height="694" loading="lazy" /><b>ماريا بيوتي</b><span>مكياج وعطور</span></a>
+<a class="shot" href="result-allure.html"><img src="images/work/allure.webp" alt="واجهة متجر ألور" width="1184" height="694" loading="lazy" /><b>ألور</b><span>عبايات</span></a>
+<ul><li><a href="results.html">كل النتائج بالأرقام</a></li><li><a href="portfolio.html">أعمالنا في التصميم</a></li></ul>
+                </div>
+              </li>
               <li><a class="nav-link" href="blog.html">المقالات</a></li>
+              <li><a class="lang" href="en/faq.html" hreflang="en" lang="en" dir="ltr" aria-label="English">EN</a></li>
             </ul>
             <ul class="navbar-nav">
               <li><a class="nav-link" href="journey.html">رحلة الشراكة</a></li>
@@ -71,7 +81,11 @@
 <div><a class="mega-path" href="services.html#store">المتجر</a><ul><li><a href="service-stores.html">تصميم المتاجر الإلكترونية</a></li><li><a href="service-apps.html">تصميم التطبيقات حسب الطلب</a></li><li><a href="service-cro.html">تحسين معدل التحويل</a></li></ul></div>
             </div></div>
           </li>
-          <li><a class="gate-link" href="results.html">نتائجنا</a></li>
+          <li class="gate-more"><a class="gate-link" href="results.html">نتائجنا</a><button type="button" aria-expanded="false" aria-controls="gateResults" aria-label="عرض المتاجر والأعمال"></button>
+            <div class="gate-sub" id="gateResults"><div>
+<ul><li><a href="result-coffeetak.html">كوفي تاك</a></li><li><a href="result-lataif.html">لطائف</a></li><li><a href="result-maria.html">ماريا بيوتي</a></li><li><a href="result-allure.html">ألور</a></li><li><a href="portfolio.html">أعمالنا في التصميم</a></li></ul>
+            </div></div>
+          </li>
           <li><a class="gate-link" href="blog.html">المقالات</a></li>
           <li><a class="gate-link" href="journey.html">رحلة الشراكة</a></li>
           <li><a class="gate-link here" href="faq.html" aria-current="page">الأسئلة الشائعة</a></li>
@@ -86,6 +100,7 @@
 
           <a class="btn-line" href="tel:+966565362089"><i class="bi bi-telephone" aria-hidden="true"></i>اتصل بنا</a>
           <!-- TODO: استبدال الروابط بحسابات صهيل الفعلية -->
+          <a class="lang" href="en/faq.html" hreflang="en" lang="en" dir="ltr">English</a>
           <div class="gate-social">
 <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="إنستغرام"><i class="bi bi-instagram" aria-hidden="true"></i></a><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="تيك توك"><i class="bi bi-tiktok" aria-hidden="true"></i></a><a href="https://www.snapchat.com/" target="_blank" rel="noopener" aria-label="سناب شات"><i class="bi bi-snapchat" aria-hidden="true"></i></a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="إكس"><i class="bi bi-twitter-x" aria-hidden="true"></i></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="لينكد إن"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
 </div>
@@ -99,7 +114,7 @@
         <div class="container-fluid">
           <div class="hero-txt">
             <h1>أسئلة قبل أن نبدأ</h1>
-            <p>إجابات مختصرة عن البداية والخدمات والنتائج. لم تجد سؤالك؟ نجيبك مباشرة.</p>
+            <p>إجابات مختصرة عن البداية والخدمات والنتائج والتعاقد. لم تجد سؤالك؟ نجيبك مباشرة.</p>
             <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>اسألنا على واتساب</a></div>
           </div>
         </div>
@@ -108,6 +123,7 @@
       <section class="faq fq">
         <div class="container-fluid">
           <h2>البداية</h2>
+          
           <div class="accordion" id="faq0">
             <div class="accordion-item">
               <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0-1" aria-expanded="true" aria-controls="faq0-1">كيف نبدأ العمل معكم؟</button></h3>
@@ -122,12 +138,14 @@
               <div id="faq0-3" class="accordion-collapse collapse" data-bs-parent="#faq0"><div class="accordion-body">نعم. نطلق الحملات بعد المواءمة والاعتماد، فلا يخرج شيء باسم علامتك قبل موافقتك.</div></div>
             </div>
           </div>
+          
         </div>
       </section>
 
       <section class="faq fq">
         <div class="container-fluid">
           <h2>الخدمات</h2>
+          
           <div class="accordion" id="faq1">
             <div class="accordion-item">
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1-1" aria-expanded="false" aria-controls="faq1-1">هل أحتاج كل الخدمات معًا؟</button></h3>
@@ -142,12 +160,14 @@
               <div id="faq1-3" class="accordion-collapse collapse" data-bs-parent="#faq1"><div class="accordion-body">ابدأ من هدفك في <a href="services.html">صفحة الخدمات</a>، أو راسلنا ونرشّح لك ما يناسب مشروعك.</div></div>
             </div>
           </div>
+          
         </div>
       </section>
 
       <section class="faq fq">
         <div class="container-fluid">
           <h2>النتائج</h2>
+          
           <div class="accordion" id="faq2">
             <div class="accordion-item">
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2-1" aria-expanded="false" aria-controls="faq2-1">هل تضمنون أرقامًا محددة؟</button></h3>
@@ -161,6 +181,67 @@
               <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2-3" aria-expanded="false" aria-controls="faq2-3">ما معنى العائد الإعلاني؟</button></h3>
               <div id="faq2-3" class="accordion-collapse collapse" data-bs-parent="#faq2"><div class="accordion-body">قيمة المبيعات مقابل كل ريال صُرف على الإعلان. عائد <bdi dir='ltr'>4×</bdi> يعني أن كل ريال إعلان قابلته مبيعات بأربعة ريالات.</div></div>
             </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <section class="faq fq" id="terms">
+        <div class="container-fluid">
+          <h2>التعاقد</h2>
+          <div><aside class="tip draft"><p>مسودة. الإجابات مقترحة منا، فأكّدوها أو صححوها وأكملوا المظلل. لا يظهر أي سؤال في نسخة النشر قبل اعتماده.</p></aside>
+          <div class="accordion" id="faq3">
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3-1" aria-expanded="false" aria-controls="faq3-1">هل يوجد عقد مكتوب؟ وكم مدته؟</button></h3>
+              <div id="faq3-1" class="accordion-collapse collapse" data-bs-parent="#faq3"><div class="accordion-body">نعم. نكتب نطاق العمل والمخرجات والمدة والمبلغ قبل أن نبدأ. وأقل مدة للخدمات الشهرية <mark class="todo">المدة</mark>، أما المشروع المحدد فينتهي بتسليمه.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3-2" aria-expanded="false" aria-controls="faq3-2">كيف أنهي التعاقد؟</button></h3>
+              <div id="faq3-2" class="accordion-collapse collapse" data-bs-parent="#faq3"><div class="accordion-body">تبلغنا كتابيًا قبل <mark class="todo">مهلة الإشعار</mark>. نكمل ما اتفقنا عليه خلال المهلة، ونسلّمك ملفاتك وتقاريرك، ونزيل صلاحياتنا من حساباتك. والمبالغ المدفوعة مقدمًا <mark class="todo">هل تُسترد، ومتى</mark>.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3-3" aria-expanded="false" aria-controls="faq3-3">كيف يكون الدفع؟ وهل أستلم فاتورة؟</button></h3>
+              <div id="faq3-3" class="accordion-collapse collapse" data-bs-parent="#faq3"><div class="accordion-body">للخدمات الشهرية: <mark class="todo">مقدمًا أو نهاية الشهر</mark>. وللمشاريع: <mark class="todo">نسبة كل دفعة</mark>. وطريقة الدفع <mark class="todo">تحويل بنكي أو غيره</mark>، وتستلم فاتورة <mark class="todo">ضريبية أو عادية</mark> مع كل دفعة.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3-4" aria-expanded="false" aria-controls="faq3-4">هل ميزانية الإعلان داخل أتعابكم؟</button></h3>
+              <div id="faq3-4" class="accordion-collapse collapse" data-bs-parent="#faq3"><div class="accordion-body">لا. ميزانية الإعلان تدفعها أنت للمنصة مباشرة، وأتعابنا مقابل التخطيط والإدارة والمتابعة. ويوضح العرض كل مبلغ وحده.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3-5" aria-expanded="false" aria-controls="faq3-5">كم تعديلًا يشمل العمل؟</button></h3>
+              <div id="faq3-5" class="accordion-collapse collapse" data-bs-parent="#faq3"><div class="accordion-body"><mark class="todo">عدد الجولات</mark> لكل تصميم أو فيديو قبل اعتماده. وتغيير الفكرة بعد الاعتماد عمل جديد نتفق عليه أولًا.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3-6" aria-expanded="false" aria-controls="faq3-6">ماذا لو احتجت عملًا خارج الاتفاق؟</button></h3>
+              <div id="faq3-6" class="accordion-collapse collapse" data-bs-parent="#faq3"><div class="accordion-body">نرسل لك وصفه وتكلفته وموعده، ولا نبدأ ولا نحاسبك عليه قبل موافقتك المكتوبة.</div></div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq fq">
+        <div class="container-fluid">
+          <h2>حساباتك وملفاتك</h2>
+          <div><aside class="tip draft"><p>مسودة. الإجابات مقترحة منا، فأكّدوها أو صححوها وأكملوا المظلل. لا يظهر أي سؤال في نسخة النشر قبل اعتماده.</p></aside>
+          <div class="accordion" id="faq4">
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4-1" aria-expanded="false" aria-controls="faq4-1">باسم من تكون الحسابات الإعلانية؟</button></h3>
+              <div id="faq4-1" class="accordion-collapse collapse" data-bs-parent="#faq4"><div class="accordion-body">باسم نشاطك أنت. وتشمل الحساب الإعلاني والبكسل وحساب التحليلات. نعمل عليها بصلاحية تمنحها لنا، فيبقى تاريخ حملاتك معك إذا انتهى التعاون.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4-2" aria-expanded="false" aria-controls="faq4-2">هل تحتاجون كلمات المرور؟</button></h3>
+              <div id="faq4-2" class="accordion-collapse collapse" data-bs-parent="#faq4"><div class="accordion-body">لا. تضيفنا مستخدمين بالصلاحية المطلوبة، ونرشدك إلى الخطوات. وتستطيع إزالتنا في أي وقت.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4-3" aria-expanded="false" aria-controls="faq4-3">من يملك التصاميم وملفاتها المفتوحة؟</button></h3>
+              <div id="faq4-3" class="accordion-collapse collapse" data-bs-parent="#faq4"><div class="accordion-body">الأعمال النهائية المعتمدة ملكك بعد سداد قيمتها. أما الملفات المفتوحة فهي <mark class="todo">ضمن السعر، أو بتكلفة، أو لا تُسلّم</mark>. والخطوط والصور المرخّصة تتبع رخصة أصحابها.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4-4" aria-expanded="false" aria-controls="faq4-4">ما التقارير التي تصلني، ومتى؟</button></h3>
+              <div id="faq4-4" class="accordion-collapse collapse" data-bs-parent="#faq4"><div class="accordion-body">تقرير <mark class="todo">أسبوعي أو شهري</mark> فيه ما صُرف، وما جاء من مبيعات وطلبات، وما تغيّر، والخطوة التالية. ونناقشه معك في <mark class="todo">اجتماع أو رسالة</mark>.</div></div>
+            </div>
+          </div>
           </div>
         </div>
       </section>
@@ -199,13 +280,18 @@
               <li><a href="about.html">من نحن</a></li>
               <li><a href="services.html">خدماتنا</a></li>
 <li data-ends="2027-02-08"><a href="ramadan.html">تجهيز رمضان</a></li>
+<li><a href="seasons.html">مواسم المتاجر</a></li>
+<li><a href="salla-marketing.html">تسويق متاجر سلة</a></li>
+<li><a href="zid-marketing.html">تسويق متاجر زد</a></li>
 <li><a href="packages.html">الباقات</a></li>
+<li><a href="portfolio.html">أعمالنا</a></li>
               <li><a href="results.html">نتائجنا</a></li>
               <li><a href="blog.html">المقالات</a></li>
               <li><a href="journey.html">رحلة الشراكة</a></li>
               <li><a href="index.html#voices">آراء العملاء</a></li>
-              <li><a href="faq.html">الأسئلة الشائعة</a></li>
+              <li><a href="faq.html" aria-current="page">الأسئلة الشائعة</a></li>
               <li><a href="store-check.html">افحص متجرك مجانًا</a></li>
+              <li><a href="roas-calculator.html">حاسبة ROAS</a></li>
               <li><a href="book.html">احجز اجتماعك</a></li>
               <li><a href="contact.html">تواصل معنا</a></li>
             </ul>
@@ -213,7 +299,6 @@
           <div class="foot-contact">
             <h2>تواصل معنا</h2>
             <a class="tel" href="tel:+966565362089"><bdi dir="ltr">+966 56 536 2089</bdi></a>
-<p class="foot-hours">الاجتماعات: السبت إلى الخميس، من 10 صباحًا إلى 6 مساءً بتوقيت الرياض</p>
 <a class="btn-main" href="book.html"><svg class="bi" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1.7 14.3V7.8a6.3 6.3 0 0 1 12.6 0v6.5zM1.7 8.6h12.6M5.4 11.5h1.4M9.2 11.5h1.4" /></svg>احجز اجتماعك</a>
 
           </div>
@@ -222,6 +307,7 @@
           <p>© 2026 صهيل للتسويق. جميع الحقوق محفوظة.</p>
 
           <a href="privacy.html">سياسة الخصوصية</a>
+          <a class="lang" href="en/faq.html" hreflang="en" lang="en" dir="ltr">English</a>
           <a href="#top" class="to-top">إلى الأعلى <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
         </div>
       </div>
@@ -234,7 +320,8 @@
     <script src="js/lenis.min.js"></script>
     <script src="js/smooth.js"></script>
     <script src="js/anime.umd.min.js"></script>
-    <script src="js/main.js?v=9"></script>
-    <script src="js/pages.js?v=7"></script>
+    <script src="js/track.js?v=1" data-page="الأسئلة الشائعة"></script>
+    <script src="js/main.js?v=11"></script>
+    <script src="js/pages.js?v=9"></script>
   </body>
 </html>

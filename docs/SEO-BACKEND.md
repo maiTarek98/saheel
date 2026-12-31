@@ -14,9 +14,13 @@
 | `tools/pack.mjs` | يجمع نسخة الرفع في `dist/`. بدون `SITE_URL` تكون معاينة بلا فهرسة |
 | `tools/speed.mjs` | يقيس LCP وCLS وTBT على الجوال واللابتوب |
 | `tools/og.mjs` | يولّد صور المشاركة والأيقونات في `images/og/` |
-| `tools/covers.mjs` | يولّد أغلفة المقالات المربعة في `images/articles/` من مشاهد `tools/covers/` وحقل `cover` في `tools/articles.mjs` |
+| `tools/covers.mjs` | يولّد أغلفة المقالات المربعة في `images/articles/` من مشاهد `tools/covers/` وحقل `cover` في `tools/articles.mjs`. لمقال واحد: أضف معرّفه بعد الأمر، ومثله `tools/og.mjs` |
+| `draft: true` في `tools/articles.mjs` | مقال مسودة: في المعاينة بلا فهرسة، ولا يدخل نسخة النشر. عند الاعتماد احذف السطر وحدّث `date`. وفي `content.json` تصبح `approved` بقيمة `false`، فلا ينشره الـbackend |
+| `tools/seasons.mjs` | تقويم المواسم. كل سنة: غيّر `calendarYear` و`schoolStart`. الاعتماد `calendarApproved` في `tools/trust.mjs` |
+| `portfolio` في `tools/trust.mjs` | أعمال صفحة «أعمالنا»، وفوقها طريقة إضافة عمل ومقاسات الصور. لا تدخل الصفحة نسخة النشر ولا الـsitemap قبل 6 أعمال معتمدة |
 | `tools/build.mjs` | يبني الصفحات الساكنة و`robots.txt`، ويبني `sitemap.xml` عند تحديد الدومين |
 | `tools/trust.mjs` | بيانات الشركة وقصص المتاجر والباقات، ومنها ما ينتظر العميل |
+| `docs/ENGLISH.md` | النسخة الإنجليزية في `en/`: البناء والترجمة وhreflang |
 | `docs/BOOKING.md` | صفحة الحجز وعقد الـAPI |
 | `docs/COMPONENTS.md` | المكوّنات المشتركة وحقولها، ومعاينتها في `components.html` |
 
@@ -54,10 +58,11 @@ SITE_URL=https://DOMAIN node tools/build.mjs
 
 ```
 /            /about      /services     /services/{slug}
-/results/{slug}          /packages
+/results/{slug}          /packages     /portfolio
 /results     /journey    /faq          /contact
 /blog        /blog/{slug}    /privacy
-/book        /book/done (noindex)    /store-check    /ramadan
+/book        /book/done (noindex)    /store-check    /ramadan    /seasons    /tools/roas-calculator
+/salla-marketing         /zid-marketing
 /blog?page=2             /results?page=2
 ```
 
@@ -89,6 +94,7 @@ SITE_URL=https://DOMAIN node tools/build.mjs
 
 - تُبنى من نفس بيانات الصفحة، ولا يُكتب فيها شيء غير ظاهر للزائر.
 - ممنوع إضافة تقييمات أو أسعار أو عنوان قبل توفرها فعليًا.
+- أسئلة التعاقد في `tools/terms.mjs`. لا يدخل `FAQPage` ولا `faqs` في `content.json` إلا المعتمد منها (`ok: true`)، والباقي في `faq_drafts` للمراجعة فقط.
 - `FAQPage` يوضح المحتوى لمحركات البحث، لكن جوجل لا تعرض الأسئلة كنتيجة موسعة لمعظم المواقع، فلا يُوعد العميل بها.
 - تُطبع بدالة JSON مع تحويل `<` إلى `\u003c`، لا بدمج نصوص.
 - عند استخدام المسارات الجديدة تتغير معها الروابط داخل الـgraph.

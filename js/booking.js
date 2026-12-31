@@ -6,7 +6,7 @@
   const RIYADH = 3 * 36e5; // فرق ثابت، السعودية بلا توقيت صيفي
   const $ = (id) => document.getElementById(id);
   const fmt = (o) => new Intl.DateTimeFormat("ar-u-nu-latn-ca-gregory", { timeZone: "Asia/Riyadh", ...o });
-  const dayName = fmt({ weekday: "long" });
+  const dayName = fmt({ weekday: document.documentElement.lang === "en" ? "short" : "long" });
   const dayNum = fmt({ day: "numeric" });
   const month = fmt({ month: "long" });
   const fullDay = fmt({ weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -14,6 +14,9 @@
   const at = (day, time) => new Date(`${day}T${time}:00+03:00`);
   const save = (b) => { try { sessionStorage.setItem(KEY, JSON.stringify(b)); } catch {} };
   const load = () => { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch { return null; } };
+  // مصدر الزائر والقياس من js/track.js
+  const track = window.saheelTrack;
+  const tag = (href) => track?.tag(href) ?? href;
   const METHODS = { phone: "مكالمة هاتفية", meet: "Google Meet" };
 
   const waHref = (b) => {
@@ -26,8 +29,9 @@
       `الجوال: ${b.phone}`,
       b.store_url && `الرابط: ${b.store_url}`,
       b.service_name && `الخدمة: ${b.service_name}`,
+      b.note && `أرقام الحملة: ${b.note}`,
     ].filter(Boolean).join("\n");
-    return `https://wa.me/966565362089?text=${encodeURIComponent(text)}`;
+    return tag(`https://wa.me/966565362089?text=${encodeURIComponent(text)}`);
   };
 
   // أرقام عربية ومسافات تُقبل، والناتج بصيغة دولية
@@ -63,8 +67,9 @@
     const finish = (text, href, label, blank) => {
       const a = Object.assign(document.createElement("a"), { href, textContent: label });
       if (blank) Object.assign(a, { target: "_blank", rel: "noopener" });
+      a.dataset.sent = "";
       $("c-done").replaceChildren(text + " ", a);
-      window.dataLayer?.push({ event: "store_check_request", check_status: endpoint ? "sent" : "whatsapp" });
+      track?.send("store_check_request", { check_status: endpoint ? "sent" : "whatsapp" });
     };
     ask.addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -76,13 +81,13 @@
       const b = { store_url: link(), problem: on.value, name: $("c-name").value.trim(), phone: intl($("c-phone").value) };
       if (!endpoint) {
         const text = [`مرحبًا صهيل، أنا ${b.name}، وأرغب في فحص متجري مجانًا.`, `المتجر: ${b.store_url}`, `ما يقلقني: ${on.nextElementSibling.textContent}`, `الجوال: ${b.phone}`].join("\n");
-        const href = `https://wa.me/966565362089?text=${encodeURIComponent(text)}`;
+        const href = tag(`https://wa.me/966565362089?text=${encodeURIComponent(text)}`);
         window.open(href, "_blank", "noopener");
         return finish("رسالتك جاهزة في واتساب، أرسلها ليبدأ الفحص. لم تُفتح؟", href, "افتحها من هنا", true);
       }
       button.disabled = true;
       try {
-        const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(b) });
+        const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...b, from: track?.data }) });
         if (!r.ok) throw new Error(r.status);
         ask.reset();
         finish("وصلنا رابط متجرك، ونرسل لك الملاحظات على واتساب.", "book.html", "احجز اجتماعًا الآن");
@@ -162,6 +167,18 @@
     const asked = new URLSearchParams(location.search).get("service");
     if (asked && [...service.options].some((o) => o.value === asked)) service.value = asked;
 
+    // أرقام حاسبة ROAS: تظهر للزائر هنا، ولا تُرفق إلا إذا بقي الاختيار مفعّلًا
+    let extra = null;
+    let figures = "";
+    try { figures = sessionStorage.getItem("saheel-roas") ?? ""; } catch {}
+    if (figures) {
+      const l = document.createElement("label");
+      l.className = "ro-vat";
+      extra = Object.assign(document.createElement("input"), { type: "checkbox", id: "b-figures", checked: true });
+      l.append(extra, Object.assign(document.createElement("span"), { textContent: `أرفق أرقامي من الحاسبة: ${figures}` }));
+      form.querySelector('[type="submit"]').before(l);
+    }
+
     const phone = () => intl($("b-phone").value);
     const rules = {
       day: () => err("e-day", !chosen("day")),
@@ -197,6 +214,7 @@
       const b = {
         starts_at: starts, minutes: cfg.minutes, method: chosen("method"),
         name: $("b-name").value.trim(), phone: phone(), store_url: $("b-link").value.trim(), service: service.value,
+        note: extra?.checked ? figures : "",
       };
       const page = { ...b, service_name: service.value ? service.selectedOptions[0].textContent : "" };
       if (!cfg.endpoint) {
@@ -207,7 +225,7 @@
       }
       button.disabled = true;
       try {
-        const r = await fetch(cfg.endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(b) });
+        const r = await fetch(cfg.endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ ...b, from: track?.data }) });
         if (r.status === 409) {
           await loadBusy();
           return fail("حُجز هذا الموعد قبل لحظات. اختر موعدًا آخر.");
@@ -242,7 +260,10 @@
   $("d-method").textContent = METHODS[b.method];
   $("d-info").hidden = $("d-acts").hidden = $("d-change").hidden = false;
   $("d-empty").hidden = true;
-  if (b.status === "whatsapp") $("d-wa").href = waHref(b);
+  if (b.status === "whatsapp") {
+    $("d-wa").href = waHref(b);
+    $("d-wa").dataset.sent = "";
+  }
   else $("d-wa").lastChild.textContent = "راسلنا على واتساب";
 
   // لا بيانات شخصية في رابط التقويم: العنوان والوقت فقط
@@ -252,9 +273,9 @@
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Saheel//Booking//AR", "BEGIN:VEVENT", `UID:${stamp(start)}@saheel`, `DTSTAMP:${stamp(new Date())}`, `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`, `SUMMARY:${name}`, `STATUS:${sure ? "CONFIRMED" : "TENTATIVE"}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   $("d-ics").href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
 
-  // قياس التحويل مرة واحدة لكل طلب، لو أُضيف Tag Manager لاحقًا
-  if (window.dataLayer && !b.counted) {
-    window.dataLayer.push({ event: "booking_request", booking_status: b.status });
+  // قياس التحويل مرة واحدة لكل طلب
+  if (track && !b.counted) {
+    track.send("booking_request", { booking_status: b.status, service: b.service });
     save({ ...b, counted: true });
   }
 })();

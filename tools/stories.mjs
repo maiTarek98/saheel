@@ -3,12 +3,16 @@ import { bookButton as book, cards, crumbs, cta, definitions, draftNote, image, 
 import { checkLine } from "./check.mjs";
 import { serviceUrl, store } from "./sections.mjs";
 import { services } from "./services.mjs";
-import { packages, packagesApproved, shownStories, stories, storyFile, storyReady } from "./trust.mjs";
+import { termsUrl } from "./terms.mjs";
+import { packages, packagesApproved, shownPlatforms, shownStories, stories, storyFile, storyReady } from "./trust.mjs";
 
 const n = (v) => Number(v.replace(/,/g, ""));
 
 /* ---------- قصة المتجر ---------- */
 const storyCard = ([slug, name, category]) => ({ href: storyFile(slug), title: name, text: category, shape: "shop", image: store([slug, name, category]).image });
+// رابط صفحة سلة بعد ظهورها
+const sallaPage = shownPlatforms.find((p) => p.id === "salla");
+const onSalla = sallaPage ? `<a href="${sallaPage.file}">سلة</a>` : "سلة";
 export const storyPage = (shop) => {
   const [slug, name, category, roas, sales, visits, orders] = shop;
   const s = stories[slug];
@@ -23,7 +27,7 @@ export const storyPage = (shop) => {
           <div class="hero-txt">
             ${crumbs([{ href: "index.html", name: "الرئيسية" }, { href: "results.html", name: "نتائجنا" }])}
             <h1>قصة متجر ${name}</h1>
-            <p>${category}، متجر على سلة نعمل معه.</p>
+            <p>${category}، متجر على ${onSalla} نعمل معه.</p>
             <div class="acts">${book("أريد قصة لمتجري")}</div>
           </div>
           ${image({ ...p.image, first: true })}
@@ -101,4 +105,4 @@ ${packages.map((p) => packageCard({ ...p, services: p.services.map((id) => ({ hr
           ], "rows")}
         </div>
       </section>
-${cta({ title: "لا تعرف أي باقة تناسبك؟", text: "احجز اجتماعًا، ونرشّح لك نقطة البداية.", buttons: [book(), line("كل الخدمات", "services.html")] })}`;
+${cta({ title: "لا تعرف أي باقة تناسبك؟", text: "احجز اجتماعًا، ونرشّح لك نقطة البداية.", buttons: [book(), termsUrl ? line("شروط التعاقد", termsUrl) : line("كل الخدمات", "services.html")] })}`;
