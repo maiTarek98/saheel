@@ -1,0 +1,320 @@
+<!doctype html>
+<!-- صفحة مولّدة للمطورين، وليست من صفحات الموقع: عدّل في tools/ ثم شغّل node tools/build.mjs -->
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>مكوّنات صهيل</title>
+    <link rel="icon" href="images/horse-green.svg" type="image/svg+xml" />
+    <link rel="icon" href="images/og/icon-96.png" sizes="96x96" type="image/png" />
+    <link rel="apple-touch-icon" href="images/og/icon-180.png" />
+    <link rel="preload" href="fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/home-1.css?v=17" />
+    <link rel="stylesheet" href="css/pages.css?v=15" />
+    <style>
+      .kit { max-width: 1180px; margin-inline: auto; padding: 40px 20px; }
+      .kit-item { padding-block: 40px; border-top: 1px solid var(--line); }
+      .kit-item > .kit-view { margin-block: 20px; }
+      .kit code { color: var(--gold); }
+      .kit pre { max-height: 320px; overflow: auto; margin: 0; padding: 18px; border-radius: 8px; background: #04150f; color: #d5d3c0; font-size: 14px; direction: ltr; text-align: left; white-space: pre-wrap; }
+      .kit summary { cursor: pointer; min-height: 44px; }
+    </style>
+  </head>
+  <body class="home-1 inner">
+    <main class="kit">
+      <h1>مكوّنات صهيل</h1>
+      <p>كل شكل متكرر في الموقع معروض هنا مرة واحدة. الحقول وأماكن الاستخدام في docs/COMPONENTS.md</p>
+      <div class="kit-item">
+        <h2>الأزرار <code dir="ltr">bookButton, waLine, waButton, lineButton, phoneButton</code></h2>
+        <p>الحجز هو الزر الرئيسي، وبجانبه واتساب.</p>
+        <div class="kit-view">
+<div class="acts"><a class="btn-main" href="book.html"><svg class="bi" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1.7 14.3V7.8a6.3 6.3 0 0 1 12.6 0v6.5zM1.7 8.6h12.6M5.4 11.5h1.4M9.2 11.5h1.4" /></svg>احجز اجتماعك</a><a class="btn-line" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>اسألنا على واتساب</a><a class="btn-main" href="https://wa.me/966565362089?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B5%D9%87%D9%8A%D9%84"><i class="bi bi-whatsapp" aria-hidden="true"></i>ابدأ معنا</a><a class="btn-line" href="blog.html">كل المقالات<i class="bi bi-arrow-left" aria-hidden="true"></i></a><a class="btn-line" href="tel:+966565362089"><i class="bi bi-telephone" aria-hidden="true"></i><bdi dir="ltr">+966 56 536 2089</bdi></a></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="acts">&lt;a class="btn-main" href="book.html">&lt;svg class="bi" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">&lt;path d="M1.7 14.3V7.8a6.3 6.3 0 0 1 12.6 0v6.5zM1.7 8.6h12.6M5.4 11.5h1.4M9.2 11.5h1.4" />&lt;/svg>احجز اجتماعك&lt;/a>&lt;a class="btn-line" href="https://wa.me/966565362089">&lt;i class="bi bi-whatsapp" aria-hidden="true">&lt;/i>اسألنا على واتساب&lt;/a>&lt;a class="btn-main" href="https://wa.me/966565362089?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B5%D9%87%D9%8A%D9%84">&lt;i class="bi bi-whatsapp" aria-hidden="true">&lt;/i>ابدأ معنا&lt;/a>&lt;a class="btn-line" href="blog.html">كل المقالات&lt;i class="bi bi-arrow-left" aria-hidden="true">&lt;/i>&lt;/a>&lt;a class="btn-line" href="tel:+966565362089">&lt;i class="bi bi-telephone" aria-hidden="true">&lt;/i>&lt;bdi dir="ltr">+966 56 536 2089&lt;/bdi>&lt;/a>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الكارت: خدمة <code dir="ltr">card</code></h2>
+        <p>shape = arch. الحاوية tiles-4.</p>
+        <div class="kit-view">
+<ul class="tiles tiles-4">
+            <li class="tile">
+              <span class="tile-media arch"><img src="images/services/seo.webp" alt="" width="490" height="508" loading="lazy" /></span>
+              <div class="tile-body">
+                <h3 class="tile-title"><a href="service-seo.html">تحسين محركات البحث</a></h3>
+                <p>نختار الكلمات المفتاحية المناسبة ونحسّن موقعك ليتقدّم في نتائج البحث.</p>
+              </div>
+            </li>
+</ul>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;ul class="tiles tiles-4">
+            &lt;li class="tile">
+              &lt;span class="tile-media arch">&lt;img src="images/services/seo.webp" alt="" width="490" height="508" loading="lazy" />&lt;/span>
+              &lt;div class="tile-body">
+                &lt;h3 class="tile-title">&lt;a href="service-seo.html">تحسين محركات البحث&lt;/a>&lt;/h3>
+                &lt;p>نختار الكلمات المفتاحية المناسبة ونحسّن موقعك ليتقدّم في نتائج البحث.&lt;/p>
+              &lt;/div>
+            &lt;/li>
+&lt;/ul></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الكارت: مقال <code dir="ltr">card</code></h2>
+        <p>نفس المكوّن بـ shape = cover ومعه meta. الحاوية tiles-posts.</p>
+        <div class="kit-view">
+<ul class="tiles tiles-posts">
+            <li class="tile">
+              <span class="tile-media cover"><img src="images/articles/store-not-showing-on-google.webp" srcset="images/articles/store-not-showing-on-google-m.webp 640w, images/articles/store-not-showing-on-google.webp 1000w" sizes="(max-width: 760px) 92vw, (max-width: 1000px) 46vw, 32vw" alt="" width="1000" height="1000" loading="lazy" /></span>
+              <div class="tile-body">
+                <div class="post-meta"><span>الظهور</span><span>دقيقتا قراءة</span></div>
+                <h3 class="tile-title"><a href="article-store-not-showing-on-google.html">لماذا لا يظهر متجرك في جوجل؟ سبعة أسباب وحلولها</a></h3>
+                <p>المتجر يعمل والمنتجات جاهزة، لكن البحث لا يعرض اسمك. ابدأ من أول القائمة، فالأسباب مرتبة من الأسهل فحصًا.</p>
+              </div>
+            </li>
+</ul>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;ul class="tiles tiles-posts">
+            &lt;li class="tile">
+              &lt;span class="tile-media cover">&lt;img src="images/articles/store-not-showing-on-google.webp" srcset="images/articles/store-not-showing-on-google-m.webp 640w, images/articles/store-not-showing-on-google.webp 1000w" sizes="(max-width: 760px) 92vw, (max-width: 1000px) 46vw, 32vw" alt="" width="1000" height="1000" loading="lazy" />&lt;/span>
+              &lt;div class="tile-body">
+                &lt;div class="post-meta">&lt;span>الظهور&lt;/span>&lt;span>دقيقتا قراءة&lt;/span>&lt;/div>
+                &lt;h3 class="tile-title">&lt;a href="article-store-not-showing-on-google.html">لماذا لا يظهر متجرك في جوجل؟ سبعة أسباب وحلولها&lt;/a>&lt;/h3>
+                &lt;p>المتجر يعمل والمنتجات جاهزة، لكن البحث لا يعرض اسمك. ابدأ من أول القائمة، فالأسباب مرتبة من الأسهل فحصًا.&lt;/p>
+              &lt;/div>
+            &lt;/li>
+&lt;/ul></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الكارت: صف <code dir="ltr">card</code></h2>
+        <p>نفس المكوّن داخل tiles-rows.</p>
+        <div class="kit-view">
+<ul class="tiles tiles-rows">
+            <li class="tile">
+              <span class="tile-media arch"><img src="images/services/seo.webp" alt="" width="490" height="508" loading="lazy" /></span>
+              <div class="tile-body">
+                <h3 class="tile-title"><a href="service-seo.html">تحسين محركات البحث</a></h3>
+                <p>نختار الكلمات المفتاحية المناسبة ونحسّن موقعك ليتقدّم في نتائج البحث.</p>
+              </div>
+            </li>
+</ul>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;ul class="tiles tiles-rows">
+            &lt;li class="tile">
+              &lt;span class="tile-media arch">&lt;img src="images/services/seo.webp" alt="" width="490" height="508" loading="lazy" />&lt;/span>
+              &lt;div class="tile-body">
+                &lt;h3 class="tile-title">&lt;a href="service-seo.html">تحسين محركات البحث&lt;/a>&lt;/h3>
+                &lt;p>نختار الكلمات المفتاحية المناسبة ونحسّن موقعك ليتقدّم في نتائج البحث.&lt;/p>
+              &lt;/div>
+            &lt;/li>
+&lt;/ul></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>كارت المتجر <code dir="ltr">storeCard</code></h2>
+        <p>في صفحة النتائج داخل shops، وفي عارض الرئيسية داخل panels.</p>
+        <div class="kit-view">
+<div class="shops">          <article class="store">
+            <img src="images/work/coffeetak.webp" alt="واجهة متجر كوفي تاك" width="1184" height="694" loading="lazy" />
+            <div class="store-body">
+              <h3>كوفي تاك</h3><p>قهوة وأدواتها</p>
+              <dl class="stats"><div class="big"><dt>العائد الإعلاني</dt><dd><bdi dir="ltr">28.27×</bdi></dd></div><div><dt>مبيعات المتجر</dt><dd><bdi dir="ltr">129,114</bdi> <small>ريال</small></dd></div><div><dt>الزيارات</dt><dd><bdi dir="ltr">25,941</bdi></dd></div><div><dt>الطلبات</dt><dd><bdi dir="ltr">374</bdi></dd></div></dl>
+            </div>
+          </article></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="shops">          &lt;article class="store">
+            &lt;img src="images/work/coffeetak.webp" alt="واجهة متجر كوفي تاك" width="1184" height="694" loading="lazy" />
+            &lt;div class="store-body">
+              &lt;h3>كوفي تاك&lt;/h3>&lt;p>قهوة وأدواتها&lt;/p>
+              &lt;dl class="stats">&lt;div class="big">&lt;dt>العائد الإعلاني&lt;/dt>&lt;dd>&lt;bdi dir="ltr">28.27×&lt;/bdi>&lt;/dd>&lt;/div>&lt;div>&lt;dt>مبيعات المتجر&lt;/dt>&lt;dd>&lt;bdi dir="ltr">129,114&lt;/bdi> &lt;small>ريال&lt;/small>&lt;/dd>&lt;/div>&lt;div>&lt;dt>الزيارات&lt;/dt>&lt;dd>&lt;bdi dir="ltr">25,941&lt;/bdi>&lt;/dd>&lt;/div>&lt;div>&lt;dt>الطلبات&lt;/dt>&lt;dd>&lt;bdi dir="ltr">374&lt;/bdi>&lt;/dd>&lt;/div>&lt;/dl>
+            &lt;/div>
+          &lt;/article>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الباقة <code dir="ltr">packageCard</code></h2>
+        <p>صفحة الباقات. from فارغ يعني أن السعر بعد الاجتماع.</p>
+        <div class="kit-view">
+<ul class="packs-list">            <li class="pack">
+              <h3>باقة النمو</h3>
+              <p>متجر يبيع الآن، ويريد مبيعات أكثر.</p>
+              <p class="pack-price">السعر بعد الاجتماع</p>
+              <ul><li><i class="bi bi-check2" aria-hidden="true"></i><a href="service-ads.html">إدارة الحملات الإعلانية</a></li></ul>
+              <a class="btn-main" href="book.html?service=pack-growth"><svg class="bi" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1.7 14.3V7.8a6.3 6.3 0 0 1 12.6 0v6.5zM1.7 8.6h12.6M5.4 11.5h1.4M9.2 11.5h1.4" /></svg>احجز لهذه الباقة</a>
+            </li></ul>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;ul class="packs-list">            &lt;li class="pack">
+              &lt;h3>باقة النمو&lt;/h3>
+              &lt;p>متجر يبيع الآن، ويريد مبيعات أكثر.&lt;/p>
+              &lt;p class="pack-price">السعر بعد الاجتماع&lt;/p>
+              &lt;ul>&lt;li>&lt;i class="bi bi-check2" aria-hidden="true">&lt;/i>&lt;a href="service-ads.html">إدارة الحملات الإعلانية&lt;/a>&lt;/li>&lt;/ul>
+              &lt;a class="btn-main" href="book.html?service=pack-growth">&lt;svg class="bi" viewBox="0 0 16 16" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">&lt;path d="M1.7 14.3V7.8a6.3 6.3 0 0 1 12.6 0v6.5zM1.7 8.6h12.6M5.4 11.5h1.4M9.2 11.5h1.4" />&lt;/svg>احجز لهذه الباقة&lt;/a>
+            &lt;/li>&lt;/ul></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>عنوان وشرح <code dir="ltr">definitions</code></h2>
+        <p>القيم، وتفاصيل الخدمة، وقراءة الأرقام.</p>
+        <div class="kit-view">
+<dl class="rows"><div><dt>هوية سعودية معاصرة</dt><dd>نستلهم من أصالة الخيل العربية حضورًا قويًا فيه حيوية وسرعة.</dd></div><div><dt>خدمات مترابطة</dt><dd>المحتوى والهوية والإعلانات والبحث والتجارة الإلكترونية ضمن خطة واحدة واضحة.</dd></div><div><dt>تنفيذ مسؤول</dt><dd>نحدد الأهداف ونوضح المطلوب ونراجع الأداء، من دون وعود غير قابلة للإثبات.</dd></div></dl>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;dl class="rows">&lt;div>&lt;dt>هوية سعودية معاصرة&lt;/dt>&lt;dd>نستلهم من أصالة الخيل العربية حضورًا قويًا فيه حيوية وسرعة.&lt;/dd>&lt;/div>&lt;div>&lt;dt>خدمات مترابطة&lt;/dt>&lt;dd>المحتوى والهوية والإعلانات والبحث والتجارة الإلكترونية ضمن خطة واحدة واضحة.&lt;/dd>&lt;/div>&lt;div>&lt;dt>تنفيذ مسؤول&lt;/dt>&lt;dd>نحدد الأهداف ونوضح المطلوب ونراجع الأداء، من دون وعود غير قابلة للإثبات.&lt;/dd>&lt;/div>&lt;/dl></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>آراء العملاء <code dir="ltr">quotes</code></h2>
+        <p>الرئيسية والنتائج.</p>
+        <div class="kit-view">
+<div class="quotes"><figure><blockquote>الشغل جدًا كان ممتاز والمتابعة كانت يومية. بصراحة جهد يُشكر عليه.</blockquote><figcaption>عميل صهيل</figcaption></figure><figure><blockquote>من لم يشكر المخلوق لم يشكر الخالق، شكرًا لكم على جهودكم.</blockquote><figcaption>عميل صهيل</figcaption></figure><figure><blockquote>كل شي ممتاز، ما في ولا ملاحظة.</blockquote><figcaption>أسامة</figcaption></figure></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="quotes">&lt;figure>&lt;blockquote>الشغل جدًا كان ممتاز والمتابعة كانت يومية. بصراحة جهد يُشكر عليه.&lt;/blockquote>&lt;figcaption>عميل صهيل&lt;/figcaption>&lt;/figure>&lt;figure>&lt;blockquote>من لم يشكر المخلوق لم يشكر الخالق، شكرًا لكم على جهودكم.&lt;/blockquote>&lt;figcaption>عميل صهيل&lt;/figcaption>&lt;/figure>&lt;figure>&lt;blockquote>كل شي ممتاز، ما في ولا ملاحظة.&lt;/blockquote>&lt;figcaption>أسامة&lt;/figcaption>&lt;/figure>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الأسئلة <code dir="ltr">accordion</code></h2>
+        <p>الرئيسية وصفحة الأسئلة. id فريد لكل قائمة.</p>
+        <div class="kit-view">
+<div class="accordion" id="kitFaq">
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#kitFaq-1" aria-expanded="true" aria-controls="kitFaq-1">كيف نبدأ العمل معكم؟</button></h3>
+              <div id="kitFaq-1" class="accordion-collapse collapse show" data-bs-parent="#kitFaq"><div class="accordion-body">برسالة واتساب واحدة. نبدأ بمرحلة الاكتشاف لفهم وضعك الحالي واحتياجات النمو، ثم نحدد معك نطاق العمل والمخرجات قبل أي تنفيذ.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kitFaq-2" aria-expanded="false" aria-controls="kitFaq-2">ماذا أجهّز قبل أن أتواصل؟</button></h3>
+              <div id="kitFaq-2" class="accordion-collapse collapse" data-bs-parent="#kitFaq"><div class="accordion-body">رابط متجرك أو فكرة مشروعك يكفي. وإن كان لديك هدف محدد أو حملات سابقة، فاذكرها لنفهم وضعك أسرع.</div></div>
+            </div>
+          </div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="accordion" id="kitFaq">
+            &lt;div class="accordion-item">
+              &lt;h3 class="accordion-header">&lt;button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#kitFaq-1" aria-expanded="true" aria-controls="kitFaq-1">كيف نبدأ العمل معكم؟&lt;/button>&lt;/h3>
+              &lt;div id="kitFaq-1" class="accordion-collapse collapse show" data-bs-parent="#kitFaq">&lt;div class="accordion-body">برسالة واتساب واحدة. نبدأ بمرحلة الاكتشاف لفهم وضعك الحالي واحتياجات النمو، ثم نحدد معك نطاق العمل والمخرجات قبل أي تنفيذ.&lt;/div>&lt;/div>
+            &lt;/div>
+            &lt;div class="accordion-item">
+              &lt;h3 class="accordion-header">&lt;button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kitFaq-2" aria-expanded="false" aria-controls="kitFaq-2">ماذا أجهّز قبل أن أتواصل؟&lt;/button>&lt;/h3>
+              &lt;div id="kitFaq-2" class="accordion-collapse collapse" data-bs-parent="#kitFaq">&lt;div class="accordion-body">رابط متجرك أو فكرة مشروعك يكفي. وإن كان لديك هدف محدد أو حملات سابقة، فاذكرها لنفهم وضعك أسرع.&lt;/div>&lt;/div>
+            &lt;/div>
+          &lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الخطوات <code dir="ltr">steps</code></h2>
+        <p>محطات الشراكة المختصرة في الرئيسية.</p>
+        <div class="kit-view">
+<div class="oval"><ol><li><h3>الاكتشاف</h3><p>نكتشف الوضع الحالي واحتياجات النمو.</p></li><li><h3>التخطيط</h3><p>نحدد نطاق العمل والمخرجات.</p></li><li><h3>الإبداع</h3><p>نطوّر المحتوى والهوية والأصول.</p></li></ol></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="oval">&lt;ol>&lt;li>&lt;h3>الاكتشاف&lt;/h3>&lt;p>نكتشف الوضع الحالي واحتياجات النمو.&lt;/p>&lt;/li>&lt;li>&lt;h3>التخطيط&lt;/h3>&lt;p>نحدد نطاق العمل والمخرجات.&lt;/p>&lt;/li>&lt;li>&lt;h3>الإبداع&lt;/h3>&lt;p>نطوّر المحتوى والهوية والأصول.&lt;/p>&lt;/li>&lt;/ol>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>حقل نموذج <code dir="ltr">field</code></h2>
+        <p>الحجز والتواصل. رسالة الخطأ مخفية حتى تلزم.</p>
+        <div class="kit-view">
+<div class="ask-form"><div class="fld"><label for="kit-name">اسمك</label><input id="kit-name" type="text" autocomplete="name" required aria-describedby="e-kit-name" /><p class="err" id="e-kit-name" hidden>اكتب اسمك لنعرف من نخاطب.</p></div></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="ask-form">&lt;div class="fld">&lt;label for="kit-name">اسمك&lt;/label>&lt;input id="kit-name" type="text" autocomplete="name" required aria-describedby="e-kit-name" />&lt;p class="err" id="e-kit-name" hidden>اكتب اسمك لنعرف من نخاطب.&lt;/p>&lt;/div>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>بيانات المقال <code dir="ltr">metaLine</code></h2>
+        <p>القسم والتاريخ ووقت القراءة.</p>
+        <div class="kit-view">
+<div class="post-meta"><span>الإعلان</span><time datetime="2026-12-31">31 ديسمبر 2026</time><span>دقيقتا قراءة</span></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="post-meta">&lt;span>الإعلان&lt;/span>&lt;time datetime="2026-12-31">31 ديسمبر 2026&lt;/time>&lt;span>دقيقتا قراءة&lt;/span>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>مسار الصفحة <code dir="ltr">crumbs</code></h2>
+        <p>الخدمة والمقال.</p>
+        <div class="kit-view">
+<nav class="crumbs" aria-label="مسار الصفحة"><a href="index.html">الرئيسية</a><i class="bi bi-chevron-left" aria-hidden="true"></i><a href="blog.html">المقالات</a></nav>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;nav class="crumbs" aria-label="مسار الصفحة">&lt;a href="index.html">الرئيسية&lt;/a>&lt;i class="bi bi-chevron-left" aria-hidden="true">&lt;/i>&lt;a href="blog.html">المقالات&lt;/a>&lt;/nav></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الترقيم <code dir="ltr">pager</code></h2>
+        <p>المقالات والنتائج.</p>
+        <div class="kit-view">
+<nav class="pager" aria-label="صفحات المقالات"><span class="pg-side off" aria-hidden="true"><i class="bi bi-arrow-right" aria-hidden="true"></i><span>السابق</span></span><ol><li><a href="blog.html" aria-label="الصفحة 1" aria-current="page">1</a></li><li><a href="blog-2.html" aria-label="الصفحة 2">2</a></li></ol><a class="pg-side" href="blog-2.html" rel="next" aria-label="الصفحة التالية"><span>التالي</span><i class="bi bi-arrow-left" aria-hidden="true"></i></a></nav>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;nav class="pager" aria-label="صفحات المقالات">&lt;span class="pg-side off" aria-hidden="true">&lt;i class="bi bi-arrow-right" aria-hidden="true">&lt;/i>&lt;span>السابق&lt;/span>&lt;/span>&lt;ol>&lt;li>&lt;a href="blog.html" aria-label="الصفحة 1" aria-current="page">1&lt;/a>&lt;/li>&lt;li>&lt;a href="blog-2.html" aria-label="الصفحة 2">2&lt;/a>&lt;/li>&lt;/ol>&lt;a class="pg-side" href="blog-2.html" rel="next" aria-label="الصفحة التالية">&lt;span>التالي&lt;/span>&lt;i class="bi bi-arrow-left" aria-hidden="true">&lt;/i>&lt;/a>&lt;/nav></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>الفهرس <code dir="ltr">toc</code></h2>
+        <p>المقال وسياسة الخصوصية. يوضع داخل قسم فاتح.</p>
+        <div class="kit-view">
+<div class="post"><nav class="toc" aria-labelledby="toc-h">
+              <h2 id="toc-h">في هذا المقال</h2>
+              <ol>
+                <li><a href="#a">العنوان الأول</a></li>
+                <li><a href="#b">العنوان الثاني</a></li>
+              </ol>
+            </nav></div>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;div class="post">&lt;nav class="toc" aria-labelledby="toc-h">
+              &lt;h2 id="toc-h">في هذا المقال&lt;/h2>
+              &lt;ol>
+                &lt;li>&lt;a href="#a">العنوان الأول&lt;/a>&lt;/li>
+                &lt;li>&lt;a href="#b">العنوان الثاني&lt;/a>&lt;/li>
+              &lt;/ol>
+            &lt;/nav>&lt;/div></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>هيرو بسيط <code dir="ltr">plainHero</code></h2>
+        <p>المدونة وصفحات الترقيم والخصوصية.</p>
+        <div class="kit-view">
+<section class="hero bl-hero">
+        <div class="container-fluid">
+          <div class="hero-txt">
+            <h1>عنوان الصفحة</h1>
+            <p>سطر يشرحها.</p>
+          </div>
+        </div>
+      </section>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;section class="hero bl-hero">
+        &lt;div class="container-fluid">
+          &lt;div class="hero-txt">
+            &lt;h1>عنوان الصفحة&lt;/h1>
+            &lt;p>سطر يشرحها.&lt;/p>
+          &lt;/div>
+        &lt;/div>
+      &lt;/section></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>رقم واحد كبير <code dir="ltr">proof</code></h2>
+        <p>من نحن وصفحات الخدمات.</p>
+        <div class="kit-view">
+<section class="ab-proof">
+        <div class="container-fluid">
+          <div><h2>من نتائج عملائنا</h2><p class="lead">شرح الرقم ومصدره.</p></div>
+          <p class="sum"><b><bdi dir="ltr">28.27×</bdi></b></p>
+          <div class="acts"><a class="btn-line" href="results.html">شاهد النتائج<i class="bi bi-arrow-left" aria-hidden="true"></i></a></div>
+        </div>
+      </section>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;section class="ab-proof">
+        &lt;div class="container-fluid">
+          &lt;div>&lt;h2>من نتائج عملائنا&lt;/h2>&lt;p class="lead">شرح الرقم ومصدره.&lt;/p>&lt;/div>
+          &lt;p class="sum">&lt;b>&lt;bdi dir="ltr">28.27×&lt;/bdi>&lt;/b>&lt;/p>
+          &lt;div class="acts">&lt;a class="btn-line" href="results.html">شاهد النتائج&lt;i class="bi bi-arrow-left" aria-hidden="true">&lt;/i>&lt;/a>&lt;/div>
+        &lt;/div>
+      &lt;/section></pre></details>
+      </div>
+      <div class="kit-item">
+        <h2>قسم البوابة <code dir="ltr">cta</code></h2>
+        <p>آخر كل صفحة.</p>
+        <div class="kit-view">
+<section class="cta">
+        <div class="container-fluid">
+          <h2>البوابة مفتوحة</h2>
+          <p>سطر اختياري.</p>
+          <div class="acts"><a class="btn-main" href="https://wa.me/966565362089"><i class="bi bi-whatsapp" aria-hidden="true"></i>تواصل على واتساب</a><a class="btn-line" href="tel:+966565362089"><i class="bi bi-telephone" aria-hidden="true"></i><bdi dir="ltr">+966 56 536 2089</bdi></a></div>
+        </div>
+      </section>
+        </div>
+        <details><summary>HTML</summary><pre>&lt;section class="cta">
+        &lt;div class="container-fluid">
+          &lt;h2>البوابة مفتوحة&lt;/h2>
+          &lt;p>سطر اختياري.&lt;/p>
+          &lt;div class="acts">&lt;a class="btn-main" href="https://wa.me/966565362089">&lt;i class="bi bi-whatsapp" aria-hidden="true">&lt;/i>تواصل على واتساب&lt;/a>&lt;a class="btn-line" href="tel:+966565362089">&lt;i class="bi bi-telephone" aria-hidden="true">&lt;/i>&lt;bdi dir="ltr">+966 56 536 2089&lt;/bdi>&lt;/a>&lt;/div>
+        &lt;/div>
+      &lt;/section></pre></details>
+      </div>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

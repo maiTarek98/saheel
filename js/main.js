@@ -16,6 +16,112 @@ document.addEventListener("DOMContentLoaded", () => {
       bootstrap.Collapse.getOrCreateInstance(menu).hide();
   });
 
+  /* ---------- قائمة الخدمات: بالماوس عند المرور، وبالزر للكيبورد واللمس ---------- */
+  const megaLi = document.querySelector(".has-mega");
+  if (megaLi) {
+    const btn = megaLi.querySelector(".mega-btn");
+    let late;
+    const mega = (on) => {
+      clearTimeout(late);
+      nav.classList.toggle("mega-open", on);
+      btn.setAttribute("aria-expanded", on);
+    };
+    megaLi.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && mega(true));
+    megaLi.addEventListener("pointerleave", (e) => {
+      if (e.pointerType === "mouse") late = setTimeout(() => mega(false), 180);
+    });
+    btn.addEventListener("click", (e) => e.pointerType !== "mouse" && mega(btn.getAttribute("aria-expanded") !== "true"));
+    megaLi.addEventListener("focusout", (e) => e.relatedTarget && !megaLi.contains(e.relatedTarget) && mega(false));
+    megaLi.addEventListener("click", (e) => e.target.closest("a") && mega(false));
+    document.addEventListener("pointerdown", (e) => !megaLi.contains(e.target) && mega(false));
+    addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || !nav.classList.contains("mega-open")) return;
+      if (megaLi.querySelector(".mega").contains(document.activeElement)) btn.focus();
+      mega(false);
+    });
+  }
+
+  /* ---------- زر الرجوع لأعلى ---------- */
+  const up = document.querySelector(".to-up");
+  if (up) {
+    const read = () => {
+      const all = document.documentElement.scrollHeight - innerHeight;
+      up.classList.toggle("show", scrollY > 300);
+      up.style.setProperty("--read", all > 0 ? Math.min(1, scrollY / all).toFixed(3) : 0);
+    };
+    addEventListener("scroll", read, { passive: true });
+    addEventListener("resize", read);
+    up.addEventListener("click", () => goTo(0));
+    read();
+  }
+
+  /* ---------- قائمة الموبايل: بوابة ترتفع قوسًا ثم تملأ الشاشة (anime.js) ---------- */
+  const gate = document.getElementById("gate");
+  if (gate) {
+    const btn = document.getElementById("gateBtn");
+    const rest = $$("main, footer, .wa-fab, .to-up");
+    const move = !calm && window.anime;
+    const door = { p: 0 };
+    let open = false;
+    let runs = [];
+    const paint = () => {
+      const { p } = door;
+      const r = ((innerWidth / 2) * (1 - Math.max(0, (p - 0.55) / 0.45))).toFixed(1);
+      gate.style.clipPath = p === 1 ? "" : `inset(${(100 - p * 100).toFixed(2)}% 0 0 round ${r}px ${r}px 0 0)`;
+    };
+    const set = (on, instant) => {
+      if (on === open) return;
+      open = on;
+      runs.forEach((a) => a.pause());
+      runs = [];
+      btn.setAttribute("aria-expanded", on);
+      btn.setAttribute("aria-label", on ? "إغلاق القائمة" : "القائمة");
+      document.documentElement.classList.toggle("gate-open", on);
+      rest.forEach((el) => (el.inert = on));
+      if (window.lenis) on ? lenis.stop() : lenis.start();
+      document.body.style.overflowY = on ? "clip" : "";
+      if (on) gate.hidden = false;
+      if (!move || instant) {
+        door.p = on ? 1 : 0;
+        paint();
+        gate.hidden = !on;
+        return;
+      }
+      const { animate, stagger, svg } = anime;
+      if (!on) {
+        runs = [
+          animate(".gate-link, .gate-more > button, .gate-foot > *:not(.gate-art)", { opacity: 0, duration: 160, ease: "outQuad" }),
+          animate(door, { p: 0, duration: 480, ease: "inOutQuart", onUpdate: paint, onComplete: () => !open && (gate.hidden = true) }),
+        ];
+        return;
+      }
+      runs = [
+        animate(door, { p: 1, duration: 850, ease: "inOutQuart", onUpdate: paint, onComplete: paint }),
+        animate(".gate-link, .gate-more > button", { opacity: [0, 1], translateX: [70, 0], duration: 800, delay: stagger(60, { start: 330 }), ease: "outExpo" }),
+        animate(".gate-art", { opacity: [0, 1], translateY: ["18%", "0%"], duration: 900, delay: 330, ease: "outExpo" }),
+        animate(".gate-art img", { opacity: [0, 1], scale: [1.25, 1], translateY: [60, 0], duration: 1300, delay: 380, ease: "outExpo" }),
+        animate(svg.createDrawable(".gate-art path"), { draw: ["0 0", "0 1"], duration: 1300, delay: stagger(160, { start: 450 }), ease: "inOutCubic" }),
+        animate(".gate-foot > *:not(.gate-art)", { opacity: [0, 1], translateY: [34, 0], duration: 700, delay: stagger(90, { start: 720 }), ease: "outExpo" }),
+      ];
+    };
+    btn.addEventListener("click", () => set(!open));
+    const more = gate.querySelector(".gate-more > button");
+    more?.addEventListener("click", () => {
+      const on = more.getAttribute("aria-expanded") !== "true";
+      more.setAttribute("aria-expanded", on);
+      document.getElementById("gateServices").classList.toggle("open", on);
+    });
+    addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || !open) return;
+      set(false);
+      btn.focus();
+    });
+    // روابط نفس الصفحة تغلق القائمة، والبقية تنتقل والبوابة مفتوحة
+    gate.addEventListener("click", (e) => e.target.closest('a[href^="#"]') && set(false));
+    matchMedia("(min-width: 1200px)").addEventListener("change", (e) => e.matches && set(false, true));
+    addEventListener("pageshow", (e) => e.persisted && set(false, true));
+  }
+
   /* ---------- القسم الحالي يظهر في القائمة ---------- */
   const links = new Map($$('.bar .nav-link[href^="#"]').map((l) => [document.getElementById(l.hash.slice(1))?.closest("section"), l]));
   const spy = new IntersectionObserver(
@@ -42,11 +148,13 @@ document.addEventListener("DOMContentLoaded", () => {
       }),
     );
     let from = null;
+    let moved = false;
     arcade.addEventListener("pointerdown", (e) => {
-      if (e.pointerType === "mouse" && e.button === 0) from = { x: e.clientX, l: arcade.scrollLeft };
+      if (e.pointerType === "mouse" && e.button === 0) { from = { x: e.clientX, l: arcade.scrollLeft }; moved = false; }
     });
     addEventListener("pointermove", (e) => {
-      if (!from) return;
+      if (!from || (!moved && Math.abs(e.clientX - from.x) < 6)) return;
+      moved = true;
       arcade.classList.add("drag");
       arcade.scrollLeft = from.l - (e.clientX - from.x);
     });
@@ -56,6 +164,8 @@ document.addEventListener("DOMContentLoaded", () => {
     };
     addEventListener("pointerup", drop);
     addEventListener("pointercancel", drop);
+    // السحب لا يفتح صفحة الخدمة
+    arcade.addEventListener("click", (e) => moved && e.preventDefault(), true);
     arcade.addEventListener("dragstart", (e) => e.preventDefault());
   }
 
@@ -101,7 +211,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const scroller = results?.querySelector(".scroller");
   if (scroller) {
     const names = $$(".names button", results);
-    const panels = $$(".panel", results);
+    const panels = $$(".panels .store", results);
     const box = results.querySelector(".panels");
     const range = () => scroller.offsetHeight - innerHeight;
     let now = 0;
@@ -136,15 +246,6 @@ document.addEventListener("DOMContentLoaded", () => {
     );
     mode();
   }
-
-  /* ---------- روابط الخدمات في الفوتر تفتح الرواق على الخدمة نفسها ---------- */
-  $$("[data-service]").forEach((a) =>
-    a.addEventListener("click", () => {
-      const li = arcade.children[a.dataset.service];
-      const pad = parseFloat(getComputedStyle(arcade).scrollPaddingRight) || 0;
-      arcade.scrollBy({ left: li.getBoundingClientRect().right - (arcade.getBoundingClientRect().right - pad), behavior: "auto" });
-    }),
-  );
 
   if (calm) return;
 
@@ -187,8 +288,9 @@ document.addEventListener("DOMContentLoaded", () => {
     { threshold: 0.15, rootMargin: "0px 0px -6% 0px" },
   );
   const rise = [
-    "main h2", ".lead", ".about dl > div", ".why > div", ".stage", ".quotes figure", ".paths li",
+    "main h2:not(.tile h2, .post h2)", ".lead", ".about dl > div", ".why > div", ".stage", ".quotes figure", ".paths li",
     ".stores article", ".echo article", ".accordion-item", ".cta .acts", ".cta p", ".services details",
+    ".rows > div", ".tiles:not(.tiles-slider) > .tile", ".one-when li", ".shops .store > *", ".track-line li", ".next li", ".sum", ".ab-proof .acts",
   ];
   $$(rise.join()).forEach((el) => {
     // التأخير حسب ترتيب العنصر في صفه، بحد أقصى حتى لا ينتظر القارئ
@@ -198,9 +300,24 @@ document.addEventListener("DOMContentLoaded", () => {
     seen.observe(el);
   });
   // عناصر لها حركة خاصة في CSS كل اتجاه
-  $$(".arcade, .track, .journey ol, .cta, .lead-art, .oval").forEach((el) => seen.observe(el));
-  $$(".results dd bdi, .echo strong bdi, .track .tag bdi").forEach((el) => {
+  $$(".tiles-slider, .track, .journey ol, .cta, .lead-art, .oval").forEach((el) => seen.observe(el));
+  $$(".results dd bdi, .shops dd bdi, .totals dd bdi, .sum bdi, .echo strong bdi, .track .tag bdi").forEach((el) => {
     el.dataset.count = "";
     seen.observe(el);
   });
 });
+
+/* ---------- روابط الموسم تختفي بعد بدايته ---------- */
+document.querySelectorAll("[data-ends]").forEach((el) => { if (Date.now() >= Date.parse(el.dataset.ends + "T00:00+03:00")) el.remove(); });
+
+/* ---------- فتح الأقسام المؤجلة وقت الفراغ ---------- */
+{
+  const later = [...document.querySelectorAll("main > section, .site-foot")].filter((s) => getComputedStyle(s).contentVisibility === "auto");
+  const idle = window.requestIdleCallback ?? ((f) => setTimeout(f, 60));
+  const next = () => {
+    later.shift()?.classList.add("unfold");
+    if (later.length) idle(next);
+  };
+  if (location.hash.length > 1) later.splice(0).forEach((s) => s.classList.add("unfold"));
+  else addEventListener("load", () => setTimeout(() => idle(next), 300));
+}
